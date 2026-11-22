@@ -3759,7 +3759,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="pis_ese__cnjgt"/></e>
   <e r="LR"><p><l>ici</l>       <r>er<s n="vblex"/></r></p><par n="pis_erai__cnjgt"/></e>
   <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="imp_vend/e__cnjgt"/></e>
-  <e r="LR"><p><l>fes</l>       <r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>es</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>es</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p><par n="S__canta"/></e>
+  <e r="LR" i="yes"><p><l>a</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR" i="yes"><p><l>a</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p><par n="S__canta"/></e>
   <e>       <p><l>aig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
   <e r="LR"><p><l>ag</l>        <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
   <e r="LR"><p><l>eig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
@@ -11680,6 +11683,121 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <pardef n="az/ut__n"><e><p><l>ut</l><r>ut<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>uz</l><r>ut<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ute</l><r>ut<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>utes</l><r>ut<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ú</l><r>ut<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>ús</l><r>ut<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>utz</l><r>ut<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>uts</l><r>ut<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
 <pardef n="almir/et__n"><e><p><l>et</l><r>et<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>ez</l><r>et<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>é</l><r>et<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>és</l><r>et<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ed</l><r>et<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>etz</l><r>et<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ets</l><r>et<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
 <pardef n="tric/ot__n"><e><p><l>ot</l><r>ot<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>oz</l><r>ot<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ó</l><r>ot<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>od</l><r>ot<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="LR"><p><l>otz</l><r>ot<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ots</l><r>ot<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ós</l><r>ot<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
+
+<pardef n="c/olgar__vblex">
+  <e><p><l>olg</l><r>olg</r></p><par n="arroceg/ar_nd__vblex"/></e>
+  <e><p><l>uelg</l><r>olg</r></p><par n="arrocieg/o_d__vblex"/></e>
+</pardef>
+<pardef n="encom/enzar__vblex">
+  <e><p><l>en</l><r>en</r></p><par n="almor/zar_nd__vblex"/></e>
+  <e><p><l>ien</l><r>en</r></p><par n="almuer/zo_d__vblex"/></e>
+  <e r="LR"><p><l>en</l><r>en</r></p><par n="ca/zar__vblex"/></e>
+</pardef>
+
+<pardef n="s/ofrir__vblex"><e><p><l>ofr</l><r>ufr</r></p><par n="sent/ir_nd__vblex"/></e><e r="LR"><p><l>ufr</l><r>ufr</r></p><par n="sent/ir_nd__vblex"/></e><e><p><l>ufr</l><r>ufr</r></p><par n="sient/o_d__vblex"/></e><e><p><l>ufr</l><r>ufr</r></p><par n="sint/ié_cv__vblex"/></e><e r="LR"><p><l>ofr</l><r>ufr</r></p><par n="sint/ié_cv__vblex"/></e><e r="LR"><p><l>ufiert</l><r>ufrir<s n="vblex"/></r></p><par n="pp_quiest/o__cnjgt"/></e><e r="LR"><p><l>ofiert</l><r>ufrir<s n="vblex"/></r></p><par n="pp_quiest/o__cnjgt"/></e></pardef>
+<pardef n="p/olir__vblex"><e><p><l>ol</l><r>ol</r></p><par n="sent/ir_nd__vblex"/></e><e r="LR"><p><l>ul</l><r>ol</r></p><par n="sent/ir_nd__vblex"/></e><e><p><l>ul</l><r>ol</r></p><par n="sient/o_d__vblex"/></e><e><p><l>ul</l><r>ol</r></p><par n="sint/ié_cv__vblex"/></e><e r="LR"><p><l>ol</l><r>ol</r></p><par n="sint/ié_cv__vblex"/></e></pardef>
+
+<pardef n="r/endir__vblex">
+  <e>       <p><l>end</l>        <r>end</r></p><par n="sent/ir_nd__vblex"/></e>
+  <e r="LR"><p><l>ind</l>        <r>end</r></p><par n="sent/ir_nd__vblex"/></e>
+  <e>       <p><l>ind</l>        <r>end</r></p><par n="sient/o_d__vblex"/></e>
+  <e>       <p><l>ind</l>        <r>end</r></p><par n="sint/ié_cv__vblex"/></e>
+  <e r="LR"><p><l>end</l>        <r>end</r></p><par n="sint/ié_cv__vblex"/></e>
+</pardef>
+
+
+
+<pardef n="ref/er__vblex">
+
+  <e>       <p><l>oi</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>oy</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>o</l>         <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>ó</l>         <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>ago</l>       <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>eigo</l>      <r>er<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
+  <e>       <p><l>ás</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>as</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>aces</l>      <r>er<s n="vblex"/><s n="pri"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e>       <p><l>á</l>         <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>a</l>         <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>az</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>ace</l>       <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
+  <e>       <p><l>án</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="pl"/></r></p></e>
+  <e r="LR"><p><l>an</l>        <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="pl"/></r></p></e>
+  <e r="LR"><p><l>acen</l>      <r>er<s n="vblex"/><s n="pri"/><s n="p3"/><s n="pl"/></r></p></e>
+  <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="pri12pl_emos__cnjgt"/></e>
+  <e r="LR"><p><l>ac</l>        <r>er<s n="vblex"/></r></p><par n="pri12pl_emos__cnjgt"/></e>
+  <e>       <p><l>e</l>         <r>er<s n="vblex"/></r></p><par n="pimpi_ba__cnjgt"/></e>
+  <e><p><l>é</l>         <r>er<s n="vblex"/></r></p><par n="pimpi_ba_acc__cnjgt"/></e>
+  <e>       <p><l>aci</l>       <r>er<s n="vblex"/></r></p><par n="indefi_e__cnjgt"/></e>
+  <e>       <p><l>aci</l>       <r>er<s n="vblex"/></r></p><par n="indefi_o__cnjgt"/></e>
+  <e r="LR"><p><l>ici</l>       <r>er<s n="vblex"/></r></p><par n="indefi_e__cnjgt"/></e>
+  <e r="LR"><p><l>ici</l>       <r>er<s n="vblex"/></r></p><par n="indefi_o__cnjgt"/></e>
+  
+  
+  <e r="LR"><p><l>i</l>         <r>er<s n="vblex"/></r></p><par n="indefi_fi/ce_sin_enos_ez__cnjgt"/></e>
+  <e r="LR"><p><l>í</l>         <r>er<s n="vblex"/></r></p><par n="indefi_fi/ce__cnjgt"/></e>
+  
+  <e>       <p><l>e</l>         <r>er<s n="vblex"/></r></p><par n="futuro_re__cnjgt"/></e>
+  <e r="LR"><p><l>a</l>         <r>er<s n="vblex"/></r></p><par n="futuro_re__cnjgt"/></e>
+  <e>       <p><l>e</l>         <r>er<s n="vblex"/></r></p><par n="cond_ria__cnjgt"/></e>
+  <e r="LR"><p><l>a</l>         <r>er<s n="vblex"/></r></p><par n="cond_ria__cnjgt"/></e>
+  <e r="LR"><p><l>e</l>         <r>er<s n="vblex"/></r></p><par n="cond_rba__cnjgt"/></e>
+  <e r="LR"><p><l>é</l>         <r>er<s n="vblex"/></r></p><par n="cond_rba_acc__cnjgt"/></e>
+  <e>       <p><l>aig</l>       <r>er<s n="vblex"/></r></p><par n="prs12pl_amos__cnjgt"/></e>
+  <e r="LR"><p><l>ag</l>        <r>er<s n="vblex"/></r></p><par n="prs12pl_amos__cnjgt"/></e>
+  <e r="LR"><p><l>eig</l>       <r>er<s n="vblex"/></r></p><par n="prs12pl_amos__cnjgt"/></e>
+  <e r="LR"><p><l>ay</l>        <r>er<s n="vblex"/></r></p><par n="prs12pl_amos__cnjgt"/></e>
+  <e>       <p><l>aig</l>       <r>er<s n="vblex"/></r></p><par n="prsrest_a__cnjgt"/></e>
+  <e r="LR"><p><l>ag</l>        <r>er<s n="vblex"/></r></p><par n="prsrest_a__cnjgt"/></e>
+  <e r="LR"><p><l>eig</l>       <r>er<s n="vblex"/></r></p><par n="prsrest_a__cnjgt"/></e>
+  <e r="LR"><p><l>ay</l>        <r>er<s n="vblex"/></r></p><par n="prsrest_a__cnjgt"/></e>
+  <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="pis_ese__cnjgt"/></e>
+  <e r="LR"><p><l>ici</l>       <r>er<s n="vblex"/></r></p><par n="pis_erai__cnjgt"/></e>
+  <e><p><l>é</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e><p><l>é</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p><par n="S__canta"/></e>
+  <e r="LR" i="yes"><p><l>á</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR" i="yes"><p><l>á</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p><par n="S__canta"/></e>
+  <e r="LR"><p><l>és</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>és</l><r>er<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p><par n="S__canta"/></e>
+  <e>       <p><l>aig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
+  <e r="LR"><p><l>ag</l>        <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
+  <e r="LR"><p><l>eig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
+  <e r="LR"><p><l>ay</l>        <r>er<s n="vblex"/></r></p><par n="imp_vend/a__cnjgt"/></e>
+  <e>       <p><l>aig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
+  <e r="LR"><p><l>ag</l>        <r>er<s n="vblex"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
+  <e r="LR"><p><l>eig</l>       <r>er<s n="vblex"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
+  <e r="LR"><p><l>ay</l>        <r>er<s n="vblex"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
+  <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="imp_vend/ez__cnjgt"/></e>
+  
+
+  <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="inf_er__cnjgt"/></e>
+
+  <e>       <p><l></l>          <r>er<s n="vblex"/></r></p><par n="ger_endo__cnjgt"/></e>
+
+  <e>       <p><l>eit</l>       <r>er<s n="vblex"/></r></p><par n="pp_quiest/o__cnjgt"/></e>
+    
+  <e r="LR"><p><l>eit</l>       <r>er<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>et</l>        <r>er<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
+
+  <e r="LR"><p><l>ei</l>        <r>er<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
+
+  <e r="LR"><p><l>eits</l>      <r>er<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
+    
+  <e r="LR"><p><l>et</l>        <r>er<s n="vblex"/></r></p><par n="pp_quiest/o__cnjgt"/></e>
+</pardef>
+
+
+
+
+
+
+
+
+
+
+
+
 </pardefs>
 
   <section id="main" type="standard">
@@ -58044,7 +58162,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="desabasteixer">      <i>desabast</i><par n="/eix_ix_ex__var"/><par n="conoix/er__vblex"/></e>
 <e r="LR" lm="desabasteixer"><i>desabaste</i><par n="cono/cer__vblex"/></e>
 
-<e lm="estremolecer"><i>estremole</i><par n="cono/cer__vblex"/></e>
+
 
 <e lm="afundir">         <i>afund</i><par n="aclar/ir__vblex"/></e>
 <e r="LR" lm="afundir"><p><l>afond</l><r>afund</r></p><par n="aclar/ir__vblex"/></e>
@@ -59274,7 +59392,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="autoalzar">       <i>autoal</i><par n="ca/zar__vblex"/></e>
 <e lm="autoproclamar">   <i>autoproclam</i><par n="cant/ar__vblex"/></e>
 <e lm="autorizar">       <i>autori</i><par n="ca/zar__vblex"/></e>
-<e lm="auxiliar">        <i>auxili</i><par n="cant/ar__vblex"/></e>
+
 <e lm="avaluar">         <i>aval</i><par n="act/uar__vblex"/></e>
 <e lm="avalar">          <i>aval</i><par n="cant/ar__vblex"/></e>
 <e lm="avantar">         <i>avant</i><par n="cant/ar__vblex"/></e>
@@ -59767,7 +59885,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="desconoixer"><p><l>descono</l> <r>descono</r></p><par n="cono/cer__vblex"/></e>
 <e r="LR" lm="descontar"> <p><l>escont</l>   <r>descont</r></p><par n="cant/ar__vblex" /></e>
 <e lm="describir">       <i>descri</i><par n="escri/bir__vblex"/></e>
-<e lm="circumscribir">       <i>circumscri</i><par n="escri/bir__vblex" /></e>
+
 <e r="LR" lm="descualificar"><p><l>descualifi</l><r>descualifi</r></p><par n="trafu/car__vblex"/></e>
 <e lm="descubrir">       <i>descub</i><par n="ub/rir__vblex"/></e>
 <e r="LR" lm="descubrir">       <p><l>escub</l><r>descub</r></p><par n="ub/rir__vblex"/></e>
@@ -59800,7 +59918,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="deseparar">       <i>desepar</i><par n="cant/ar__vblex"/></e>
 <e r="LR" lm="desasperar"><p><l>desesper</l> <r>desasper</r></p><par n="cant/ar__vblex"/></e>
 <e lm="deseyar">         <i>desey</i><par n="cant/ar__vblex"/></e>
-<e lm="desfer">          <i>desf</i><par n="f/er__vblex"/></e>
+
 <e lm="desfender">       <i>desf</i><par n="enc/ender__vblex"/></e>
 <e r="LR" lm="esferrar"> <p><l>desferr</l>   <r>esferr</r></p><par n="recomend/ar_nd__vblex"/></e>
 <e r="LR" lm="esferrar"> <p><l>desferr</l>   <r>esferr</r></p><par n="cant/ar__vblex"/></e>
@@ -60370,7 +60488,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
 <e lm="escusar">         <i>escus</i><par n="cant/ar__vblex"/></e>
 <e lm="esdolocar">       <i>esdolo</i><par n="trafu/car__vblex"/></e>
-<e r="LR" lm="desfer">   <p><l>esf</l>       <r>desf</r></p><par n="f/er__vblex"/></e>
+
 <e r="LR" lm="desfender"><p><l>esf</l>       <r>desf</r></p><par n="enc/ender__vblex"/></e>
 <e lm="esferrar">        <i>esferr</i><par n="recomend/ar_nd__vblex"/></e> <!-- non-diphtong forms -->
 <e r="LR" lm="esferrar"> <i>esferr</i><par n="cant/ar__vblex"/></e>
@@ -60570,10 +60688,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="emendar">      <p><l>emiend</l> <r>emend</r></p><par n="recomiend/o_d__vblex"/></e> <!-- diphtong forms -->
 <e lm="enmerdar">      <i>enmerd</i><par n="recomend/ar_nd__vblex"/></e> <!-- non-diphtong forms -->
 <e lm="enmerdar">      <p><l>enmierd</l> <r>enmerd</r></p><par n="recomiend/o_d__vblex"/></e> <!-- diphtong forms -->
-<e lm="transcender"><i>transcend</i><par n="encend/er_nd__vblex"/></e>
-<e r="LR" lm="transcender"><p><l>trascend</l><r>transcend</r></p><par n="encend/er_nd__vblex"/></e>
-<e lm="transcender"><p><l>transciend</l><r>transcend</r></p><par n="enciend/o_d__vblex"/></e>
-<e r="LR" lm="transcender"><p><l>trasciend</l><r>transcend</r></p><par n="enciend/o_d__vblex"/></e>
+
+
+
+
 <e lm="descender"><i>desc</i><par n="enc/ender__vblex"/></e>
 <e lm="condescender"><i>condesc</i><par n="enc/ender__vblex"/></e>
 <e lm="desatender"><i>desat</i><par n="enc/ender__vblex"/></e>
@@ -60771,7 +60889,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="honrar">          <i>honr</i><par n="cant/ar__vblex"/></e>
 <e r="LR" lm="ixoriar">  <p><l>hor</l>       <r>ixor</r></p><par n="clar/iar__vblex"/></e>
 
-<e lm="humedir">         <i>humed</i><par n="aclar/ir__vblex"/></e>
+
 <e r="LR" lm="chitar">   <p><l>ich</l>       <r>chit</r></p><par n="cant/ar__vblex"/></e>
 <e r="LR" lm="chitar">   <p><l>chet</l>       <r>chit</r></p><par n="cant/ar__vblex"/></e>
 <e lm="identificar">     <i>identifi</i><par n="trafu/car__vblex"/></e>
@@ -60892,7 +61010,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="secar">    <p><l>ixe</l>       <r>se</r></p><par n="trafu/car__vblex"/></e>
 <e lm="ixoriar">         <i>ixor</i><par n="clar/iar__vblex"/></e>
 <e lm="ixordar">         <i>ixord</i><par n="cant/ar__vblex"/></e>
-<e r="LR" lm="ixucar">   <p><l>ixu</l>       <r>ixu</r></p><par n="trafu/car__vblex"/></e>
+
 <e r="LR" lm="ixublidar"><p><l>ixublid</l>   <r>ixuplid</r></p><par n="cant/ar__vblex"/></e>
 <e r="LR" lm="ixublidar"><p><l>ixubllid</l>  <r>ixuplid</r></p><par n="cant/ar__vblex"/></e>
 <e lm="ixugar">          <i>ixug</i><par n="pag/ar__vblex"/></e>
@@ -61559,7 +61677,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="reenchegar">      <i>reencheg</i><par n="pag/ar__vblex"/></e>
 <e lm="reendrezar">      <i>reendre</i><par n="ca/zar__vblex"/></e>
 <e r="LR" lm="rescrebir"><p><l>reescri</l>   <r>rescre</r></p><par n="escri/bir__vblex" /></e>
-<e lm="refer">           <i>ref</i><par n="f/er__vblex"/></e>
+
 <e lm="preferir">        <i>ref</i><par n="f/erir__vblex"/></e>
 <e lm="referenciar">     <i>referenci</i><par n="cant/ar__vblex"/></e>
 <e lm="refinar">         <i>refin</i><par n="cant/ar__vblex"/></e>
@@ -61749,7 +61867,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="santificar">      <i>santifi</i><par n="trafu/car__vblex"/></e>
 <e r="LR" lm="apartar">  <p><l>sapart</l>    <r>apart</r></p><par n="cant/ar__vblex"/></e>
 <e lm="sarrar">          <i>sarr</i><par n="cant/ar__vblex"/></e>
-<e lm="satisfer">        <i>satisf</i><par n="f/er__vblex"/></e>
+
 <e lm="secar">           <i>se</i><par n="trafu/car__vblex"/></e>
 <e lm="seccionar">       <i>seccion</i><par n="cant/ar__vblex"/></e>
 <e lm="secundar">        <i>secund</i><par n="cant/ar__vblex"/></e>
@@ -62025,7 +62143,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="veilar">          <i>veil</i><par n="cant/ar__vblex"/></e>
 <e lm="vencer">          <i>ven</i><par n="ven/cer__vblex"/></e>
 <e lm="vender">          <i>vend</i><par n="vend/er__vblex"/></e>
-<e lm="revender"><i>reven</i><par n="vend/er__vblex"/></e>
+
 <e lm="vengar">          <i>veng</i><par n="pag/ar__vblex"/></e>
 <e lm="veraniar">        <i>veran</i><par n="clar/iar__vblex"/></e>
 <e lm="verificar">       <i>verifi</i><par n="trafu/car__vblex"/></e>
@@ -75000,5 +75118,1985 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="broixo" r="LR"><p><l>broixo</l><r>bruixo</r></p><par n="libro__n"/></e>
 <e lm="vendedor" r="LR"><i>vendedor</i><par n="treballador__n"/></e>
 <e lm="vendedor" r="LR"><p><l>vendedera</l><r>vendedor</r></p><par n="luenga__n"/></e>
+
+<e lm="abadinar"><p><l>abadin</l><r>abadin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abismar"><p><l>abism</l><r>abism</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ablandar"><p><l>abland</l><r>abland</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abocinar"><p><l>abocin</l><r>abocin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abollonar"><p><l>abollon</l><r>abollon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abominar"><p><l>abomin</l><r>abomin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abonar"><p><l>abon</l><r>abon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abonyegar"><p><l>abonyeg</l><r>abonyeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="abragonar"><p><l>abragon</l><r>abragon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abrebar"><p><l>abreb</l><r>abreb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abrobonar"><p><l>abrobon</l><r>abrobon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="abrogar"><p><l>abrog</l><r>abrog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="abroquelar"><p><l>abroquel</l><r>abroquel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acalorar"><p><l>acalor</l><r>acalor</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acamallonar"><p><l>acamallon</l><r>acamallon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acampanar"><p><l>acampan</l><r>acampan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acaronar"><p><l>acaron</l><r>acaron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acaudillar"><p><l>acaudill</l><r>acaudill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="achardinar"><p><l>achardin</l><r>achardin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="achermanar"><p><l>acherman</l><r>acherman</r></p><par n="cant/ar__vblex"/></e>
+<e lm="achuncinar"><p><l>achuncin</l><r>achuncin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aclibillar"><p><l>aclibill</l><r>aclibill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acobardar"><p><l>acobard</l><r>acobard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acodar"><p><l>acod</l><r>acod</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acollar"><p><l>acoll</l><r>acoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acollonar"><p><l>acollon</l><r>acollon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acomanar"><p><l>acoman</l><r>acoman</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acomparar"><p><l>acompar</l><r>acompar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aconformar"><p><l>aconform</l><r>aconform</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acoquinar"><p><l>acoquin</l><r>acoquin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acordonar"><p><l>acordon</l><r>acordon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acrisolar"><p><l>acrisol</l><r>acrisol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acubilar"><p><l>acubil</l><r>acubil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adermar"><p><l>aderm</l><r>aderm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adevinar"><p><l>adevin</l><r>adevin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adinerar"><p><l>adiner</l><r>adiner</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adobar"><p><l>adob</l><r>adob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adocenar"><p><l>adocen</l><r>adocen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adomar"><p><l>adom</l><r>adom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adugar"><p><l>adug</l><r>adug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="adulterar"><p><l>adulter</l><r>adulter</r></p><par n="cant/ar__vblex"/></e>
+<e lm="adunar"><p><l>adun</l><r>adun</r></p><par n="cant/ar__vblex"/></e>
+<e lm="afalagar"><p><l>afalag</l><r>afalag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="afierar"><p><l>afier</l><r>afier</r></p><par n="cant/ar__vblex"/></e>
+<e lm="afillar"><p><l>afill</l><r>afill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="afinar"><p><l>afin</l><r>afin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="afondar"><p><l>afond</l><r>afond</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aganar"><p><l>agan</l><r>agan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aglomerar"><p><l>aglomer</l><r>aglomer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="agradar"><p><l>agrad</l><r>agrad</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alcontrar"><p><l>alcontr</l><r>alcontr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alegar"><p><l>aleg</l><r>aleg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="alelar"><p><l>alel</l><r>alel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alerar"><p><l>aler</l><r>aler</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aletargar"><p><l>aletarg</l><r>aletarg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="alforrochar"><p><l>alforroch</l><r>alforroch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alicionar"><p><l>alicion</l><r>alicion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="allenar"><p><l>allen</l><r>allen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="almibarar"><p><l>almibar</l><r>almibar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alongar"><p><l>along</l><r>along</r></p><par n="pag/ar__vblex"/></e>
+<e lm="alternar"><p><l>altern</l><r>altern</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alticamar"><p><l>alticam</l><r>alticam</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amadrugar"><p><l>amadrug</l><r>amadrug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="amainar"><p><l>amain</l><r>amain</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amaitinar"><p><l>amaitin</l><r>amaitin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amanerar"><p><l>amaner</l><r>amaner</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amenaixar"><p><l>amenaix</l><r>amenaix</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amenar"><p><l>amen</l><r>amen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amidonar"><p><l>amidon</l><r>amidon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amigar"><p><l>amig</l><r>amig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="amolar"><p><l>amol</l><r>amol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amollar"><p><l>amoll</l><r>amoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amolonar"><p><l>amolon</l><r>amolon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amorgonar"><p><l>amorgon</l><r>amorgon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amortallar"><p><l>amortall</l><r>amortall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amotolonar"><p><l>amotolon</l><r>amotolon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amplar"><p><l>ampl</l><r>ampl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aneblar"><p><l>anebl</l><r>anebl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="anglucionar"><p><l>anglucion</l><r>anglucion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apachar"><p><l>apach</l><r>apach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apadrinar"><p><l>apadrin</l><r>apadrin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apagar"><p><l>apag</l><r>apag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="apalabrar"><p><l>apalabr</l><r>apalabr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aparellar"><p><l>aparell</l><r>aparell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aparionar"><p><l>aparion</l><r>aparion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apear"><p><l>ape</l><r>ape</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apelar"><p><l>apel</l><r>apel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apellidar"><p><l>apellid</l><r>apellid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apenar"><p><l>apen</l><r>apen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apetecar"><p><l>apete</l><r>apete</r></p><par n="trafu/car__vblex"/></e>
+<e lm="apezonar"><p><l>apezon</l><r>apezon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apiorar"><p><l>apior</l><r>apior</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aplenar"><p><l>aplen</l><r>aplen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aplomar"><p><l>aplom</l><r>aplom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apolargar"><p><l>apolarg</l><r>apolarg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="aponderar"><p><l>aponder</l><r>aponder</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aportellar"><p><l>aportell</l><r>aportell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apostar"><p><l>apost</l><r>apost</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apretullar"><p><l>apretull</l><r>apretull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="apuntalar"><p><l>apuntal</l><r>apuntal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arambrar"><p><l>arambr</l><r>arambr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arguellar"><p><l>arguell</l><r>arguell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arguilar"><p><l>arguil</l><r>arguil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arradigar"><p><l>arradig</l><r>arradig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="arramblar"><p><l>arrambl</l><r>arrambl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arranar"><p><l>arran</l><r>arran</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrapar"><p><l>arrap</l><r>arrap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrebullar"><p><l>arrebull</l><r>arrebull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arremangar"><p><l>arremang</l><r>arremang</r></p><par n="pag/ar__vblex"/></e>
+<e lm="arrimar"><p><l>arrim</l><r>arrim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arringlerar"><p><l>arringler</l><r>arringler</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrobar"><p><l>arrob</l><r>arrob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrocellar"><p><l>arrocell</l><r>arrocell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrollar"><p><l>arroll</l><r>arroll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrugar"><p><l>arrug</l><r>arrug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="articar"><p><l>arti</l><r>arti</r></p><par n="trafu/car__vblex"/></e>
+<e lm="asanar"><p><l>asan</l><r>asan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="asechar"><p><l>asech</l><r>asech</r></p><par n="cant/ar__vblex"/></e>
+<e lm="asemellar"><p><l>asemell</l><r>asemell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aseverar"><p><l>asever</l><r>asever</r></p><par n="cant/ar__vblex"/></e>
+<e lm="asilar"><p><l>asil</l><r>asil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="asolar"><p><l>asol</l><r>asol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="asomar"><p><l>asom</l><r>asom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atablar"><p><l>atabl</l><r>atabl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atarranchar"><p><l>atarranch</l><r>atarranch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atemperar"><p><l>atemper</l><r>atemper</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ateserar"><p><l>ateser</l><r>ateser</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atinar"><p><l>atin</l><r>atin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atisbar"><p><l>atisb</l><r>atisb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atocinar"><p><l>atocin</l><r>atocin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atrallar"><p><l>atrall</l><r>atrall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atramallar"><p><l>atramall</l><r>atramall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atranchar"><p><l>atranch</l><r>atranch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atronar"><p><l>atron</l><r>atron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atropellar"><p><l>atropell</l><r>atropell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="auecar"><p><l>aue</l><r>aue</r></p><par n="trafu/car__vblex"/></e>
+<e lm="aupar"><p><l>aup</l><r>aup</r></p><par n="cant/ar__vblex"/></e>
+<e lm="avecindar"><p><l>avecind</l><r>avecind</r></p><par n="cant/ar__vblex"/></e>
+<e lm="avergonyar"><p><l>avergony</l><r>avergony</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aviellar"><p><l>aviell</l><r>aviell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="avillanar"><p><l>avillan</l><r>avillan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="avituallar"><p><l>avituall</l><r>avituall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="avogar"><p><l>avog</l><r>avog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="azagar"><p><l>azag</l><r>azag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="badar"><p><l>bad</l><r>bad</r></p><par n="cant/ar__vblex"/></e>
+<e lm="barallar"><p><l>barall</l><r>barall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="baremar"><p><l>barem</l><r>barem</r></p><par n="cant/ar__vblex"/></e>
+<e lm="barrachar"><p><l>barrach</l><r>barrach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="bascular"><p><l>bascul</l><r>bascul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="batallar"><p><l>batall</l><r>batall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="batollar"><p><l>batoll</l><r>batoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="bochar"><p><l>boch</l><r>boch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="bollar"><p><l>boll</l><r>boll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="bromar"><p><l>brom</l><r>brom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="buegar"><p><l>bueg</l><r>bueg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="calendar"><p><l>calend</l><r>calend</r></p><par n="cant/ar__vblex"/></e>
+<e lm="campar"><p><l>camp</l><r>camp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="capar"><p><l>cap</l><r>cap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="capitolar"><p><l>capitol</l><r>capitol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="caponar"><p><l>capon</l><r>capon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="caramullar"><p><l>caramull</l><r>caramull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="carmenar"><p><l>carmen</l><r>carmen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="carrusclar"><p><l>carruscl</l><r>carruscl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cascamallar"><p><l>cascamall</l><r>cascamall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="catalogar"><p><l>catalog</l><r>catalog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="ceprenar"><p><l>cepren</l><r>cepren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cerchar"><p><l>cerch</l><r>cerch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chacillar"><p><l>chacill</l><r>chacill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chapar"><p><l>chap</l><r>chap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cherminar"><p><l>chermin</l><r>chermin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chiflar"><p><l>chifl</l><r>chifl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chuflar"><p><l>chufl</l><r>chufl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chumpar"><p><l>chump</l><r>chump</r></p><par n="cant/ar__vblex"/></e>
+<e lm="chupar"><p><l>chup</l><r>chup</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cinchar"><p><l>cinch</l><r>cinch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cobar"><p><l>cob</l><r>cob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="colacionar"><p><l>colacion</l><r>colacion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="colchar"><p><l>colch</l><r>colch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="coligar"><p><l>colig</l><r>colig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="comandar"><p><l>comand</l><r>comand</r></p><par n="cant/ar__vblex"/></e>
+<e lm="combailar"><p><l>combail</l><r>combail</r></p><par n="cant/ar__vblex"/></e>
+<e lm="compachinar"><p><l>compachin</l><r>compachin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="comulgar"><p><l>comulg</l><r>comulg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="concarar"><p><l>concar</l><r>concar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="concertar"><p><l>concert</l><r>concert</r></p><par n="cant/ar__vblex"/></e>
+<e lm="conchugar"><p><l>conchug</l><r>conchug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="condonar"><p><l>condon</l><r>condon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="confederar"><p><l>confeder</l><r>confeder</r></p><par n="cant/ar__vblex"/></e>
+<e lm="conglomerar"><p><l>conglomer</l><r>conglomer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="consonar"><p><l>conson</l><r>conson</r></p><par n="cant/ar__vblex"/></e>
+<e lm="conspirar"><p><l>conspir</l><r>conspir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="consumar"><p><l>consum</l><r>consum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="contornar"><p><l>contorn</l><r>contorn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cooperar"><p><l>cooper</l><r>cooper</r></p><par n="cant/ar__vblex"/></e>
+<e lm="copar"><p><l>cop</l><r>cop</r></p><par n="cant/ar__vblex"/></e>
+<e lm="copular"><p><l>copul</l><r>copul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="coronar"><p><l>coron</l><r>coron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="corronchar"><p><l>corronch</l><r>corronch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="crispar"><p><l>crisp</l><r>crisp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cristianar"><p><l>cristian</l><r>cristian</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cromar"><p><l>crom</l><r>crom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="crosidar"><p><l>crosid</l><r>crosid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cuaternar"><p><l>cuatern</l><r>cuatern</r></p><par n="cant/ar__vblex"/></e>
+<e lm="culminar"><p><l>culmin</l><r>culmin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="culpar"><p><l>culp</l><r>culp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="debanar"><p><l>deban</l><r>deban</r></p><par n="cant/ar__vblex"/></e>
+<e lm="declinar"><p><l>declin</l><r>declin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="defraudar"><p><l>defraud</l><r>defraud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="deliberar"><p><l>deliber</l><r>deliber</r></p><par n="cant/ar__vblex"/></e>
+<e lm="depilar"><p><l>depil</l><r>depil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="derrenar"><p><l>derren</l><r>derren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desacomodar"><p><l>desacomod</l><r>desacomod</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desacordar"> <p><l>desacord</l>     <r>desacord</r></p><par n="recomend/ar_nd__vblex"/></e>
+<e r="LR" lm="desacordar"> <p><l>desacord</l>     <r>desacord</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desacordar"> <p><l>desacuerd</l>    <r>desacord</r></p><par n="recomiend/o_d__vblex"/></e>
+<e lm="desafinar"><p><l>desafin</l><r>desafin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desaminar"><p><l>desamin</l><r>desamin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desanivelar"><p><l>desanivel</l><r>desanivel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desanyudar"><p><l>desanyud</l><r>desanyud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desaparellar"><p><l>desaparell</l><r>desaparell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desarguellar"><p><l>desarguell</l><r>desarguell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desarropar"><p><l>desarrop</l><r>desarrop</r></p><par n="cant/ar__vblex"/></e>
+<e lm="deschelar"><p><l>deschel</l><r>deschel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="descompachinar"><p><l>descompachin</l><r>descompachin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desconsiderar"><p><l>desconsider</l><r>desconsider</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desconsolar"><p><l>desconsol</l><r>desconsol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="descuallar"><p><l>descuall</l><r>descuall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desdoplar"><p><l>desdopl</l><r>desdopl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desembotonar"><p><l>desemboton</l><r>desemboton</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desembragar"><p><l>desembrag</l><r>desembrag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desembrochar"><p><l>desembroch</l><r>desembroch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desembunyegar"><p><l>desembunyeg</l><r>desembunyeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desemparar"><p><l>desempar</l><r>desempar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desempardar"><p><l>desempard</l><r>desempard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desempavonar"><p><l>desempavon</l><r>desempavon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desempedrar"><p><l>desempedr</l><r>desempedr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desempedregar"><p><l>desempedreg</l><r>desempedreg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desempochar"><p><l>desempoch</l><r>desempoch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desencaixonar"><p><l>desencaixon</l><r>desencaixon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desencerringlar"><p><l>desencerringl</l><r>desencerringl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desencertar"><p><l>desencert</l><r>desencert</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desenchegar"><p><l>desencheg</l><r>desencheg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desenchufar"><p><l>desenchuf</l><r>desenchuf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desenfundar"><p><l>desenfund</l><r>desenfund</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desenradigar"><p><l>desenradig</l><r>desenradig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desenredar"><p><l>desenred</l><r>desenred</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desenreligar"><p><l>desenrelig</l><r>desenrelig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desentar"><p><l>desent</l><r>desent</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desenvainar"><p><l>desenvain</l><r>desenvain</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desequilibrar"><p><l>desequilibr</l><r>desequilibr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desestimar"><p><l>desestim</l><r>desestim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desfondar"><p><l>desfond</l><r>desfond</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desformar"><p><l>desform</l><r>desform</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desilusionar"><p><l>desilusion</l><r>desilusion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desimular"><p><l>desimul</l><r>desimul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desinfestar"><p><l>desinfest</l><r>desinfest</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desocupar"><p><l>desocup</l><r>desocup</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desolar"><p><l>desol</l><r>desol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desparellar"><p><l>desparell</l><r>desparell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="despellar"><p><l>despell</l><r>despell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desrollar"><p><l>desroll</l><r>desroll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destapar"><p><l>destap</l><r>destap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destellar"><p><l>destell</l><r>destell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destemplar"><p><l>destempl</l><r>destempl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destilar"><p><l>destil</l><r>destil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destornillar"><p><l>destornill</l><r>destornill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destrabar"><p><l>destrab</l><r>destrab</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desyermar"><p><l>desyerm</l><r>desyerm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="detallar"><p><l>detall</l><r>detall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="diezmar"><p><l>diezm</l><r>diezm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="diftongar"><p><l>diftong</l><r>diftong</r></p><par n="pag/ar__vblex"/></e>
+<e lm="dilucidar"><p><l>dilucid</l><r>dilucid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="disciplinar"><p><l>disciplin</l><r>disciplin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="discrepar"><p><l>discrep</l><r>discrep</r></p><par n="cant/ar__vblex"/></e>
+<e lm="discriminar"><p><l>discrimin</l><r>discrimin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="disgregar"><p><l>disgreg</l><r>disgreg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="disipar"><p><l>disip</l><r>disip</r></p><par n="cant/ar__vblex"/></e>
+<e lm="divagar"><p><l>divag</l><r>divag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="divulgar"><p><l>divulg</l><r>divulg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="doplar"><p><l>dopl</l><r>dopl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="drenar"><p><l>dren</l><r>dren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="echacular"><p><l>echacul</l><r>echacul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="emanar"><p><l>eman</l><r>eman</r></p><par n="cant/ar__vblex"/></e>
+<e lm="emancipar"><p><l>emancip</l><r>emancip</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embadurnar"><p><l>embadurn</l><r>embadurn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embafar"><p><l>embaf</l><r>embaf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embardar"><p><l>embard</l><r>embard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embolar"><p><l>embol</l><r>embol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embonyegar"><p><l>embonyeg</l><r>embonyeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="embordellar"><p><l>embordell</l><r>embordell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embotonar"><p><l>emboton</l><r>emboton</r></p><par n="cant/ar__vblex"/></e>
+<e lm="embriagar"><p><l>embriag</l><r>embriag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="empachar"><p><l>empach</l><r>empach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empalmar"><p><l>empalm</l><r>empalm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empantanar"><p><l>empantan</l><r>empantan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empantullar"><p><l>empantull</l><r>empantull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empardar"><p><l>empard</l><r>empard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empatronar"><p><l>empatron</l><r>empatron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empedregar"><p><l>empedreg</l><r>empedreg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="emplantillar"><p><l>emplantill</l><r>emplantill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="emplenar"><p><l>emplen</l><r>emplen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="emplumar"><p><l>emplum</l><r>emplum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empochar"><p><l>empoch</l><r>empoch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="emular"><p><l>emul</l><r>emul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enarbolar"><p><l>enarbol</l><r>enarbol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enarguellar"><p><l>enarguell</l><r>enarguell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encaixonar"><p><l>encaixon</l><r>encaixon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encalar"><p><l>encal</l><r>encal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encallar"><p><l>encall</l><r>encall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encandilar"><p><l>encandil</l><r>encandil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encapinar"><p><l>encapin</l><r>encapin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encapuchar"><p><l>encapuch</l><r>encapuch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encarambelar"><p><l>encarambel</l><r>encarambel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encarnar"><p><l>encarn</l><r>encarn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encarrerar"><p><l>encarrer</l><r>encarrer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encerar"><p><l>encer</l><r>encer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encerringlar"><p><l>encerringl</l><r>encerringl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enchergar"><p><l>encherg</l><r>encherg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enchuncar"><p><l>enchun</l><r>enchun</r></p><par n="trafu/car__vblex"/></e>
+<e lm="encibar"><p><l>encib</l><r>encib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encorralar"><p><l>encorral</l><r>encorral</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encrespar"><p><l>encresp</l><r>encresp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encristalar"><p><l>encristal</l><r>encristal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encular"><p><l>encul</l><r>encul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enfangar"><p><l>enfang</l><r>enfang</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enfarinar"><p><l>enfarin</l><r>enfarin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enfarragar"><p><l>enfarrag</l><r>enfarrag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enfermar"><p><l>enferm</l><r>enferm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enfochar"><p><l>enfoch</l><r>enfoch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enfongar"><p><l>enfong</l><r>enfong</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enforicar"><p><l>enfori</l><r>enfori</r></p><par n="trafu/car__vblex"/></e>
+<e lm="enfornar"><p><l>enforn</l><r>enforn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enfurismar"><p><l>enfurism</l><r>enfurism</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engalanar"><p><l>engalan</l><r>engalan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engarbar"><p><l>engarb</l><r>engarb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engargallar"><p><l>engargall</l><r>engargall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engaronar"><p><l>engaron</l><r>engaron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="englobar"><p><l>englob</l><r>englob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engomar"><p><l>engom</l><r>engom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engordar"><p><l>engord</l><r>engord</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engranar"><p><l>engran</l><r>engran</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enjalmar"><p><l>enjalm</l><r>enjalm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enlaminar"><p><l>enlamin</l><r>enlamin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enmaderar"><p><l>enmader</l><r>enmader</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enmendar"><p><l>enmend</l><r>enmend</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enradigar"><p><l>enradig</l><r>enradig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enrebullar"><p><l>enrebull</l><r>enrebull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enrecholar"><p><l>enrechol</l><r>enrechol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enredar"><p><l>enred</l><r>enred</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enrellar"><p><l>enrell</l><r>enrell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enrinconar"><p><l>enrincon</l><r>enrincon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enrullar"><p><l>enrull</l><r>enrull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensabonar"><p><l>ensabon</l><r>ensabon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensamblar"><p><l>ensambl</l><r>ensambl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensangrentar"><p><l>ensangrent</l><r>ensangrent</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensillar"><p><l>ensill</l><r>ensill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensopegar"><p><l>ensopeg</l><r>ensopeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="entablar"><p><l>entabl</l><r>entabl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entaponar"><p><l>entapon</l><r>entapon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entibar"><p><l>entib</l><r>entib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entimar"><p><l>entim</l><r>entim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entollar"><p><l>entoll</l><r>entoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entonar"><p><l>enton</l><r>enton</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entorchar"><p><l>entorch</l><r>entorch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entornar"><p><l>entorn</l><r>entorn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entrampar"><p><l>entramp</l><r>entramp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entreguardar"><p><l>entreguard</l><r>entreguard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entremezclar"><p><l>entremezcl</l><r>entremezcl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entrepolar"><p><l>entrepol</l><r>entrepol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entretallar"><p><l>entretall</l><r>entretall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entreverar"><p><l>entrever</l><r>entrever</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entufar"><p><l>entuf</l><r>entuf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enturrufar"><p><l>enturruf</l><r>enturruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="envacilar"><p><l>envacil</l><r>envacil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="envainar"><p><l>envain</l><r>envain</r></p><par n="cant/ar__vblex"/></e>
+<e lm="envalentonar"><p><l>envalenton</l><r>envalenton</r></p><par n="cant/ar__vblex"/></e>
+<e lm="envanar"><p><l>envan</l><r>envan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enverar"><p><l>enver</l><r>enver</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enviduar"><p><l>envidu</l><r>envidu</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enxordar"><p><l>enxord</l><r>enxord</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enxugar"><p><l>enxug</l><r>enxug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="equiparar"><p><l>equipar</l><r>equipar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="erogar"><p><l>erog</l><r>erog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="erosionar"><p><l>erosion</l><r>erosion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbarrundar"><p><l>esbarrund</l><r>esbarrund</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esboterar"><p><l>esboter</l><r>esboter</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbrinar"><p><l>esbrin</l><r>esbrin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbrozolar"><p><l>esbrozol</l><r>esbrozol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbrumar"><p><l>esbrum</l><r>esbrum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbrusallar"><p><l>esbrusall</l><r>esbrusall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbuchar"><p><l>esbuch</l><r>esbuch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbudillar"><p><l>esbudill</l><r>esbudill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbulligar"><p><l>esbullig</l><r>esbullig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="escabaldar"><p><l>escabald</l><r>escabald</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escacilar"><p><l>escacil</l><r>escacil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escallar"><p><l>escall</l><r>escall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escamalar"><p><l>escamal</l><r>escamal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escamallar"><p><l>escamall</l><r>escamall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escamar"><p><l>escam</l><r>escam</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escamochar"><p><l>escamoch</l><r>escamoch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escanalar"><p><l>escanal</l><r>escanal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escantillar"><p><l>escantill</l><r>escantill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarbar"><p><l>escarb</l><r>escarb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarcallar"><p><l>escarcall</l><r>escarcall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarcelar"><p><l>escarcel</l><r>escarcel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarmenar"><p><l>escarmen</l><r>escarmen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarramanchar"><p><l>escarramanch</l><r>escarramanch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escarrilar"><p><l>escarril</l><r>escarril</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escatimar"><p><l>escatim</l><r>escatim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escatumbar"><p><l>escatumb</l><r>escatumb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escavar"><p><l>escav</l><r>escav</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escavonar"><p><l>escavon</l><r>escavon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escerrenar"><p><l>escerren</l><r>escerren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eschuflainar"><p><l>eschuflain</l><r>eschuflain</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esclachar"><p><l>esclach</l><r>esclach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escobillar"><p><l>escobill</l><r>escobill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escodar"><p><l>escod</l><r>escod</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escorazonar"><p><l>escorazon</l><r>escorazon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escorchar"><p><l>escorch</l><r>escorch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escoronar"><p><l>escoron</l><r>escoron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escorpinar"><p><l>escorpin</l><r>escorpin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escoscar"><p><l>escos</l><r>escos</r></p><par n="trafu/car__vblex"/></e>
+<e lm="escrapacinar"><p><l>escrapacin</l><r>escrapacin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escudar"><p><l>escud</l><r>escud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escudillar"><p><l>escudill</l><r>escudill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escular"><p><l>escul</l><r>escul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esculdrufar"><p><l>esculdruf</l><r>esculdruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escullar"><p><l>escull</l><r>escull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escurruchar"><p><l>escurruch</l><r>escurruch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfarachar"><p><l>esfarach</l><r>esfarach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfilorchar"><p><l>esfilorch</l><r>esfilorch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfollinar"><p><l>esfollin</l><r>esfollin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esforigar"><p><l>esforig</l><r>esforig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esforracinar"><p><l>esforracin</l><r>esforracin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfresinar"><p><l>esfresin</l><r>esfresin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfresolar"><p><l>esfresol</l><r>esfresol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esgalachar"><p><l>esgalach</l><r>esgalach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esganguillar"><p><l>esganguill</l><r>esganguill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esgar"><p><l>esg</l><r>esg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esgargallar"><p><l>esgargall</l><r>esgargall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esgarranchar"><p><l>esgarranch</l><r>esgarranch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esgranar"><p><l>esgran</l><r>esgran</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esguadernar"><p><l>esguadern</l><r>esguadern</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eslampar"><p><l>eslamp</l><r>eslamp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eslebar"><p><l>esleb</l><r>esleb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eslomar"><p><l>eslom</l><r>eslom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmarguinar"><p><l>esmarguin</l><r>esmarguin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmatucar"><p><l>esmatu</l><r>esmatu</r></p><par n="trafu/car__vblex"/></e>
+<e lm="esmerar"><p><l>esmer</l><r>esmer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmiollar"><p><l>esmioll</l><r>esmioll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmochar"><p><l>esmoch</l><r>esmoch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmollar"><p><l>esmoll</l><r>esmoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmorronar"><p><l>esmorron</l><r>esmorron</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esmugar"><p><l>esmug</l><r>esmug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esnapar"><p><l>esnap</l><r>esnap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esnavesar"><p><l>esnaves</l><r>esnaves</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esnucar"><p><l>esnu</l><r>esnu</r></p><par n="trafu/car__vblex"/></e>
+<e lm="esparlatinar"><p><l>esparlatin</l><r>esparlatin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esparpallar"><p><l>esparpall</l><r>esparpall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esparverar"><p><l>esparver</l><r>esparver</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espategar"><p><l>espateg</l><r>espateg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="espegollar"><p><l>espegoll</l><r>espegoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esperchar"><p><l>esperch</l><r>esperch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esperpillar"><p><l>esperpill</l><r>esperpill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espigar"><p><l>espig</l><r>espig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="espiguardar"><p><l>espiguard</l><r>espiguard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espirallar"><p><l>espirall</l><r>espirall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espirar"><p><l>espir</l><r>espir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esplanar"><p><l>esplan</l><r>esplan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esplatinar"><p><l>esplatin</l><r>esplatin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esponchar"><p><l>esponch</l><r>esponch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esporgar"><p><l>esporg</l><r>esporg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esportillar"><p><l>esportill</l><r>esportill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espotrecar"><p><l>espotre</l><r>espotre</r></p><par n="trafu/car__vblex"/></e>
+<e lm="espunchigar"><p><l>espunchig</l><r>espunchig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="espurnallar"><p><l>espurnall</l><r>espurnall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espurnar"><p><l>espurn</l><r>espurn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esqueferar"><p><l>esquefer</l><r>esquefer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esradigar"><p><l>esradig</l><r>esradig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="estabornar"><p><l>estaborn</l><r>estaborn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estacionar"><p><l>estacion</l><r>estacion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estampar"><p><l>estamp</l><r>estamp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estarnar"><p><l>estarn</l><r>estarn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estarnudar"><p><l>estarnud</l><r>estarnud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estibar"><p><l>estib</l><r>estib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estillar"><p><l>estill</l><r>estill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estimular"><p><l>estimul</l><r>estimul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estipular"><p><l>estipul</l><r>estipul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estolocar"><p><l>estolo</l><r>estolo</r></p><par n="trafu/car__vblex"/></e>
+<e lm="estozolar"><p><l>estozol</l><r>estozol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrafallar"><p><l>estrafall</l><r>estrafall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estragar"><p><l>estrag</l><r>estrag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="estrancar"><p><l>estran</l><r>estran</r></p><par n="trafu/car__vblex"/></e>
+<e lm="estrangular"><p><l>estrangul</l><r>estrangul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrelar"><p><l>estrel</l><r>estrel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estribar"><p><l>estrib</l><r>estrib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrimar"><p><l>estrim</l><r>estrim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrincholar"><p><l>estrinchol</l><r>estrinchol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estronchar"><p><l>estronch</l><r>estronch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esturrufar"><p><l>esturruf</l><r>esturruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esvenar"><p><l>esven</l><r>esven</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esventar"><p><l>esvent</l><r>esvent</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esviellar"><p><l>esviell</l><r>esviell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esvirar"><p><l>esvir</l><r>esvir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eszarrallar"><p><l>eszarrall</l><r>eszarrall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="eviscerar"><p><l>eviscer</l><r>eviscer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="exacerbar"><p><l>exacerb</l><r>exacerb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fayenar"><p><l>fayen</l><r>fayen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fechinar"><p><l>fechin</l><r>fechin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fegurar"><p><l>fegur</l><r>fegur</r></p><par n="cant/ar__vblex"/></e>
+<e lm="femar"><p><l>fem</l><r>fem</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fermar"><p><l>ferm</l><r>ferm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="festellar"><p><l>festell</l><r>festell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fichar"><p><l>fich</l><r>fich</r></p><par n="cant/ar__vblex"/></e>
+<e lm="filmar"><p><l>film</l><r>film</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fincar"><p><l>fin</l><r>fin</r></p><par n="trafu/car__vblex"/></e>
+<e lm="fochar"><p><l>foch</l><r>foch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="folgar"><p><l>folg</l><r>folg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="follar"><p><l>foll</l><r>foll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="forgar"><p><l>forg</l><r>forg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="foricar"><p><l>fori</l><r>fori</r></p><par n="trafu/car__vblex"/></e>
+<e lm="formular"><p><l>formul</l><r>formul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="frecar"><p><l>fre</l><r>fre</r></p><par n="trafu/car__vblex"/></e>
+<e lm="fulminar"><p><l>fulmin</l><r>fulmin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="gallar"><p><l>gall</l><r>gall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="gatular"><p><l>gatul</l><r>gatul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="gorgollar"><p><l>gorgoll</l><r>gorgoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="grallar"><p><l>grall</l><r>grall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="granar"><p><l>gran</l><r>gran</r></p><par n="cant/ar__vblex"/></e>
+<e lm="gribar"><p><l>grib</l><r>grib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="grillonar"><p><l>grillon</l><r>grillon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="guaimar"><p><l>guaim</l><r>guaim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="homologar"><p><l>homolog</l><r>homolog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="igualar"><p><l>igual</l><r>igual</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ilusionar"><p><l>ilusion</l><r>ilusion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="imperar"><p><l>imper</l><r>imper</r></p><par n="cant/ar__vblex"/></e>
+<e lm="importunar"><p><l>importun</l><r>importun</r></p><par n="cant/ar__vblex"/></e>
+<e lm="incinerar"><p><l>inciner</l><r>inciner</r></p><par n="cant/ar__vblex"/></e>
+<e lm="incoar"><p><l>inco</l><r>inco</r></p><par n="cant/ar__vblex"/></e>
+<e lm="increpar"><p><l>increp</l><r>increp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="inculpar"><p><l>inculp</l><r>inculp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="infestar"><p><l>infest</l><r>infest</r></p><par n="cant/ar__vblex"/></e>
+<e lm="insubordinar"><p><l>insubordin</l><r>insubordin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="insuflar"><p><l>insufl</l><r>insufl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="intimar"><p><l>intim</l><r>intim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="irrigar"><p><l>irrig</l><r>irrig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="ixambrar"><p><l>ixambr</l><r>ixambr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixaringar"><p><l>ixaring</l><r>ixaring</r></p><par n="pag/ar__vblex"/></e>
+<e lm="ixarnar"><p><l>ixarn</l><r>ixarn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixarramar"><p><l>ixarram</l><r>ixarram</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixarticar"><p><l>ixarti</l><r>ixarti</r></p><par n="trafu/car__vblex"/></e>
+<e lm="ixolomar"><p><l>ixolom</l><r>ixolom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixolorar"><p><l>ixolor</l><r>ixolor</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixorrontar"><p><l>ixorront</l><r>ixorront</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixulufrar"><p><l>ixulufr</l><r>ixulufr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="jopar"><p><l>jop</l><r>jop</r></p><par n="cant/ar__vblex"/></e>
+<e lm="lapidar"><p><l>lapid</l><r>lapid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="lechislar"><p><l>lechisl</l><r>lechisl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="lechitimar"><p><l>lechitim</l><r>lechitim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="legar"><p><l>leg</l><r>leg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="libar"><p><l>lib</l><r>lib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ligar"><p><l>lig</l><r>lig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="macullar"><p><l>macull</l><r>macull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="maigar"><p><l>maig</l><r>maig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="malfarchar"><p><l>malfarch</l><r>malfarch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="manchar"><p><l>manch</l><r>manch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mancomunar"><p><l>mancomun</l><r>mancomun</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mantornar"><p><l>mantorn</l><r>mantorn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="manullar"><p><l>manull</l><r>manull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="maquinar"><p><l>maquin</l><r>maquin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="martillar"><p><l>martill</l><r>martill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mastecar"><p><l>maste</l><r>maste</r></p><par n="trafu/car__vblex"/></e>
+<e lm="merar"><p><l>mer</l><r>mer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="minar"><p><l>min</l><r>min</r></p><par n="cant/ar__vblex"/></e>
+<e lm="moricherar"><p><l>moricher</l><r>moricher</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mostrar"><p><l>mostr</l><r>mostr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mugar"><p><l>mug</l><r>mug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="nacerar"><p><l>nacer</l><r>nacer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="nafrar"><p><l>nafr</l><r>nafr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="naufragar"><p><l>naufrag</l><r>naufrag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="niedar"><p><l>nied</l><r>nied</r></p><par n="cant/ar__vblex"/></e>
+<e lm="obnubilar"><p><l>obnubil</l><r>obnubil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ocasionar"><p><l>ocasion</l><r>ocasion</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ofrendar"><p><l>ofrend</l><r>ofrend</r></p><par n="cant/ar__vblex"/></e>
+<e lm="orchegar"><p><l>orcheg</l><r>orcheg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="osificar"><p><l>osifi</l><r>osifi</r></p><par n="trafu/car__vblex"/></e>
+<e lm="oxichenar"><p><l>oxichen</l><r>oxichen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="parizonar"><p><l>parizon</l><r>parizon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="patrocinar"><p><l>patrocin</l><r>patrocin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="patrullar"><p><l>patrull</l><r>patrull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pecicar"><p><l>peci</l><r>peci</r></p><par n="trafu/car__vblex"/></e>
+<e lm="penar"><p><l>pen</l><r>pen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pentinar"><p><l>pentin</l><r>pentin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="periglar"><p><l>perigl</l><r>perigl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="permudar"><p><l>permud</l><r>permud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="perpagar"><p><l>perpag</l><r>perpag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="perseverar"><p><l>persever</l><r>persever</r></p><par n="cant/ar__vblex"/></e>
+<e lm="perturbar"><p><l>perturb</l><r>perturb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="petenar"><p><l>peten</l><r>peten</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pilmar"><p><l>pilm</l><r>pilm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pinchar"><p><l>pinch</l><r>pinch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pingar"><p><l>ping</l><r>ping</r></p><par n="pag/ar__vblex"/></e>
+<e lm="pispar"><p><l>pisp</l><r>pisp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="plasmar"><p><l>plasm</l><r>plasm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="plumar"><p><l>plum</l><r>plum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pollar"><p><l>poll</l><r>poll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="porgar"><p><l>porg</l><r>porg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="porlongar"><p><l>porlong</l><r>porlong</r></p><par n="pag/ar__vblex"/></e>
+<e lm="postergar"><p><l>posterg</l><r>posterg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="prechudgar"><p><l>prechudg</l><r>prechudg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="predestinar"><p><l>predestin</l><r>predestin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="predeterminar"><p><l>predetermin</l><r>predetermin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pregonar"><p><l>pregon</l><r>pregon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="prendar"><p><l>prend</l><r>prend</r></p><par n="cant/ar__vblex"/></e>
+<e lm="presguardar"><p><l>presguard</l><r>presguard</r></p><par n="cant/ar__vblex"/></e>
+<e lm="prodigar"><p><l>prodig</l><r>prodig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="profanar"><p><l>profan</l><r>profan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="promanar"><p><l>proman</l><r>proman</r></p><par n="cant/ar__vblex"/></e>
+<e lm="promenar"><p><l>promen</l><r>promen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="promulgar"><p><l>promulg</l><r>promulg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="pronosticar"><p><l>pronosti</l><r>pronosti</r></p><par n="trafu/car__vblex"/></e>
+<e lm="propagar"><p><l>propag</l><r>propag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="propugnar"><p><l>propugn</l><r>propugn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pugnar"><p><l>pugn</l><r>pugn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="quebrar"><p><l>quebr</l><r>quebr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="querar"><p><l>quer</l><r>quer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="quillar"><p><l>quill</l><r>quill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rabanar"><p><l>raban</l><r>raban</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rachar"><p><l>rach</l><r>rach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="raciocinar"><p><l>raciocin</l><r>raciocin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rancallar"><p><l>rancall</l><r>rancall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rasclar"><p><l>rascl</l><r>rascl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="raspar"><p><l>rasp</l><r>rasp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reanimar"><p><l>reanim</l><r>reanim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rebailar"><p><l>rebail</l><r>rebail</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rebombar"><p><l>rebomb</l><r>rebomb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rebufar"><p><l>rebuf</l><r>rebuf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rebuscallar"><p><l>rebuscall</l><r>rebuscall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recalar"><p><l>recal</l><r>recal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recamar"><p><l>recam</l><r>recam</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recapitular"><p><l>recapitul</l><r>recapitul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rechenerar"><p><l>rechener</l><r>rechener</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rechumar"><p><l>rechum</l><r>rechum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rechumbelar"><p><l>rechumbel</l><r>rechumbel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reciclar"><p><l>recicl</l><r>recicl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recinglar"><p><l>recingl</l><r>recingl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recostar"><p><l>recost</l><r>recost</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recriminar"><p><l>recrimin</l><r>recrimin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="recrosidar"><p><l>recrosid</l><r>recrosid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="redallar"><p><l>redall</l><r>redall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="redolar"><p><l>redol</l><r>redol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="redoplar"><p><l>redopl</l><r>redopl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="refilar"><p><l>refil</l><r>refil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="refrenar"><p><l>refren</l><r>refren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="refricherar"><p><l>refricher</l><r>refricher</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reganchar"><p><l>reganch</l><r>reganch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reiterar"><p><l>reiter</l><r>reiter</r></p><par n="cant/ar__vblex"/></e>
+<e lm="relaminar"><p><l>relamin</l><r>relamin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="relaxar"><p><l>relax</l><r>relax</r></p><par n="cant/ar__vblex"/></e>
+<e lm="relegar"><p><l>releg</l><r>releg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="remanar"><p><l>reman</l><r>reman</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remerar"><p><l>remer</l><r>remer</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remirar"><p><l>remir</l><r>remir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remoldar"><p><l>remold</l><r>remold</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remolinar"><p><l>remolin</l><r>remolin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remudar"><p><l>remud</l><r>remud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remugar"><p><l>remug</l><r>remug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="remullar"><p><l>remull</l><r>remull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="renillar"><p><l>renill</l><r>renill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="renovar"><p><l>renov</l><r>renov</r></p><par n="cant/ar__vblex"/></e>
+<e lm="repechinar"><p><l>repechin</l><r>repechin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="repensar"><p><l>repens</l><r>repens</r></p><par n="cant/ar__vblex"/></e>
+<e lm="repinchar"><p><l>repinch</l><r>repinch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="replanar"><p><l>replan</l><r>replan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="repolidar"><p><l>repolid</l><r>repolid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reposar"><p><l>repos</l><r>repos</r></p><par n="cant/ar__vblex"/></e>
+<e lm="resobar"><p><l>resob</l><r>resob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="restollar"><p><l>restoll</l><r>restoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="retabillar"><p><l>retabill</l><r>retabill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="retastinar"><p><l>retastin</l><r>retastin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="retillar"><p><l>retill</l><r>retill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="retorcicar"><p><l>retorci</l><r>retorci</r></p><par n="trafu/car__vblex"/></e>
+<e lm="retumbar"><p><l>retumb</l><r>retumb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="revirar"><p><l>revir</l><r>revir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rezagar"><p><l>rezag</l><r>rezag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="rimar"><p><l>rim</l><r>rim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rinchar"><p><l>rinch</l><r>rinch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rinflar"><p><l>rinfl</l><r>rinfl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="robar"><p><l>rob</l><r>rob</r></p><par n="cant/ar__vblex"/></e>
+<e lm="robinar"><p><l>robin</l><r>robin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="roflar"><p><l>rofl</l><r>rofl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rollar"><p><l>roll</l><r>roll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rondar"><p><l>rond</l><r>rond</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rufar"><p><l>ruf</l><r>ruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rutilar"><p><l>rutil</l><r>rutil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sabonar"><p><l>sabon</l><r>sabon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sanar"><p><l>san</l><r>san</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sarrallar"><p><l>sarrall</l><r>sarrall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sarrenar"><p><l>sarren</l><r>sarren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="semellar"><p><l>semell</l><r>semell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="serenar"><p><l>seren</l><r>seren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="serollar"><p><l>seroll</l><r>seroll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="simular"><p><l>simul</l><r>simul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sobrecapar"><p><l>sobrecap</l><r>sobrecap</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sofrenar"><p><l>sofren</l><r>sofren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="subchugar"><p><l>subchug</l><r>subchug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="subordinar"><p><l>subordin</l><r>subordin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="surbar"><p><l>surb</l><r>surb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tachar"><p><l>tach</l><r>tach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tafalar"><p><l>tafal</l><r>tafal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="talochar"><p><l>taloch</l><r>taloch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tanar"><p><l>tan</l><r>tan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="templar"><p><l>templ</l><r>templ</r></p><par n="cant/ar__vblex"/></e>
+<e lm="terminar"><p><l>termin</l><r>termin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tibar"><p><l>tib</l><r>tib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tiellar"><p><l>tiell</l><r>tiell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="timar"><p><l>tim</l><r>tim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tombar"><p><l>tomb</l><r>tomb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tortular"><p><l>tortul</l><r>tortul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tramar"><p><l>tram</l><r>tram</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tramullar"><p><l>tramull</l><r>tramull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="transbordar"><p><l>transbord</l><r>transbord</r></p><par n="cant/ar__vblex"/></e>
+<e lm="traspelar"><p><l>traspel</l><r>traspel</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trasquirar"><p><l>trasquir</l><r>trasquir</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trastornar"><p><l>trastorn</l><r>trastorn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trasudar"><p><l>trasud</l><r>trasud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trepanar"><p><l>trepan</l><r>trepan</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trepar"><p><l>trep</l><r>trep</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trepidar"><p><l>trepid</l><r>trepid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trescolar"><p><l>trescol</l><r>trescol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tresminar"><p><l>tresmin</l><r>tresmin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tresmudar"><p><l>tresmud</l><r>tresmud</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trespalar"><p><l>trespal</l><r>trespal</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trespolar"><p><l>trespol</l><r>trespol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trillar"><p><l>trill</l><r>trill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tringlar"><p><l>tringl</l><r>tringl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tritolar"><p><l>tritol</l><r>tritol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trunfar"><p><l>trunf</l><r>trunf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tumar"><p><l>tum</l><r>tum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="turbar"><p><l>turb</l><r>turb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ultrachar"><p><l>ultrach</l><r>ultrach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="undular"><p><l>undul</l><r>undul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="usurpar"><p><l>usurp</l><r>usurp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="vagar"><p><l>vag</l><r>vag</r></p><par n="pag/ar__vblex"/></e>
+<e lm="varar"><p><l>var</l><r>var</r></p><par n="cant/ar__vblex"/></e>
+<e lm="varrenar"><p><l>varren</l><r>varren</r></p><par n="cant/ar__vblex"/></e>
+<e lm="venar"><p><l>ven</l><r>ven</r></p><par n="cant/ar__vblex"/></e>
+<e lm="vendemar"><p><l>vendem</l><r>vendem</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ventilar"><p><l>ventil</l><r>ventil</r></p><par n="cant/ar__vblex"/></e>
+<e lm="virolar"><p><l>virol</l><r>virol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="vulnerar"><p><l>vulner</l><r>vulner</r></p><par n="cant/ar__vblex"/></e>
+<e lm="xarringlar"><p><l>xarringl</l><r>xarringl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="xernecar"><p><l>xerne</l><r>xerne</r></p><par n="trafu/car__vblex"/></e>
+<e lm="xervigar"><p><l>xervig</l><r>xervig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="zabar"><p><l>zab</l><r>zab</r></p><par n="cant/ar__vblex"/></e>
+<e lm="zampar"><p><l>zamp</l><r>zamp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="zapucar"><p><l>zapu</l><r>zapu</r></p><par n="trafu/car__vblex"/></e>
+<e lm="zollar"><p><l>zoll</l><r>zoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="zorrupar"><p><l>zorrup</l><r>zorrup</r></p><par n="cant/ar__vblex"/></e>
+<e lm="zumbar"><p><l>zumb</l><r>zumb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="batollar" r="LR"><p><l>abatoll</l><r>batoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acamallonar" r="LR"><p><l>acaballon</l><r>acamallon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="caramullar" r="LR"><p><l>acaramull</l><r>caramull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="achenullar" r="LR"><p><l>achenoll</l><r>achenull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acetar" r="LR"><p><l>acid</l><r>acet</r></p><par n="cant/ar__vblex"/></e>
+<e lm="colchar" r="LR"><p><l>acolch</l><r>colch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="culpar" r="LR"><p><l>aculp</l><r>culp</r></p><par n="cant/ar__vblex"/></e>
+<e lm="alerar" r="LR"><p><l>aller</l><r>aler</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amidonar" r="LR"><p><l>almidon</l><r>amidon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="marguinar" r="LR"><p><l>amarguin</l><r>marguin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amollar" r="LR"><p><l>amold</l><r>amoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aneblar" r="LR"><p><l>aniebl</l><r>anebl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="niedar" r="LR"><p><l>anied</l><r>nied</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arramblar" r="LR"><p><l>arrampl</l><r>arrambl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="remolinar" r="LR"><p><l>arremolin</l><r>remolin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reparar" r="LR"><p><l>arrepar</l><r>repar</r></p><par n="cant/ar__vblex"/></e>
+<e lm="rollar" r="LR"><p><l>arruell</l><r>roll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atisbar" r="LR"><p><l>atif</l><r>atisb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="uixar" r="LR"><p><l>auch</l><r>uix</r></p><par n="cant/ar__vblex"/></e>
+<e lm="brilar" r="LR"><p><l>brill</l><r>bril</r></p><par n="cant/ar__vblex"/></e>
+<e lm="capitolar" r="LR"><p><l>capitul</l><r>capitol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="callar" r="LR"><p><l>cuall</l><r>call</r></p><par n="cant/ar__vblex"/></e>
+<e lm="debanar" r="LR"><p><l>depan</l><r>deban</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desacordar" r="LR"><p><l>desalcord</l><r>desacord</r></p><par n="cant/ar__vblex"/></e>
+<e lm="descuallar" r="LR"><p><l>descall</l><r>descuall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desfigurar" r="LR"><p><l>desfegur</l><r>desfigur</r></p><par n="cant/ar__vblex"/></e>
+<e lm="disipar" r="LR"><p><l>desip</l><r>disip</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empantullar" r="LR"><p><l>empandull</l><r>empantull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="empapuzar" r="LR"><p><l>empapuch</l><r>empapuz</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pilmar" r="LR"><p><l>empilm</l><r>pilm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encibar" r="LR"><p><l>enceb</l><r>encib</r></p><par n="cant/ar__vblex"/></e>
+<e lm="engarcholar" r="LR"><p><l>engayol</l><r>engarchol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="reblar" r="LR"><p><l>enrebl</l><r>rebl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enturrufar" r="LR"><p><l>entorruf</l><r>enturruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="entremezclar" r="LR"><p><l>entremescl</l><r>entremezcl</r></p><par n="cant/ar__vblex"/></e>
+<e lm="virolar" r="LR"><p><l>envirol</l><r>virol</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enviduar" r="LR"><p><l>enviud</l><r>envidu</r></p><par n="cant/ar__vblex"/></e>
+<e lm="barrachar" r="LR"><p><l>esbarrach</l><r>barrach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbrumar" r="LR"><p><l>esbrom</l><r>esbrum</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esbudillar" r="LR"><p><l>esbudell</l><r>esbudill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="escudillar" r="LR"><p><l>escodill</l><r>escudill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfilorchar" r="LR"><p><l>esfiloch</l><r>esfilorch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfarachar" r="LR"><p><l>esforach</l><r>esfarach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfollar" r="LR"><p><l>esfull</l><r>esfoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esgarranchar" r="LR"><p><l>esgarrinch</l><r>esgarranch</r></p><par n="cant/ar__vblex"/></e>
+<e lm="mermar" r="LR"><p><l>esmerm</l><r>merm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desparellar" r="LR"><p><l>esparell</l><r>desparell</r></p><par n="cant/ar__vblex"/></e>
+<e lm="despeinar" r="LR"><p><l>espein</l><r>despein</r></p><par n="cant/ar__vblex"/></e>
+<e lm="especular" r="LR"><p><l>espicul</l><r>especul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espegollar" r="LR"><p><l>espioll</l><r>espegoll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="destornillar" r="LR"><p><l>estornill</l><r>destornill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esturrufar" r="LR"><p><l>estorruf</l><r>esturruf</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrimar" r="LR"><p><l>estrem</l><r>estrim</r></p><par n="cant/ar__vblex"/></e>
+<e lm="estrafallar" r="LR"><p><l>estrifall</l><r>estrafall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desyermar" r="LR"><p><l>esyerm</l><r>desyerm</r></p><par n="cant/ar__vblex"/></e>
+<e lm="fayenar" r="LR"><p><l>fain</l><r>fayen</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esfarachar" r="LR"><p><l>forach</l><r>esfarach</r></p><par n="cant/ar__vblex"/></e>
+<e lm="interesar" r="LR"><p><l>intres</l><r>interes</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixambrar" r="LR"><p><l>ixamen</l><r>ixambr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixulufrar" r="LR"><p><l>ixolufr</l><r>ixulufr</r></p><par n="cant/ar__vblex"/></e>
+<e lm="macullar" r="LR"><p><l>magoll</l><r>macull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="martillar" r="LR"><p><l>martell</l><r>martill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esnavesar" r="LR"><p><l>naves</l><r>esnaves</r></p><par n="cant/ar__vblex"/></e>
+<e lm="undular" r="LR"><p><l>ondul</l><r>undul</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pentinar" r="LR"><p><l>pein</l><r>pentin</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arrebullar" r="LR"><p><l>rebull</l><r>arrebull</r></p><par n="cant/ar__vblex"/></e>
+<e lm="renillar" r="LR"><p><l>renchil</l><r>renill</r></p><par n="cant/ar__vblex"/></e>
+<e lm="repolidar" r="LR"><p><l>repolind</l><r>repolid</r></p><par n="cant/ar__vblex"/></e>
+<e lm="respectar" r="LR"><p><l>respet</l><r>respect</r></p><par n="cant/ar__vblex"/></e>
+<e lm="surbar" r="LR"><p><l>sorb</l><r>surb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="serollar" r="LR"><p><l>soroll</l><r>seroll</r></p><par n="cant/ar__vblex"/></e>
+<e lm="taxar" r="LR"><p><l>tas</l><r>tax</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atrallar" r="LR"><p><l>trall</l><r>atrall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="atramallar" r="LR"><p><l>tramall</l><r>atramall</r></p><par n="cant/ar__vblex"/></e>
+<e lm="trastornar" r="LR"><p><l>trestorn</l><r>trastorn</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sabonar" r="LR"><p><l>xabon</l><r>sabon</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixolomar" r="LR"><p><l>xolom</l><r>ixolom</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixolorar" r="LR"><p><l>xolor</l><r>ixolor</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ixorrontar" r="LR"><p><l>xorrond</l><r>ixorront</r></p><par n="cant/ar__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="esmatucar" r="LR"><p><l>esmati</l><r>esmatu</r></p><par n="trafu/car__vblex"/></e>
+<e lm="espotrecar" r="LR"><p><l>espotri</l><r>espotre</r></p><par n="trafu/car__vblex"/></e>
+<e lm="pronosticar" r="LR"><p><l>pornosti</l><r>pronosti</r></p><par n="trafu/car__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="ixarticar" r="LR"><p><l>xarti</l><r>ixarti</r></p><par n="trafu/car__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="buegar" r="LR"><p><l>abueg</l><r>bueg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="abonyegar" r="LR"><p><l>abunyeg</l><r>abonyeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="mugar" r="LR"><p><l>amug</l><r>mug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="desanyudar" r="LR"><p><l>desnug</l><r>desanyud</r></p><par n="pag/ar__vblex"/></e>
+<e lm="embonyegar" r="LR"><p><l>embunyeg</l><r>embonyeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="enchuncar" r="LR"><p><l>enchung</l><r>enchunc</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esbulligar" r="LR"><p><l>esbellug</l><r>esbullig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="esbulligar" r="LR"><p><l>esbollig</l><r>esbullig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="espunchigar" r="LR"><p><l>espuncheg</l><r>espunchig</r></p><par n="pag/ar__vblex"/></e>
+<e lm="estarnudar" r="LR"><p><l>estarnug</l><r>estarnud</r></p><par n="pag/ar__vblex"/></e>
+<e lm="foricar" r="LR"><p><l>forig</l><r>foric</r></p><par n="pag/ar__vblex"/></e>
+<e lm="ixarticar" r="LR"><p><l>ixartig</l><r>ixartic</r></p><par n="pag/ar__vblex"/></e>
+<e lm="mastecar" r="LR"><p><l>masteg</l><r>mastec</r></p><par n="pag/ar__vblex"/></e>
+<e lm="anyudar" r="LR"><p><l>nug</l><r>anyud</r></p><par n="pag/ar__vblex"/></e>
+<e lm="arremangar" r="LR"><p><l>remang</l><r>arremang</r></p><par n="pag/ar__vblex"/></e>
+<e lm="arrugar" r="LR"><p><l>rug</l><r>arrug</r></p><par n="pag/ar__vblex"/></e>
+<e lm="ixaringar" r="LR"><p><l>xaring</l><r>ixaring</r></p><par n="pag/ar__vblex"/></e>
+
+<e lm="alarguir"><p><l>alarg</l><r>alarg</r></p><par n="disting/uir__vblex"/></e>
+<e lm="auguanevar"><p><l>auguan</l><r>auguan</r></p><par n="n/evar__vblex"/></e>
+<e lm="embuyir"><p><l>embu</l><r>embu</r></p><par n="inclu/ir__vblex"/></e>
+<e lm="enducir"><p><l>endu</l><r>endu</r></p><par n="dedu/cir__vblex"/></e>
+<e lm="enflaquir"><p><l>enfla</l><r>enfla</r></p><par n="enri/quir__vblex"/></e>
+<e lm="espender"><p><l>espend</l><r>espend</r></p><par n="vend/er__vblex"/></e>
+<e lm="refogar"><p><l>refog</l><r>refog</r></p><par n="pag/ar__vblex"/></e>
+<e lm="retribuyir"><p><l>retribu</l><r>retribu</r></p><par n="inclu/ir__vblex"/></e>
+<e lm="revender"><p><l>revend</l><r>revend</r></p><par n="vend/er__vblex"/></e>
+<e lm="treslucir"><p><l>treslu</l><r>treslu</r></p><par n="dedu/cir__vblex"/></e>
+<e lm="buegar" r="LR">       <p><l>bog</l>        <r>bueg</r></p><par n="arroceg/ar_nd__vblex"/></e>
+<e lm="buegar" r="LR">       <p><l>bueg</l>       <r>bueg</r></p><par n="arrocieg/o_d__vblex"/></e>
+<e lm="replegar" r="LR"><p><l>arrepleg</l><r>repleg</r></p><par n="pag/ar__vblex"/></e>
+
+<e lm="aforzar"><i>afor</i><par n="almor/zar_nd__vblex"/></e>
+<e lm="aforzar"><p><l>afuer</l><r>afor</r></p><par n="almuer/zo_d__vblex"/></e>
+<e lm="aforzar" r="LR"><i>afor</i><par n="ca/zar__vblex"/></e>
+<e lm="desasperanzar"><i>desasperan</i><par n="ca/zar__vblex"/></e>
+<e lm="rediculizar"><i>rediculi</i><par n="ca/zar__vblex"/></e>
+
+<e lm="empezar"><p><l>empe</l><r>empe</r></p><par n="almor/zar_nd__vblex"/></e>
+<e lm="empezar"><p><l>empie</l><r>empe</r></p><par n="almuer/zo_d__vblex"/></e>
+<e lm="empezar" r="LR"><p><l>empe</l><r>empe</r></p><par n="ca/zar__vblex"/></e>
+
+
+
+
+
+
+
+<e lm="colgar"><i>c</i><par n="c/olgar__vblex"/></e>
+<e lm="escolgar"><i>esc</i><par n="c/olgar__vblex"/></e>
+
+<e lm="encomenzar"><i>encom</i><par n="encom/enzar__vblex"/></e>
+<e lm="encomenzar" r="LR"><p><l>escom</l><r>encom</r></p><par n="encom/enzar__vblex"/></e>
+
+<e lm="sufrir" r="LR"><i>s</i><par n="s/ofrir__vblex"/></e>
+<e lm="polir"><i>p</i><par n="p/olir__vblex"/></e>
+<e lm="repolir"><i>rep</i><par n="p/olir__vblex"/></e>
+
+<e lm="aburrir"><p><l>aburr</l><r>aburr</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="amanir"><p><l>aman</l><r>aman</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="atapir"><p><l>atap</l><r>atap</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="capir"><p><l>cap</l><r>cap</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="cruixir"><p><l>cruix</l><r>cruix</r></p><par n="viv/ir__vblex"/></e>
+<e lm="desguarnir"><p><l>desguarn</l><r>desguarn</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="embutir"><p><l>embut</l><r>embut</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="enfornir"><p><l>enforn</l><r>enforn</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="enfortir"><p><l>enfort</l><r>enfort</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="enrestir"><p><l>enrest</l><r>enrest</r></p><par n="viv/ir__vblex"/></e>
+<e lm="esbutir"><p><l>esbut</l><r>esbut</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="esparbutir"><p><l>esparbut</l><r>esparbut</r></p><par n="viv/ir__vblex"/></e>
+<e lm="espernir"><p><l>espern</l><r>espern</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="espesir"><p><l>espes</l><r>espes</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="estrenyir"><p><l>estreny</l><r>estreny</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="guarir"><p><l>guar</l><r>guar</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="incurrir"><p><l>incurr</l><r>incurr</r></p><par n="viv/ir__vblex"/></e>
+<e lm="investir"><p><l>inv</l><r>inv</r></p><par n="v/estir__vblex"/></e>
+<e lm="irrumpir"><p><l>irrump</l><r>irrump</r></p><par n="viv/ir__vblex"/></e>
+<e lm="marrir"><p><l>marr</l><r>marr</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="punir"><p><l>pun</l><r>pun</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="rebustir"><p><l>rebust</l><r>rebust</r></p><par n="viv/ir__vblex"/></e>
+<e lm="reincidir"><p><l>reincid</l><r>reincid</r></p><par n="viv/ir__vblex"/></e>
+<e lm="rendir"><p><l>r</l><r>r</r></p><par n="r/endir__vblex"/></e>
+<e lm="rotir"><p><l>rot</l><r>rot</r></p><par n="sent/ir_nd__vblex"/></e>
+<e r="LR" lm="rotir"><p><l>rut</l><r>rot</r></p><par n="sent/ir_nd__vblex"/></e>
+<e lm="rotir"><p><l>rut</l><r>rot</r></p><par n="sient/o_d__vblex"/></e>
+<e lm="rotir"><p><l>rut</l><r>rot</r></p><par n="sint/ié_cv__vblex"/></e>
+<e r="LR" lm="rotir"><p><l>rot</l><r>rot</r></p><par n="sint/ié_cv__vblex"/></e>
+<e lm="aburrir" r="LR"><p><l>aborr</l><r>aburr</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="acudir" r="LR"><p><l>acod</l><r>acud</r></p><par n="viv/ir__vblex"/></e>
+<e lm="marrir" r="LR"><p><l>amarr</l><r>marr</r></p><par n="aclar/ir__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="cruixir" r="LR"><p><l>cluix</l><r>cruix</r></p><par n="viv/ir__vblex"/></e>
+<e lm="embutir" r="LR"><p><l>embot</l><r>embut</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="pudir" r="LR"><p><l>emput</l><r>pud</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="enfornir" r="LR"><p><l>enfurn</l><r>enforn</r></p><par n="aclar/ir__vblex"/></e>
+<e lm="desmentir" r="LR"><p><l>esment</l><r>desment</r></p><par n="viv/ir__vblex"/></e>
+<e lm="pudir" r="LR"><p><l>put</l><r>pud</r></p><par n="viv/ir__vblex"/></e>
+<e lm="rotir" r="LR"><p><l>rut</l><r>rot</r></p><par n="sent/ir_nd__vblex"/></e>
+<e r="LR" lm="rotir"><p><l>rut</l><r>rot</r></p><par n="sent/ir_nd__vblex"/></e>
+<e lm="rotir" r="LR"><p><l>rut</l><r>rot</r></p><par n="sient/o_d__vblex"/></e>
+<e lm="rotir" r="LR"><p><l>rut</l><r>rot</r></p><par n="sint/ié_cv__vblex"/></e>
+<e r="LR" lm="rotir"><p><l>rut</l><r>rot</r></p><par n="sint/ié_cv__vblex"/></e>
+<e lm="oyir" r="LR"><p><l>ud</l><r>oy</r></p><par n="viv/ir__vblex"/></e>
+
+<e lm="abofetiar"><p><l>abofet</l><r>abofet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acaciar"><p><l>acac</l><r>acac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acaniciar"><p><l>acanic</l><r>acanic</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acantalaciar"><p><l>acantalac</l><r>acantalac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acantaliar"><p><l>acantal</l><r>acantal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acariciar"><p><l>acaric</l><r>acaric</r></p><par n="clar/iar__vblex"/></e>
+<e lm="achenciar"><p><l>achenci</l><r>achenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="achusticiar"><p><l>achustici</l><r>achustici</r></p><par n="cant/ar__vblex"/></e>
+<e lm="acotraciar"><p><l>acotraci</l><r>acotraci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="afiliar"><p><l>afil</l><r>afil</r></p><par n="clar/iar__vblex"/></e>
+<e lm="agazapiar"><p><l>agazap</l><r>agazap</r></p><par n="clar/iar__vblex"/></e>
+<e lm="agostiar"><p><l>agost</l><r>agost</r></p><par n="clar/iar__vblex"/></e>
+<e lm="agraciar"><p><l>agraci</l><r>agraci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="agremiar"><p><l>agremi</l><r>agremi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="agriar"><p><l>agr</l><r>agr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="aladiar"><p><l>alad</l><r>alad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="alcagüetiar"><p><l>alcagüet</l><r>alcagüet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="aletiar"><p><l>alet</l><r>alet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="aliar"><p><l>al</l><r>al</r></p><par n="esp/iar__vblex"/></e>
+
+<e lm="alparciar"><p><l>alparc</l><r>alparc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="amorosiar"><p><l>amoros</l><r>amoros</r></p><par n="clar/iar__vblex"/></e>
+<e lm="amorriar"><p><l>amorri</l><r>amorri</r></p><par n="cant/ar__vblex"/></e>
+<e lm="anconiar"><p><l>ancon</l><r>ancon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="andalociar"><p><l>andaloci</l><r>andaloci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="andurriar"><p><l>andurr</l><r>andurr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="anestesiar"><p><l>anestesi</l><r>anestesi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="angluciar"><p><l>angluci</l><r>angluci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="anguniar"><p><l>anguni</l><r>anguni</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ansiar"><p><l>ans</l><r>ans</r></p><par n="esp/iar__vblex"/></e>
+<e lm="anzoniar"><p><l>anzon</l><r>anzon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="apariar"><p><l>apar</l><r>apar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="apurriar"><p><l>apurr</l><r>apurr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="arboliar"><p><l>arbol</l><r>arbol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="arenguiar"><p><l>arengu</l><r>arengu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="arguiniar"><p><l>arguin</l><r>arguin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="arquiar"><p><l>arqu</l><r>arqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="arreciar"><p><l>arreci</l><r>arreci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="arriar"><p><l>arr</l><r>arr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="asoliar"><p><l>asol</l><r>asol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ataluciar"><p><l>ataluc</l><r>ataluc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="atoscaciar"><p><l>atoscac</l><r>atoscac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="atrapaciar"><p><l>atrapac</l><r>atrapac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="babiar"><p><l>bab</l><r>bab</r></p><par n="clar/iar__vblex"/></e>
+<e lm="baladriar"><p><l>baladr</l><r>baladr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="balloquiar"><p><l>balloqu</l><r>balloqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bandiar"><p><l>band</l><r>band</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bandoliar"><p><l>bandol</l><r>bandol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bandunguiar"><p><l>bandungu</l><r>bandungu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="baquetiar"><p><l>baquet</l><r>baquet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="barbiar"><p><l>barb</l><r>barb</r></p><par n="clar/iar__vblex"/></e>
+<e lm="barriar"><p><l>barr</l><r>barr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="baruquiar"><p><l>baruqu</l><r>baruqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bataquiar"><p><l>bataqu</l><r>bataqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="batuquiar"><p><l>batuqu</l><r>batuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="besotiar"><p><l>besot</l><r>besot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bimboliar"><p><l>bimbol</l><r>bimbol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="blandiar"><p><l>bland</l><r>bland</r></p><par n="clar/iar__vblex"/></e>
+<e lm="blanquiar"><p><l>blanqu</l><r>blanqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bocarraniar"><p><l>bocarran</l><r>bocarran</r></p><par n="clar/iar__vblex"/></e>
+<e lm="boconiar"><p><l>bocon</l><r>bocon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="boguiar"><p><l>bogu</l><r>bogu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="boicotiar"><p><l>boicot</l><r>boicot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bombiar"><p><l>bomb</l><r>bomb</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bomboloniar"><p><l>bombolon</l><r>bombolon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="boquiar"><p><l>boqu</l><r>boqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bordiar"><p><l>bord</l><r>bord</r></p><par n="clar/iar__vblex"/></e>
+<e lm="botiar"><p><l>bot</l><r>bot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="braciar"><p><l>brac</l><r>brac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bromiar"><p><l>brom</l><r>brom</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bronquiar"><p><l>bronqu</l><r>bronqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="burciar"><p><l>burc</l><r>burc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="burniar"><p><l>burn</l><r>burn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cacoliar"><p><l>cacol</l><r>cacol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cafetiar"><p><l>cafet</l><r>cafet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="calciar"><p><l>calc</l><r>calc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="caldiar"><p><l>cald</l><r>cald</r></p><par n="clar/iar__vblex"/></e>
+<e lm="calumniar"><p><l>calumn</l><r>calumn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="camanduliar"><p><l>camandul</l><r>camandul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="camburriar"><p><l>camburr</l><r>camburr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="candaniar"><p><l>candan</l><r>candan</r></p><par n="clar/iar__vblex"/></e>
+<e lm="candiletiar"><p><l>candilet</l><r>candilet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cantaruliar"><p><l>cantarul</l><r>cantarul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cantiar"><p><l>cant</l><r>cant</r></p><par n="clar/iar__vblex"/></e>
+<e lm="canturriar"><p><l>canturr</l><r>canturr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="canturrutiar"><p><l>canturrut</l><r>canturrut</r></p><par n="clar/iar__vblex"/></e>
+<e lm="capitaniar"><p><l>capitan</l><r>capitan</r></p><par n="clar/iar__vblex"/></e>
+<e lm="capuciar"><p><l>capuc</l><r>capuc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="caragoliar"><p><l>caragol</l><r>caragol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carcaniar"><p><l>carcan</l><r>carcan</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carcariar"><p><l>carcar</l><r>carcar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cariar"><p><l>car</l><r>car</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carraciar"><p><l>carrac</l><r>carrac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carramatiar"><p><l>carramat</l><r>carramat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carranquiar"><p><l>carranqu</l><r>carranqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carrusquiar"><p><l>carrusqu</l><r>carrusqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cascabeliar"><p><l>cascabel</l><r>cascabel</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cazoletiar"><p><l>cazolet</l><r>cazolet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ceciar"><p><l>cec</l><r>cec</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cendelliar"><p><l>cendell</l><r>cendell</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chafardiar"><p><l>chafard</l><r>chafard</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chagandiar"><p><l>chagand</l><r>chagand</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chandriar"><p><l>chandr</l><r>chandr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chapaletiar"><p><l>chapalet</l><r>chapalet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chapiar"><p><l>chap</l><r>chap</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chapurriar"><p><l>chapurr</l><r>chapurr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chaputiar"><p><l>chaput</l><r>chaput</r></p><par n="clar/iar__vblex"/></e>
+<e lm="charrutiar"><p><l>charrut</l><r>charrut</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chasquiar"><p><l>chasqu</l><r>chasqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chichoniar"><p><l>chichon</l><r>chichon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chifletiar"><p><l>chiflet</l><r>chiflet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chimoliar"><p><l>chimol</l><r>chimol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chinchorriar"><p><l>chinchorr</l><r>chinchorr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chipiar"><p><l>chip</l><r>chip</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chotiar"><p><l>chot</l><r>chot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chudiguiar"><p><l>chudigu</l><r>chudigu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chugarriar"><p><l>chugarr</l><r>chugarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chugatiar"><p><l>chugat</l><r>chugat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chumiar"><p><l>chum</l><r>chum</r></p><par n="clar/iar__vblex"/></e>
+<e lm="churrotiar"><p><l>churrot</l><r>churrot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cochamandriar"><p><l>cochamandr</l><r>cochamandr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cocharriar"><p><l>cocharr</l><r>cocharr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cociniar"><p><l>cocin</l><r>cocin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="codetiar"><p><l>codet</l><r>codet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="codiar"><p><l>cod</l><r>cod</r></p><par n="clar/iar__vblex"/></e>
+<e lm="colechiar"><p><l>colechi</l><r>colechi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="coloriar"><p><l>color</l><r>color</r></p><par n="clar/iar__vblex"/></e>
+<e lm="comencipiar"><p><l>comencipi</l><r>comencipi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="comerciar"><p><l>comerci</l><r>comerci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="conferenciar"><p><l>conferenci</l><r>conferenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="congraciar"><p><l>congraci</l><r>congraci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="contorniar"><p><l>contorn</l><r>contorn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="contrabalanciar"><p><l>contrabalanc</l><r>contrabalanc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="contrariar"><p><l>contrari</l><r>contrari</r></p><par n="cant/ar__vblex"/></e>
+<e lm="coriar"><p><l>cor</l><r>cor</r></p><par n="clar/iar__vblex"/></e>
+<e lm="corniar"><p><l>corn</l><r>corn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="corretiar"><p><l>corret</l><r>corret</r></p><par n="clar/iar__vblex"/></e>
+<e lm="corribandiar"><p><l>corriband</l><r>corriband</r></p><par n="clar/iar__vblex"/></e>
+<e lm="costiar"><p><l>cost</l><r>cost</r></p><par n="clar/iar__vblex"/></e>
+<e lm="costodiar"><p><l>costodi</l><r>costodi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="cotorriar"><p><l>cotorr</l><r>cotorr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cuartiar"><p><l>cuart</l><r>cuart</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cucutiar"><p><l>cucut</l><r>cucut</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cullebriar"><p><l>cullebr</l><r>cullebr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cuquiar"><p><l>cuqu</l><r>cuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="dandaliar"><p><l>dandal</l><r>dandal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="descudiar"><p><l>descud</l><r>descud</r></p><par n="clar/iar__vblex"/></e>
+<e lm="desgraciar"><p><l>desgraci</l><r>desgraci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desmenuciar"><p><l>desmenuc</l><r>desmenuc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="despiar"><p><l>desp</l><r>desp</r></p><par n="esp/iar__vblex"/></e>
+<e lm="desprestichiar"><p><l>desprestichi</l><r>desprestichi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="disociar"><p><l>disoci</l><r>disoci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="dispreciar"><p><l>dispreci</l><r>dispreci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="dolentiar"><p><l>dolent</l><r>dolent</r></p><par n="clar/iar__vblex"/></e>
+<e lm="embudiar"><p><l>embud</l><r>embud</r></p><par n="clar/iar__vblex"/></e>
+<e lm="encordiar"><p><l>encordi</l><r>encordi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="encorniar"><p><l>encorn</l><r>encorn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="enrabiar"><p><l>enrabi</l><r>enrabi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="enreciar"><p><l>enreci</l><r>enreci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ensoniar"><p><l>enson</l><r>enson</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esbarafundiar"><p><l>esbarafund</l><r>esbarafund</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esbarranquiar"><p><l>esbarranqu</l><r>esbarranqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esbarriar"><p><l>esbarr</l><r>esbarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esbaruquiar"><p><l>esbaruqu</l><r>esbaruqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="escaciar"><p><l>escac</l><r>escac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="escaliar"><p><l>escal</l><r>escal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="escaufetiar"><p><l>escaufet</l><r>escaufet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esclamenciar"><p><l>esclamenc</l><r>esclamenc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="escopetiar"><p><l>escopet</l><r>escopet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="escornaciar"><p><l>escornac</l><r>escornac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esculipiar"><p><l>esculip</l><r>esculip</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esfarrabustiar"><p><l>esfarrabust</l><r>esfarrabust</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esferenciar"><p><l>esferenc</l><r>esferenc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esfuriar"><p><l>esfur</l><r>esfur</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esgarriar"><p><l>esgarr</l><r>esgarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esgolifiar"><p><l>esgolif</l><r>esgolif</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esgotaciar"><p><l>esgotac</l><r>esgotac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esmaliciar"><p><l>esmalic</l><r>esmalic</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esmediar"><p><l>esmedi</l><r>esmedi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espacenciar"><p><l>espacenci</l><r>espacenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="espalanciar"><p><l>espalanc</l><r>espalanc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espaldiar"><p><l>espald</l><r>espald</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espediar"><p><l>esped</l><r>esped</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esperdiciar"><p><l>esperdici</l><r>esperdici</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esplevizniar"><p><l>esplevizn</l><r>esplevizn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espoliar"><p><l>espol</l><r>espol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espolvaraciar"><p><l>espolvarac</l><r>espolvarac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espunchiquiar"><p><l>espunchiqu</l><r>espunchiqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espuntiar"><p><l>espunt</l><r>espunt</r></p><par n="clar/iar__vblex"/></e>
+<e lm="espurniar"><p><l>espurn</l><r>espurn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estalbiar"><p><l>estalbi</l><r>estalbi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="esterzoniar"><p><l>esterzon</l><r>esterzon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estizoniar"><p><l>estizon</l><r>estizon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estomaciar"><p><l>estomac</l><r>estomac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estraliar"><p><l>estral</l><r>estral</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estramaciar"><p><l>estramac</l><r>estramac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estriar"><p><l>estr</l><r>estr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estriboquiar"><p><l>estriboqu</l><r>estriboqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estrociar"><p><l>estroc</l><r>estroc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estroliquiar"><p><l>estroliqu</l><r>estroliqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estropiciar"><p><l>estropic</l><r>estropic</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estrucaciar"><p><l>estrucac</l><r>estrucac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esturrufiar"><p><l>esturruf</l><r>esturruf</r></p><par n="clar/iar__vblex"/></e>
+<e lm="estusiquiar"><p><l>estusiqu</l><r>estusiqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esvaciar"><p><l>esvac</l><r>esvac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esvariar"><p><l>esvar</l><r>esvar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esvolaciar"><p><l>esvolac</l><r>esvolac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esvolastriar"><p><l>esvolastr</l><r>esvolastr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="evidenciar"><p><l>evidenci</l><r>evidenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="falciar"><p><l>falc</l><r>falc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fanfarroniar"><p><l>fanfarron</l><r>fanfarron</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fantesiar"><p><l>fantes</l><r>fantes</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fastiar"><p><l>fast</l><r>fast</r></p><par n="clar/iar__vblex"/></e>
+<e lm="femiar"><p><l>fem</l><r>fem</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fermiar"><p><l>ferm</l><r>ferm</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ferretiar"><p><l>ferret</l><r>ferret</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ferrunchoniar"><p><l>ferrunchon</l><r>ferrunchon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ferumiar"><p><l>ferum</l><r>ferum</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fiar"><p><l>f</l><r>f</r></p><par n="esp/iar__vblex"/></e>
+<e lm="flamiar"><p><l>flam</l><r>flam</r></p><par n="clar/iar__vblex"/></e>
+<e lm="flaquiar"><p><l>flaqu</l><r>flaqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fociar"><p><l>foc</l><r>foc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="foguiar"><p><l>fogu</l><r>fogu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="foliar"><p><l>fol</l><r>fol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="follanquiar"><p><l>follanqu</l><r>follanqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="forciar"><p><l>forc</l><r>forc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="foriconiar"><p><l>foricon</l><r>foricon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="formatiar"><p><l>format</l><r>format</r></p><par n="clar/iar__vblex"/></e>
+<e lm="forniar"><p><l>forn</l><r>forn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="forquiar"><p><l>forqu</l><r>forqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fotiar"><p><l>fot</l><r>fot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="franquiar"><p><l>franqu</l><r>franqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fumarriar"><p><l>fumarr</l><r>fumarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="furoniar"><p><l>furon</l><r>furon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fustiar"><p><l>fust</l><r>fust</r></p><par n="clar/iar__vblex"/></e>
+<e lm="galapatiar"><p><l>galapat</l><r>galapat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="galapatoniar"><p><l>galapaton</l><r>galapaton</r></p><par n="clar/iar__vblex"/></e>
+<e lm="galbaniar"><p><l>galban</l><r>galban</r></p><par n="clar/iar__vblex"/></e>
+<e lm="galtiar"><p><l>galt</l><r>galt</r></p><par n="clar/iar__vblex"/></e>
+<e lm="gambadiar"><p><l>gambad</l><r>gambad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garbaixoniar"><p><l>garbaixon</l><r>garbaixon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garimboliar"><p><l>garimbol</l><r>garimbol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garradiar"><p><l>garrad</l><r>garrad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garrapiar"><p><l>garrap</l><r>garrap</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garraspiar"><p><l>garrasp</l><r>garrasp</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garriar"><p><l>garr</l><r>garr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garroniar"><p><l>garron</l><r>garron</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garruliar"><p><l>garrul</l><r>garrul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="goliar"><p><l>gol</l><r>gol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="golliar"><p><l>goll</l><r>goll</r></p><par n="clar/iar__vblex"/></e>
+<e lm="gotiar"><p><l>got</l><r>got</r></p><par n="clar/iar__vblex"/></e>
+<e lm="incendiar"><p><l>incendi</l><r>incendi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="irradiar"><p><l>irradi</l><r>irradi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="lampadiar"><p><l>lampad</l><r>lampad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lancetiar"><p><l>lancet</l><r>lancet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lanciar"><p><l>lanc</l><r>lanc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lapiar"><p><l>lap</l><r>lap</r></p><par n="clar/iar__vblex"/></e>
+<e lm="leliar"><p><l>lel</l><r>lel</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lezniar"><p><l>lezn</l><r>lezn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="liniar"><p><l>lin</l><r>lin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lobatiar"><p><l>lobat</l><r>lobat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="loquiar"><p><l>loqu</l><r>loqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="luciar"><p><l>luc</l><r>luc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="machuquiar"><p><l>machuqu</l><r>machuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="maitiniar"><p><l>maitin</l><r>maitin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="malcriar"><p><l>malcr</l><r>malcr</r></p><par n="esp/iar__vblex"/></e>
+<e lm="malfiar"><p><l>malf</l><r>malf</r></p><par n="esp/iar__vblex"/></e>
+<e lm="maliar"><p><l>mal</l><r>mal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="manantiar"><p><l>manant</l><r>manant</r></p><par n="clar/iar__vblex"/></e>
+<e lm="manipoliar"><p><l>manipol</l><r>manipol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="manotiar"><p><l>manot</l><r>manot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mantiar"><p><l>mant</l><r>mant</r></p><par n="clar/iar__vblex"/></e>
+<e lm="manuquiar"><p><l>manuqu</l><r>manuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="marciar"><p><l>marc</l><r>marc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="maricotiar"><p><l>maricot</l><r>maricot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="martiriciar"><p><l>martiric</l><r>martiric</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mastiar"><p><l>mast</l><r>mast</r></p><par n="clar/iar__vblex"/></e>
+<e lm="matiar"><p><l>mat</l><r>mat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="menudiar"><p><l>menud</l><r>menud</r></p><par n="clar/iar__vblex"/></e>
+<e lm="minchuquiar"><p><l>minchuqu</l><r>minchuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mogolloniar"><p><l>mogollon</l><r>mogollon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="molliar"><p><l>moll</l><r>moll</r></p><par n="clar/iar__vblex"/></e>
+<e lm="moniar"><p><l>mon</l><r>mon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mordisquiar"><p><l>mordisqu</l><r>mordisqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="morgoniar"><p><l>morgon</l><r>morgon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mormostiar"><p><l>mormost</l><r>mormost</r></p><par n="clar/iar__vblex"/></e>
+<e lm="morriar"><p><l>morr</l><r>morr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mosquiar"><p><l>mosqu</l><r>mosqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="multiar"><p><l>mult</l><r>mult</r></p><par n="clar/iar__vblex"/></e>
+<e lm="narigoniar"><p><l>narigon</l><r>narigon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="navatiar"><p><l>navat</l><r>navat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="nevusquiar"><p><l>nevusqu</l><r>nevusqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="obsequiar"><p><l>obsequi</l><r>obsequi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="obviar"><p><l>obvi</l><r>obvi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="oficiar"><p><l>ofici</l><r>ofici</r></p><par n="cant/ar__vblex"/></e>
+<e lm="paixariquiar"><p><l>paixariqu</l><r>paixariqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="palanguiar"><p><l>palangu</l><r>palangu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="paliar"><p><l>pal</l><r>pal</r></p><par n="esp/iar__vblex"/></e>
+<e lm="palmotiar"><p><l>palmot</l><r>palmot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="palpiar"><p><l>palp</l><r>palp</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pariar"><p><l>par</l><r>par</r></p><par n="clar/iar__vblex"/></e>
+<e lm="paroliar"><p><l>parol</l><r>parol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pasiar"><p><l>pas</l><r>pas</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pataquiar"><p><l>pataqu</l><r>pataqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="patiar"><p><l>pat</l><r>pat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pedequiar"><p><l>pedequ</l><r>pedequ</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pendoniar"><p><l>pendon</l><r>pendon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pepiar"><p><l>pep</l><r>pep</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pericotiar"><p><l>pericot</l><r>pericot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="petuliar"><p><l>petul</l><r>petul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pezquiniar"><p><l>pezquin</l><r>pezquin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="piar"><p><l>p</l><r>p</r></p><par n="esp/iar__vblex"/></e>
+<e lm="piconiar"><p><l>picon</l><r>picon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="picotiar"><p><l>picot</l><r>picot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pilotiar"><p><l>pilot</l><r>pilot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pinganetiar"><p><l>pinganet</l><r>pinganet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pingoniar"><p><l>pingon</l><r>pingon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pintorrotiar"><p><l>pintorrot</l><r>pintorrot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="piporriar"><p><l>piporr</l><r>piporr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pisotiar"><p><l>pisot</l><r>pisot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="pizconiar"><p><l>pizcon</l><r>pizcon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="plachiar"><p><l>plachi</l><r>plachi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="pleitiar"><p><l>pleit</l><r>pleit</r></p><par n="clar/iar__vblex"/></e>
+<e lm="plevizniar"><p><l>plevizn</l><r>plevizn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="plisiar"><p><l>plis</l><r>plis</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ploriconiar"><p><l>ploricon</l><r>ploricon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="potriar"><p><l>potr</l><r>potr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="preciar"><p><l>preci</l><r>preci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="presachiar"><p><l>presachi</l><r>presachi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="presenciar"><p><l>presenci</l><r>presenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="prestichiar"><p><l>prestichi</l><r>prestichi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="propiciar"><p><l>propic</l><r>propic</r></p><par n="clar/iar__vblex"/></e>
+<e lm="quintiar"><p><l>quint</l><r>quint</r></p><par n="clar/iar__vblex"/></e>
+
+<e lm="racaniar"><p><l>racan</l><r>racan</r></p><par n="clar/iar__vblex"/></e>
+<e lm="radiar"><p><l>rad</l><r>rad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ranquiar"><p><l>ranqu</l><r>ranqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ranzoniar"><p><l>ranzon</l><r>ranzon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="rasguiar"><p><l>rasgu</l><r>rasgu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="rasmiar"><p><l>rasm</l><r>rasm</r></p><par n="clar/iar__vblex"/></e>
+<e lm="raspiar"><p><l>rasp</l><r>rasp</r></p><par n="clar/iar__vblex"/></e>
+<e lm="recatiar"><p><l>recat</l><r>recat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="recodiar"><p><l>recod</l><r>recod</r></p><par n="clar/iar__vblex"/></e>
+<e lm="reconciliar"><p><l>reconcili</l><r>reconcili</r></p><par n="cant/ar__vblex"/></e>
+<e lm="redoldiar"><p><l>redold</l><r>redold</r></p><par n="clar/iar__vblex"/></e>
+<e lm="redondiar"><p><l>redond</l><r>redond</r></p><par n="clar/iar__vblex"/></e>
+<e lm="refitoliar"><p><l>refitol</l><r>refitol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="relampaguiar"><p><l>relampagu</l><r>relampagu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="remoloniar"><p><l>remolon</l><r>remolon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="remoriar"><p><l>remor</l><r>remor</r></p><par n="clar/iar__vblex"/></e>
+<e lm="repatriar"><p><l>repatr</l><r>repatr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="repostiar"><p><l>repost</l><r>repost</r></p><par n="clar/iar__vblex"/></e>
+<e lm="repropiar"><p><l>reprop</l><r>reprop</r></p><par n="clar/iar__vblex"/></e>
+<e lm="respaldiar"><p><l>respald</l><r>respald</r></p><par n="clar/iar__vblex"/></e>
+<e lm="respuliar"><p><l>respul</l><r>respul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="retaliniar"><p><l>retalin</l><r>retalin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="reverenciar"><p><l>reverenci</l><r>reverenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="revoliar"><p><l>revol</l><r>revol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="romanciar"><p><l>romanci</l><r>romanci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="ronroniar"><p><l>ronron</l><r>ronron</r></p><par n="clar/iar__vblex"/></e>
+<e lm="saniar"><p><l>san</l><r>san</r></p><par n="clar/iar__vblex"/></e>
+<e lm="saquiar"><p><l>saqu</l><r>saqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="segundiar"><p><l>segund</l><r>segund</r></p><par n="clar/iar__vblex"/></e>
+<e lm="sentenciar"><p><l>sentenci</l><r>sentenci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="sermoniar"><p><l>sermon</l><r>sermon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="sestiar"><p><l>sest</l><r>sest</r></p><par n="clar/iar__vblex"/></e>
+<e lm="sitiar"><p><l>siti</l><r>siti</r></p><par n="cant/ar__vblex"/></e>
+<e lm="solaniar"><p><l>solan</l><r>solan</r></p><par n="clar/iar__vblex"/></e>
+<e lm="soldraquiar"><p><l>soldraqu</l><r>soldraqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="soliar"><p><l>sol</l><r>sol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="sonsoniar"><p><l>sonson</l><r>sonson</r></p><par n="clar/iar__vblex"/></e>
+<e lm="sumariar"><p><l>sumar</l><r>sumar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="taboliar"><p><l>tabol</l><r>tabol</r></p><par n="clar/iar__vblex"/></e>
+<e lm="taloniar"><p><l>talon</l><r>talon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tambaliar"><p><l>tambal</l><r>tambal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tambaniar"><p><l>tamban</l><r>tamban</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tamboriniar"><p><l>tamborin</l><r>tamborin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tantiar"><p><l>tant</l><r>tant</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tardiar"><p><l>tard</l><r>tard</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tartamequiar"><p><l>tartamequ</l><r>tartamequ</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tastaburriar"><p><l>tastaburr</l><r>tastaburr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tatariar"><p><l>tatar</l><r>tatar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tatoniar"><p><l>taton</l><r>taton</r></p><par n="clar/iar__vblex"/></e>
+<e lm="temporiar"><p><l>tempor</l><r>tempor</r></p><par n="clar/iar__vblex"/></e>
+<e lm="terciar"><p><l>terci</l><r>terci</r></p><par n="cant/ar__vblex"/></e>
+<e lm="tipitiar"><p><l>tipit</l><r>tipit</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tirotiar"><p><l>tirot</l><r>tirot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="titiritiar"><p><l>titirit</l><r>titirit</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tizoniar"><p><l>tizon</l><r>tizon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tociar"><p><l>toc</l><r>toc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tocotiar"><p><l>tocot</l><r>tocot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="toquiniar"><p><l>toquin</l><r>toquin</r></p><par n="clar/iar__vblex"/></e>
+<e lm="toquitiar"><p><l>toquit</l><r>toquit</r></p><par n="clar/iar__vblex"/></e>
+<e lm="toriar"><p><l>tor</l><r>tor</r></p><par n="clar/iar__vblex"/></e>
+<e lm="torniar"><p><l>torn</l><r>torn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="totoniar"><p><l>toton</l><r>toton</r></p><par n="clar/iar__vblex"/></e>
+<e lm="trabuquiar"><p><l>trabuqu</l><r>trabuqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="traciar"><p><l>trac</l><r>trac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tramiar"><p><l>tram</l><r>tram</r></p><par n="clar/iar__vblex"/></e>
+<e lm="traquetiar"><p><l>traquet</l><r>traquet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="traquiar"><p><l>traqu</l><r>traqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="trastiar"><p><l>trast</l><r>trast</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tripiar"><p><l>trip</l><r>trip</r></p><par n="clar/iar__vblex"/></e>
+<e lm="trociar"><p><l>troc</l><r>troc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="truquetiar"><p><l>truquet</l><r>truquet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="turoniar"><p><l>turon</l><r>turon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tusiquiar"><p><l>tusiqu</l><r>tusiqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="tutiar"><p><l>tut</l><r>tut</r></p><par n="clar/iar__vblex"/></e>
+<e lm="vadiar"><p><l>vad</l><r>vad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="viciar"><p><l>vici</l><r>vici</r></p><par n="cant/ar__vblex"/></e>
+<e lm="vociar"><p><l>voc</l><r>voc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="vultiar"><p><l>vult</l><r>vult</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zaliar"><p><l>zal</l><r>zal</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zamarriar"><p><l>zamarr</l><r>zamarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zamborotiar"><p><l>zamborot</l><r>zamborot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zancarriar"><p><l>zancarr</l><r>zancarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zapatiar"><p><l>zapat</l><r>zapat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zapotiar"><p><l>zapot</l><r>zapot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zarandiar"><p><l>zarand</l><r>zarand</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zarpiar"><p><l>zarp</l><r>zarp</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zarriar"><p><l>zarr</l><r>zarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zurrastiar"><p><l>zurrast</l><r>zurrast</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zurriar"><p><l>zurr</l><r>zurr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zurrumbiar"><p><l>zurrumb</l><r>zurrumb</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acotraciar" r="LR"><p><l>acotrac</l><r>acotrac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="alcagüetiar" r="LR"><p><l>alcagot</l><r>alcagüet</r></p><par n="clar/iar__vblex"/></e>
+<e lm="corniar" r="LR"><p><l>alcurn</l><r>corn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="amorriar" r="LR"><p><l>amurri</l><r>amorri</r></p><par n="cant/ar__vblex"/></e>
+<e lm="amorriar" r="LR"><p><l>amurr</l><r>amorr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="andalociar" r="LR"><p><l>andaloc</l><r>andaloc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esbarafundiar" r="LR"><p><l>barafund</l><r>esbarafund</r></p><par n="clar/iar__vblex"/></e>
+<e lm="acantalaciar" r="LR"><p><l>cantalac</l><r>acantalac</r></p><par n="clar/iar__vblex"/></e>
+<e lm="carcariar" r="LR"><p><l>carcaret</l><r>carcar</r></p><par n="clar/iar__vblex"/></e>
+<e lm="garraspiar" r="LR"><p><l>carrasp</l><r>garrasp</r></p><par n="clar/iar__vblex"/></e>
+<e lm="cendelliar" r="LR"><p><l>centell</l><r>cendell</r></p><par n="clar/iar__vblex"/></e>
+<e lm="churrotiar" r="LR"><p><l>chorrot</l><r>churrot</r></p><par n="clar/iar__vblex"/></e>
+<e lm="chugatiar" r="LR"><p><l>chuguet</l><r>chugat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="comencipiar" r="LR"><p><l>comencip</l><r>comencip</r></p><par n="clar/iar__vblex"/></e>
+<e lm="bandunguiar" r="LR"><p><l>esbandungu</l><r>bandungu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esgarriar" r="LR"><p><l>escarr</l><r>esgarr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="comencipiar" r="LR"><p><l>escomencip</l><r>comencip</r></p><par n="clar/iar__vblex"/></e>
+<e lm="descudiar" r="LR"><p><l>escud</l><r>descud</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esfuriar" r="LR"><p><l>esfurr</l><r>esfur</r></p><par n="clar/iar__vblex"/></e>
+<e lm="galapatiar" r="LR"><p><l>esgalapat</l><r>galapat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="desmenuciar" r="LR"><p><l>esmenuc</l><r>desmenuc</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esplevizniar" r="LR"><p><l>esplevisn</l><r>esplevizn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="fantesiar" r="LR"><p><l>fantas</l><r>fantes</r></p><par n="clar/iar__vblex"/></e>
+<e lm="foriconiar" r="LR"><p><l>forigon</l><r>foricon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="furoniar" r="LR"><p><l>foron</l><r>furon</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zurrumbiar" r="LR"><p><l>forrumb</l><r>zurrumb</r></p><par n="clar/iar__vblex"/></e>
+<e lm="forniar" r="LR"><p><l>furn</l><r>forn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="golliar" r="LR"><p><l>gull</l><r>goll</r></p><par n="clar/iar__vblex"/></e>
+<e lm="encordiar" r="LR"><p><l>incordi</l><r>encordi</r></p><par n="cant/ar__vblex"/></e>
+<e lm="aladiar" r="LR"><p><l>lad</l><r>alad</r></p><par n="clar/iar__vblex"/></e>
+<e lm="lobatiar" r="LR"><p><l>lupat</l><r>lobat</r></p><par n="clar/iar__vblex"/></e>
+<e lm="meyar" r="LR"><p><l>medi</l><r>mey</r></p><par n="cant/ar__vblex"/></e>
+<e lm="molliar" r="LR"><p><l>mold</l><r>moll</r></p><par n="clar/iar__vblex"/></e>
+<e lm="mosaquiar" r="LR"><p><l>mosagu</l><r>mosaqu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="palanguiar" r="LR"><p><l>palanqu</l><r>palangu</r></p><par n="clar/iar__vblex"/></e>
+<e lm="petuliar" r="LR"><p><l>pitol</l><r>petul</r></p><par n="clar/iar__vblex"/></e>
+<e lm="plevizniar" r="LR"><p><l>plevisn</l><r>plevizn</r></p><par n="clar/iar__vblex"/></e>
+<e lm="esvolastriar" r="LR"><p><l>volastr</l><r>esvolastr</r></p><par n="clar/iar__vblex"/></e>
+<e lm="ixoriar" r="LR"><p><l>xor</l><r>ixor</r></p><par n="clar/iar__vblex"/></e>
+<e lm="zancarriar" r="LR"><p><l>zangarr</l><r>zancarr</r></p><par n="clar/iar__vblex"/></e>
+
+<e lm="refer">           <i>ref</i><par n="ref/er__vblex"/></e>
+<e lm="desfer">          <i>desf</i><par n="ref/er__vblex"/></e>
+<e r="LR" lm="desfer">   <p><l>esf</l>       <r>desf</r></p><par n="ref/er__vblex"/></e>
+<e lm="satisfer">        <i>satisf</i><par n="ref/er__vblex"/></e>
+<e lm="entrefer"><i>entref</i><par n="ref/er__vblex"/></e>
+
+<e lm="resentir"><i>res</i><par n="s/entir__vblex"/></e>
+<e lm="espelurciar"><i>espelurc</i><par n="clar/iar__vblex"/></e>
+<e lm="tosiconiar"><i>tosicon</i><par n="clar/iar__vblex"/></e>
+<e lm="demoler"><i>dem</i><par n="m/oler__vblex"/></e>
+<e lm="recebir"><i>rec</i><par n="conc/ebir__vblex"/></e>
+<e lm="desenfredir"><i>desenfred</i><par n="aclar/ir__vblex"/></e>
+<e lm="reblandir"><i>rebland</i><par n="aclar/ir__vblex"/></e>
+<e lm="reverdir"><i>reverd</i><par n="aclar/ir__vblex"/></e>
+<e lm="esparchir"><i>esparch</i><par n="viv/ir__vblex"/></e>
+<e lm="finir"><i>fin</i><par n="aclar/ir__vblex"/></e>
+<e lm="enserir"><i>ens</i><par n="f/erir__vblex"/></e>
+<e lm="sobreixir"><i>sobreix</i><par n="viv/ir__vblex"/></e>
+<e lm="fender"><i>f</i><par n="enc/ender__vblex"/></e>
+<e lm="circumscribir"><i>circumscrib</i><par n="viv/ir__vblex"/></e>
+<e lm="transcender"><i>transcend</i><par n="vend/er__vblex"/></e>
+<e lm="transcender" r="LR"><p><l>trascend</l><r>transcend</r></p><par n="vend/er__vblex"/></e>
+<e lm="argulleixer"><i>argull</i><par n="/eix_ix_ex__var"/><par n="conoix/er__vblex"/></e>
+<e lm="trafegar" r="LR"><p><l>trafag</l><r>trafeg</r></p><par n="pag/ar__vblex"/></e>
+<e lm="rondar" r="LR"><p><l>rold</l><r>rond</r></p><par n="cant/ar__vblex"/></e>
+<e lm="succeder" r="LR"><p><l>suced</l><r>succed</r></p><par n="vend/er__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="adempriviar"><i>ademprivi</i><par n="cant/ar__vblex"/></e>
+<e lm="alichenciar"><i>alichenci</i><par n="cant/ar__vblex"/></e>
+<e lm="amelquiar"><i>amelqu</i><par n="clar/iar__vblex"/></e>
+<e lm="anegar"><i>aneg</i><par n="pag/ar__vblex"/></e>
+<e lm="apaciar"><i>apac</i><par n="clar/iar__vblex"/></e>
+<e lm="arrenunciar"><i>arrenunci</i><par n="cant/ar__vblex"/></e>
+<e lm="arrisgar"><i>arrisg</i><par n="pag/ar__vblex"/></e>
+<e lm="asfixiar"><i>asfixi</i><par n="cant/ar__vblex"/></e>
+<e lm="auxiliar"><i>auxil</i><par n="clar/iar__vblex"/></e>
+<e lm="aviar"><i>av</i><par n="esp/iar__vblex"/></e>
+<e lm="babusiar"><i>babus</i><par n="clar/iar__vblex"/></e>
+<e lm="balanciar"><i>balanc</i><par n="clar/iar__vblex"/></e>
+<e lm="bifurcar"><i>bifur</i><par n="trafu/car__vblex"/></e>
+<e lm="bociniar"><i>bocin</i><par n="clar/iar__vblex"/></e>
+<e lm="cabeciar"><i>cabec</i><par n="clar/iar__vblex"/></e>
+<e lm="calambriar"><i>calambr</i><par n="clar/iar__vblex"/></e>
+<e lm="desafogar"><i>desafog</i><par n="pag/ar__vblex"/></e>
+<e lm="desfiuzar"><i>desfiu</i><par n="ca/zar__vblex"/></e>
+<e lm="desfogar"><i>desfog</i><par n="pag/ar__vblex"/></e>
+<e lm="deshierbar"><i>deshierb</i><par n="cant/ar__vblex"/></e>
+<e lm="dilichenciar"><i>dilichenci</i><par n="cant/ar__vblex"/></e>
+<e lm="encenegar"><i>enceneg</i><par n="pag/ar__vblex"/></e>
+<e lm="enlucerniar"><i>enlucern</i><par n="clar/iar__vblex"/></e>
+<e lm="enxargar"><i>enxarg</i><par n="pag/ar__vblex"/></e>
+<e lm="escuartezar"><i>escuarte</i><par n="ca/zar__vblex"/></e>
+<e lm="esgotarraciar"><i>esgotarrac</i><par n="clar/iar__vblex"/></e>
+<e lm="esparvuciar"><i>esparvuc</i><par n="clar/iar__vblex"/></e>
+<e lm="estraluciar"><i>estraluc</i><par n="clar/iar__vblex"/></e>
+<e lm="excomulgar"><i>excomulg</i><par n="pag/ar__vblex"/></e>
+<e lm="expropiar"><i>exprop</i><par n="clar/iar__vblex"/></e>
+<e lm="faroliar"><i>farol</i><par n="clar/iar__vblex"/></e>
+<e lm="garganchoniar"><i>garganchon</i><par n="clar/iar__vblex"/></e>
+<e lm="hipotecar"><i>hipote</i><par n="trafu/car__vblex"/></e>
+<e lm="ixadiar"><i>ixad</i><par n="clar/iar__vblex"/></e>
+<e lm="ixhancar"><i>ixhan</i><par n="trafu/car__vblex"/></e>
+<e lm="lamparar"><i>lampar</i><par n="cant/ar__vblex"/></e>
+<e lm="laquiar"><i>laqui</i><par n="cant/ar__vblex"/></e>
+<e lm="litigar"><i>litig</i><par n="pag/ar__vblex"/></e>
+<e lm="mitigar"><i>mitig</i><par n="pag/ar__vblex"/></e>
+<e lm="rabiar"><i>rabi</i><par n="cant/ar__vblex"/></e>
+<e lm="relochiar"><i>reloch</i><par n="clar/iar__vblex"/></e>
+<e lm="revitiar"><i>revit</i><par n="clar/iar__vblex"/></e>
+<e lm="tracamandiar"><i>tracamand</i><par n="clar/iar__vblex"/></e>
+<e lm="trapalandiar"><i>trapaland</i><par n="clar/iar__vblex"/></e>
+<e lm="vaquiar"><i>vaqu</i><par n="clar/iar__vblex"/></e>
+<e lm="victoriar"><i>victori</i><par n="cant/ar__vblex"/></e>
+<e lm="deshierbar" r="LR"><p><l>eshierb</l><r>deshierb</r></p><par n="cant/ar__vblex"/></e>
+<e lm="desfiuzar" r="LR"><p><l>desafiu</l><r>desfiu</r></p><par n="ca/zar__vblex"/></e>
+<e lm="enlucerniar" r="LR"><p><l>eslucern</l><r>enlucern</r></p><par n="clar/iar__vblex"/></e>
+<e lm="eixemplificar" r="LR"><p><l>exemplifi</l><r>eixemplifi</r></p><par n="trafu/car__vblex"/></e>
+
+<e lm="acanalar"><i>acanal</i><par n="cant/ar__vblex"/></e>
+<e lm="agoniar"><i>agon</i><par n="clar/iar__vblex"/></e>
+<e lm="ahuespedar"><i>ahuesped</i><par n="cant/ar__vblex"/></e>
+<e lm="amarilliar"><i>amarill</i><par n="clar/iar__vblex"/></e>
+<e lm="apilar"><i>apil</i><par n="cant/ar__vblex"/></e>
+<e lm="avantachar"><i>avantach</i><par n="cant/ar__vblex"/></e>
+<e lm="babullar"><i>babull</i><par n="cant/ar__vblex"/></e>
+<e lm="cachiar"><i>cach</i><par n="clar/iar__vblex"/></e>
+<e lm="capiar"><i>cap</i><par n="clar/iar__vblex"/></e>
+<e lm="cavilar"><i>cavil</i><par n="cant/ar__vblex"/></e>
+<e lm="circumvalar"><i>circumval</i><par n="cant/ar__vblex"/></e>
+<e lm="comichiar"><i>comich</i><par n="clar/iar__vblex"/></e>
+<e lm="desagreviar"><i>desagrev</i><par n="clar/iar__vblex"/></e>
+<e lm="desconchelar"><i>desconchel</i><par n="cant/ar__vblex"/></e>
+<e lm="descubillar"><i>descubill</i><par n="cant/ar__vblex"/></e>
+<e lm="desfundar"><i>desfund</i><par n="cant/ar__vblex"/></e>
+<e lm="desmemoriar"><i>desmemori</i><par n="cant/ar__vblex"/></e>
+<e lm="embendar"><i>embend</i><par n="cant/ar__vblex"/></e>
+<e lm="embochar"><p><l>emboch</l><r>emboch</r></p><par n="recomend/ar_nd__vblex"/></e>
+<e lm="embochar"><p><l>embuch</l><r>emboch</r></p><par n="recomiend/o_d__vblex"/></e>
+<e lm="encantuciar"><i>encantuc</i><par n="clar/iar__vblex"/></e>
+<e lm="enchudiciar"><i>enchudic</i><par n="clar/iar__vblex"/></e>
+<e lm="endeutar"><i>endeut</i><par n="cant/ar__vblex"/></e>
+<e lm="ensartar"><i>ensart</i><par n="cant/ar__vblex"/></e>
+<e lm="escotiflar"><i>escotifl</i><par n="cant/ar__vblex"/></e>
+<e lm="escutillar"><i>escutill</i><par n="cant/ar__vblex"/></e>
+<e lm="estraniar"><i>estran</i><par n="clar/iar__vblex"/></e>
+<e lm="excoriar"><i>excor</i><par n="clar/iar__vblex"/></e>
+<e lm="exhalar"><i>exhal</i><par n="cant/ar__vblex"/></e>
+<e lm="expatriar"><i>expatr</i><par n="clar/iar__vblex"/></e>
+<e lm="fantuchiar"><i>fantuch</i><par n="clar/iar__vblex"/></e>
+<e lm="garrampiar"><i>garramp</i><par n="clar/iar__vblex"/></e>
+<e lm="gorchiar"><i>gorch</i><par n="clar/iar__vblex"/></e>
+<e lm="grolliar"><i>groll</i><par n="clar/iar__vblex"/></e>
+<e lm="gronxiar"><i>gronx</i><par n="clar/iar__vblex"/></e>
+<e lm="incensar"><i>incens</i><par n="cant/ar__vblex"/></e>
+<e lm="incheniar"><i>inchen</i><par n="clar/iar__vblex"/></e>
+<e lm="inhalar"><i>inhal</i><par n="cant/ar__vblex"/></e>
+<e lm="metrallar"><i>metrall</i><par n="cant/ar__vblex"/></e>
+<e lm="ondiar"><i>ond</i><par n="clar/iar__vblex"/></e>
+<e lm="petorriar"><i>petorr</i><par n="clar/iar__vblex"/></e>
+<e lm="porfiar"><i>porf</i><par n="esp/iar__vblex"/></e>
+<e lm="recloixidar"><i>recloixid</i><par n="cant/ar__vblex"/></e>
+<e lm="refrendar"><i>refrend</i><par n="cant/ar__vblex"/></e>
+<e lm="remendar"><p><l>remend</l><r>remend</r></p><par n="recomend/ar_nd__vblex"/></e>
+<e lm="remendar"><p><l>remiend</l><r>remend</r></p><par n="recomiend/o_d__vblex"/></e>
+<e lm="revellar"><i>revell</i><par n="cant/ar__vblex"/></e>
+<e lm="sellar"><p><l>sell</l><r>sell</r></p><par n="recomend/ar_nd__vblex"/></e>
+<e lm="sellar"><p><l>siell</l><r>sell</r></p><par n="recomiend/o_d__vblex"/></e>
+<e lm="suicidar"><i>suicid</i><par n="cant/ar__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="vedar"><i>ved</i><par n="cant/ar__vblex"/></e>
+
+<e lm="adintrar"><i>adintr</i><par n="cant/ar__vblex"/></e>
+<e lm="adverar"><i>adver</i><par n="cant/ar__vblex"/></e>
+<e lm="afaixinar"><i>afaixin</i><par n="cant/ar__vblex"/></e>
+<e lm="ahuespar"><i>ahuesp</i><par n="cant/ar__vblex"/></e>
+<e lm="alunyar"><i>aluny</i><par n="cant/ar__vblex"/></e>
+<e lm="aproximar"><i>aproxim</i><par n="cant/ar__vblex"/></e>
+<e lm="aqueferar"><i>aquefer</i><par n="cant/ar__vblex"/></e>
+<e lm="aranyar"><i>arany</i><par n="cant/ar__vblex"/></e>
+<e lm="archentar"><i>archent</i><par n="cant/ar__vblex"/></e>
+<e lm="avlentar"><i>avlent</i><par n="cant/ar__vblex"/></e>
+<e lm="borrillonar"><i>borrillon</i><par n="cant/ar__vblex"/></e>
+<e lm="calcinar"><i>calcin</i><par n="cant/ar__vblex"/></e>
+<e lm="chapurniar"><i>chapurn</i><par n="clar/iar__vblex"/></e>
+<e lm="circular"><i>circul</i><par n="cant/ar__vblex"/></e>
+<e lm="coleccionar"><i>coleccion</i><par n="cant/ar__vblex"/></e>
+<e lm="comminar"><i>commin</i><par n="cant/ar__vblex"/></e>
+<e lm="congoixar"><i>congoix</i><par n="cant/ar__vblex"/></e>
+<e lm="consignar"><i>consign</i><par n="cant/ar__vblex"/></e>
+<e lm="difamar"><i>difam</i><par n="cant/ar__vblex"/></e>
+<e lm="encollerar"><i>encoller</i><par n="cant/ar__vblex"/></e>
+<e lm="enlerar"><i>enler</i><par n="cant/ar__vblex"/></e>
+<e lm="entrecavar"><i>entrecav</i><par n="cant/ar__vblex"/></e>
+<e lm="entriparrar"><i>entriparr</i><par n="cant/ar__vblex"/></e>
+<e lm="escaixerar"><i>escaixer</i><par n="cant/ar__vblex"/></e>
+<e lm="escollar"><i>escoll</i><par n="cant/ar__vblex"/></e>
+<e lm="escruixinar"><i>escruixin</i><par n="cant/ar__vblex"/></e>
+<e lm="eslavar"><i>eslav</i><par n="cant/ar__vblex"/></e>
+<e lm="estovar"><i>estov</i><par n="cant/ar__vblex"/></e>
+<e lm="estroixinar"><i>estroixin</i><par n="cant/ar__vblex"/></e>
+<e lm="exceptar"><i>except</i><par n="cant/ar__vblex"/></e>
+<e lm="exculpar"><i>exculp</i><par n="cant/ar__vblex"/></e>
+<e lm="explayar"><i>explay</i><par n="cant/ar__vblex"/></e>
+<e lm="extirpar"><i>extirp</i><par n="cant/ar__vblex"/></e>
+<e lm="friccionar"><i>friccion</i><par n="cant/ar__vblex"/></e>
+<e lm="haspar"><i>hasp</i><par n="cant/ar__vblex"/></e>
+<e lm="horrar"><i>horr</i><par n="cant/ar__vblex"/></e>
+<e lm="impregnar"><i>impregn</i><par n="cant/ar__vblex"/></e>
+<e lm="impugnar"><i>impugn</i><par n="cant/ar__vblex"/></e>
+<e lm="inficionar"><i>inficion</i><par n="cant/ar__vblex"/></e>
+<e lm="inhumar"><i>inhum</i><par n="cant/ar__vblex"/></e>
+<e lm="ixufrar"><i>ixufr</i><par n="cant/ar__vblex"/></e>
+<e lm="persinyar"><i>persiny</i><par n="cant/ar__vblex"/></e>
+<e lm="personar"><i>person</i><par n="cant/ar__vblex"/></e>
+<e lm="peteniar"><i>peten</i><par n="clar/iar__vblex"/></e>
+<e lm="presonar"><i>preson</i><par n="cant/ar__vblex"/></e>
+<e lm="recavar"><i>recav</i><par n="cant/ar__vblex"/></e>
+<e lm="receptar"><i>recept</i><par n="cant/ar__vblex"/></e>
+<e lm="reflexionar"><i>reflexion</i><par n="cant/ar__vblex"/></e>
+<e lm="resenyar"><i>reseny</i><par n="cant/ar__vblex"/></e>
+<e lm="tamponar"><i>tampon</i><par n="cant/ar__vblex"/></e>
+<e lm="tillar"><i>till</i><par n="cant/ar__vblex"/></e>
+<e lm="titular"><i>titul</i><par n="cant/ar__vblex"/></e>
+<e lm="transpirar"><i>transpir</i><par n="cant/ar__vblex"/></e>
+<e lm="valsiar"><i>vals</i><par n="clar/iar__vblex"/></e>
+<e lm="voliar"><i>vol</i><par n="clar/iar__vblex"/></e>
+<e lm="tillar" r="LR"><p><l>tild</l><r>till</r></p><par n="cant/ar__vblex"/></e>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<e lm="tintiniar"><i>tintin</i><par n="clar/iar__vblex"/></e>
+<e lm="humedir"><i>humed</i><par n="aclar/ir__vblex"/></e>
+<e lm="estremoleixer"><i>estremol</i><par n="/eix_ix_ex__var"/><par n="conoix/er__vblex"/></e>
+<e r="LR" lm="estremoleixer"><i>estremole</i><par n="cono/cer__vblex"/></e>
+
+<e r="LR" lm="afalacar"><i>afala</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="afocar"><i>afo</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="esforicar"><i>esfori</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="esfrecar"><i>esfre</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="ixucar"><par n="/ix_x__var"/><i>u</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="replecar"><i>reple</i><par n="trafu/car__vblex"/></e>
+<e r="LR" lm="xervicar"><i>xervi</i><par n="trafu/car__vblex"/></e>
+
+<e r="LR" lm="batir"><i>bat</i><par n="viv/ir__vblex"/></e>
 </section>
 </dictionary>
