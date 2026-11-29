@@ -146,6 +146,50 @@ SET EntendimientoWords = ("falta") OR ("Falta") OR ("buscar") OR ("Buscar") OR (
 #
 
 SECTION
+# Comparative mas/mes;keep nominal readings after determiners/numerals.
+SELECT:arg_mes_comparative ("mas" adv) IF (0 ("<mes>"i) OR ("<mas>"i)) (0 ("mas" adv)) (1 A OR Adv) (NOT -1 Det OR Num) ;
+SELECT:arg_mes_quantifier ("mas" adj) IF (0 ("<mes>"i) OR ("<mas>"i)) (0 ("mas" adj)) (1 N) (NOT -1 Det OR Num) ;
+SELECT:arg_mes_predicative A IF (0 A) (0 Adv) (-1 ("<mes>"i) OR ("<mas>"i)) (-1 ("mas" adv)) (-2 (vbser)) ;
+
+SELECT:arg_este_cardinal N IF (0 ("<este>"i)) (-1 Prep OR CnjCoo) (-2 ("ueste"i) OR ("oeste"i) OR ("norte"i) OR ("sur"i) OR ("nord"i) OR ("sud"i)) ;
+SELECT:arg_este_unknown_determiner Det IF (0 ("<este>"i)) (0 Det) (1 ("[*].*"r)) (NOT -1 Det) (NOT -2 Det) ;
+
+# In determiner+noun+bien/ben+altero,keep the adjectival reading of altero.
+SELECT:arg_altero_adjective A IF (0 ("altero"i adj)) (-1 ("bien"i)) (-2 N) (-3 Det) ;
+# Adverbial bien vs intensifying preadverb;do not override a noun after a determiner.
+SELECT:arg_bien_adjective PreAdv IF (0 ("bien"i)) (0 PreAdv) (1C A OR PP) (NOT -1 Det) ;
+SELECT:arg_bien_verb Adv IF (0 ("bien"i)) (0 Adv) (1C Verb) (NOT 1 PP) (NOT -1 Det) ;
+SELECT:arg_bien_proverb Adv IF (0 ("bien"i)) (0 Adv) (1C Pro OR Ref) (2C Verb) (NOT -1 Det) ;
+SELECT:arg_bien_final Adv IF (0 ("bien"i)) (0 Adv) (1 <<< OR (sent) OR CM) (NOT -1 Det) ;
+# Prefer the demonstrative,while an overt preceding article keeps the cardinal noun.
+SELECT:arg_este_determiner Det IF (0 ("<este>"i)) (0 Det) (1 N OR NP) (NOT 1 Verb) (NOT -1 Det) (NOT -2 Det) ;
+SELECT:arg_este_pronominal Pron IF (0 ("<este>"i)) (0 Pron) (NOT -1 Det) (NOT 1 N OR NP OR A) (NOT -2 Det) ;
+
+# Interrogative qué cosa is compositional;the noun must not become nada.
+SELECT:arg_que_cosa_noun N IF (0 ("cosa"i)) (-1 ("qué"i adj itg) OR ("qué"i prn itg)) ;
+SELECT:arg_goler_canonical_inf ("goler"i inf) IF (0 ("<goler>"i)) (0 ("goler"i inf)) ;
+
+# Preserve verbal readings when a following determiner+noun supplies an object.
+SELECT:arg_golet_object ("goler"i vblex) IF (0 N) (0 ("goler"i vblex)) (1 Det) (2 N) (NOT -1 Det OR Prep) ;
+SELECT:arg_remero_object ("remerar"i vblex) IF (0 N) (0 ("remerar"i vblex)) (1 Det) (2 N) (NOT -1 Det OR Prep) ;
+
+# Sentence-initial Zarra can be the imperative,not only the place name.
+SELECT:arg_zarra_imperative ("zarrar"i imp) IF (0 ("<zarra>"i)) (1 Det) (2 N) (NOT -1 Prep) ;
+SELECT:arg_zarra_imperative_adj ("zarrar"i imp) IF (0 ("<zarra>"i)) (1 Det) (2 A) (3 N) (NOT -1 Prep) ;
+
+# Infinitival complements of adubir;do not choose a homographic noun here.
+SELECT:arg_adubir_inf Inf IF (0 Inf) (-1 ("a"i pr) OR ("con"i pr) OR ("de"i pr)) (-2 ("adubir"i vblex) OR ("<adubir-me>"i) OR ("<adubir-te>"i) OR ("<adubir-se>"i) OR ("<adubir-nos>"i) OR ("<adubir-tos>"i) OR ("<adubir-mos>"i)) ;
+SELECT:arg_adubir_inf_adv Inf IF (0 Inf) (-1 ("a"i pr) OR ("con"i pr) OR ("de"i pr)) (-2 Adv OR ("millor"i)) (-3 ("adubir"i vblex) OR ("<adubir-me>"i) OR ("<adubir-te>"i) OR ("<adubir-se>"i) OR ("<adubir-nos>"i) OR ("<adubir-tos>"i) OR ("<adubir-mos>"i)) ;
+SELECT:arg_adubir_millor Adv IF (0 ("millor"i)) (0 Adv) (-1 ("adubir"i vblex) OR ("<adubir-me>"i) OR ("<adubir-te>"i) OR ("<adubir-se>"i) OR ("<adubir-nos>"i) OR ("<adubir-tos>"i) OR ("<adubir-mos>"i)) (1 ("a"i pr) OR ("con"i pr) OR ("de"i pr)) (2 Inf) ;
+
+# Preserve article a + man;select the preposition for explicit manual-work contexts.
+SELECT:arg_man_manual Prep IF (0 ("<a>"i)) (0 Det) (1 ("man"i n sg)) (-1 ("fer"i pp) OR ("escrebir"i vblex) OR ("escribir"i vblex) OR ("escrito"i adj) OR ("treballar"i vblex)) ;
+SELECT:arg_man_object Det IF (0 ("<a>"i)) (0 Prep) (1 ("man"i n sg)) (-1 ("mirar"i vblex) OR ("tocar"i vblex) OR ("ubrir"i vblex) OR ("abrir"i vblex)) ;
+
+# Marieta is a personal name when capitalized;lowercase retains the common noun.
+SELECT:marieta_personal_name Ant IF (0 ("marieta"i)) (0 ("<Marieta>") OR ("<MARIETA>")) ;
+SELECT:marieta_common_name N IF (0 ("marieta"i)) (0 ("<marieta>")) ;
+
 
 #Provisional, to avoid una -> uneixi
 REMOVE:una Vblex IF (0 ("<una>"i));  
@@ -486,6 +530,17 @@ SELECT:s_na_1_mp N IF (-1 Det + $$MascPl) (0 Noun_Adj_PP + $$MascPl LINK NOT 0 N
 SELECT:s_na_1_fp N IF (-1 Det + $$FemPl) (0 Noun_Adj_PP + $$FemPl LINK NOT 0 NP) (1 <<< OR Prep OR Det) ;
 	# la ofensiva de pascua
 	# la política del gobierno (per error, es veu Det i no Prep)
+
+# Negative pronouns must be resolved before the generic postverbal noun rule.
+SET ArgNegativeContext = ("no"i) OR ("nunca"i) OR ("nunca no"i) OR ("jamás"i) OR ("chamás"i) OR ("<no'n>"i) OR ("<no’n>"i) OR ("<no'l>"i) OR ("<no’l>"i) ;
+SET ArgNegativeWord = N OR NP OR A OR Det OR PreAdv OR Adv OR Verb OR Pron OR Prep OR CnjCoo OR CnjSub OR CnjAdv OR Rel OR Interj ;
+SET ArgNegativeTransparent = Pron OR Adv OR Vbhaver OR Vbmod OR Inf OR PP ;
+SET ArgNegativeOpaqueWord = ArgNegativeWord - ArgNegativeTransparent ;
+SET ArgNegativeBarrier = ArgNegativeOpaqueWord OR CM OR (sent) ;
+SELECT:arg_cosa_garra_nominal N IF (0 ("cosa"i) OR ("garra"i)) (-1 Det) ;
+SELECT:arg_cosa_garra_nominal_adj N IF (0 ("cosa"i) OR ("garra"i)) (-2 Det) (-1 A OR PP) ;
+SELECT:arg_cosa_negative Pron IF (0 ("cosa"i)) (-1 Verb) (*-2 ArgNegativeContext BARRIER ArgNegativeBarrier) (NOT 1 N OR A OR PP) ;
+SELECT:arg_garra_negative Pron IF (0 ("garra"i)) (-1 Verb) (*-2 ArgNegativeContext BARRIER ArgNegativeBarrier) (NOT 1 N OR A OR PP) ;
 
 SELECT:n_a_eos_1 N IF (0 Noun_Adj_PP LINK NOT 0 Adv OR PP OR Ger OR Inf OR NP OR Prep OR ("ser") OR ("sino")) (-1C Vblex) (NOT -1 PP OR ("hablar") OR VPred) (1 Barrera_Final_Estrict_SN) ;
 	# detonar explosivos.

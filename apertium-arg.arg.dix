@@ -1994,6 +1994,16 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR" c="v='rib'"><p><l>á</l><r><s n="inf"/></r></p><par n="S__cantando"/></e>
   
 </pardef>
+
+<pardef n="inf_estar_ar__cnjgt"> <!-- similar to inf_ar__cnjgt, but ignoring bare -á as an infinitive of estar -->
+  <e>       <p><l>ar</l>        <r><s n="inf"/></r></p></e>
+  <e r="LR" c="v='rib'"><p><l>are</l><r><s n="inf"/></r></p></e>
+  <e r="LR" i="yes"><p><l>á</l>         <r><s n="inf"/></r></p></e>
+  <e>       <p><l>ar</l>        <r><s n="inf"/></r></p><par n="S__cantando"/></e>
+  <e r="LR" c="v='rib'"><p><l>are</l><r><s n="inf"/></r></p><par n="S__cantando"/></e>
+  <e r="LR" c="v='rib'"><p><l>á</l><r><s n="inf"/></r></p><par n="S__cantando"/></e>
+  
+</pardef>
   
 <pardef n="inf_er__cnjgt">
   <e>       <p><l>er</l>        <r><s n="inf"/></r></p></e>
@@ -2387,7 +2397,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>seig</l>      <r>estar<s n="vbser"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
   <e r="LR"><p><l>siy</l>       <r>estar<s n="vbser"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
   
-  <e>       <p><l>est</l>       <r>estar<s n="vbser"/></r></p><par n="inf_ar__cnjgt"/></e>
+  <e>       <p><l>est</l>       <r>estar<s n="vbser"/></r></p><par n="inf_estar_ar__cnjgt"/></e>
 
   <e>       <p><l>est</l>       <r>estar<s n="vbser"/></r></p><par n="ger_ando__cnjgt"/></e>
 
@@ -2542,13 +2552,18 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>seig</l>      <r>ser<s n="vbser"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
   <e r="LR"><p><l>siy</l>       <r>ser<s n="vbser"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
   
-  <e>       <p><l>s</l>         <r>ser<s n="vbser"/></r></p><par n="inf_er__cnjgt"/></e>
+  <e r="LR">       <p><l>s</l>         <r>ser<s n="vbser"/></r></p><par n="inf_er__cnjgt"/></e>
 
   <e r="LR"><p><l>sey</l>       <r>ser<s n="vbser"/></r></p><par n="inf_er__cnjgt"/></e>
-  <e>       <p><l>s</l>         <r>ser<s n="vbser"/></r></p><par n="ger_endo__cnjgt"/></e>
+  <e r="LR">       <p><l>s</l>         <r>ser<s n="vbser"/></r></p><par n="ger_endo__cnjgt"/></e>
   <e r="LR"><p><l>s</l>         <r>ser<s n="vbser"/></r></p><par n="ger_indo__cnjgt"/></e>
   <e r="LR"><p><l>sey</l>       <r>ser<s n="vbser"/></r></p><par n="ger_endo__cnjgt"/></e>
-  <e>       <p><l>si</l>        <r>ser<s n="vbser"/></r></p><par n="pp_u__cnjgt"/></e>
+  <e r="LR">       <p><l>si</l>        <r>ser<s n="vbser"/></r></p><par n="pp_u__cnjgt"/></e>
+
+  <!-- Preferred non-finite generation;other forms remain available for analysis. -->
+  <e r="RL"><p><l>est</l><r>ser<s n="vbser"/></r></p><par n="inf_estar_ar__cnjgt"/></e>
+  <e r="RL"><p><l>est</l><r>ser<s n="vbser"/></r></p><par n="ger_ando__cnjgt"/></e>
+  <e r="RL"><p><l>esta</l><r>ser<s n="vbser"/></r></p><par n="pp_u__cnjgt"/></e>
 </pardef>
             
     
@@ -2596,7 +2611,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
   <e r="LR"><p><l>estuvi</l>    <r>estar<s n="vblex"/></r></p><par n="pis_erai__cnjgt"/></e>
 
-  <e>       <p><l>está</l>      <r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="LR" i="yes">       <p><l>está</l>      <r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
+  <e r="RL">       <p><l>está</l>      <r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="sg"/></r></p></e>
   <e>       <p><l>estat</l>     <r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR" i="yes"><p><l>estaz</l><r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR" i="yes"><p><l>estatz</l><r>estar<s n="vblex"/><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
@@ -2607,7 +2623,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   
   <e>       <p><l>est</l>       <r>estar<s n="vblex"/></r></p><par n="imp_cant/emos__cnjgt"/></e>
        
-  <e>       <p><l>est</l>       <r>estar<s n="vblex"/></r></p><par n="inf_ar__cnjgt"/></e>
+  <e>       <p><l>est</l>       <r>estar<s n="vblex"/></r></p><par n="inf_estar_ar__cnjgt"/></e>
 
   <e>       <p><l>est</l>       <r>estar<s n="vblex"/></r></p><par n="ger_ando__cnjgt"/></e>
 
@@ -3788,6 +3804,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>eits</l>      <r>er<s n="vblex"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
     
   <e r="LR"><p><l>et</l>        <r>er<s n="vblex"/></r></p><par n="pp_quiest/o__cnjgt"/></e>
+
+<e r="LR"><p><l>ayi</l><r>er<s n="vblex"/></r></p><par n="indefi_e__cnjgt"/></e>
+<e r="LR"><p><l>ayi</l><r>er<s n="vblex"/></r></p><par n="indefi_o__cnjgt"/></e>
+<e r="LR"><p><l>ay</l><r>er<s n="vblex"/></r></p><par n="indefi_e__cnjgt"/></e>
+<e r="LR"><p><l>ay</l><r>er<s n="vblex"/></r></p><par n="indefi_o__cnjgt"/></e>
 </pardef>
     
 <pardef n="p/oder__vbmod">
@@ -3814,8 +3835,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
   <e>       <p><l>odi</l>       <r>oder<s n="vbmod"/></r></p><par n="indefi_o__cnjgt"/></e>
 
-  <e r="LR"><p><l>ud</l>        <r>oder<s n="vbmod"/></r></p><par n="indefi_vid/e_sin_enos_ez__cnjgt"/></e>
-  <e r="LR"><p><l>úd</l>        <r>oder<s n="vbmod"/></r></p><par n="indefi_vid/e__cnjgt"/></e>
+  <e r="LR" i="yes"><p><l>ud</l>        <r>oder<s n="vbmod"/></r></p><par n="indefi_vid/e_sin_enos_ez__cnjgt"/></e>
+  <e r="LR" i="yes"><p><l>úd</l>        <r>oder<s n="vbmod"/></r></p><par n="indefi_vid/e__cnjgt"/></e>
   <e>       <p><l>od</l>        <r>oder<s n="vbmod"/></r></p><par n="futuro_re__cnjgt"/></e>
   <e r="LR"><p><l>ode</l>       <r>oder<s n="vbmod"/></r></p><par n="futuro_re__cnjgt"/></e>
 
@@ -3835,7 +3856,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>od</l>        <r>oder<s n="vbmod"/></r></p><par n="pis_ese__cnjgt"/></e>
 
   <e r="LR"><p><l>odi</l>       <r>oder<s n="vbmod"/></r></p><par n="pis_erai__cnjgt"/></e>
-  <e r="LR"><p><l>udi</l>       <r>oder<s n="vbmod"/></r></p><par n="pis_erai__cnjgt"/></e>
+  <e r="LR" i="yes"><p><l>udi</l>       <r>oder<s n="vbmod"/></r></p><par n="pis_erai__cnjgt"/></e>
   <e>       <p><l>ued</l>       <r>oder<s n="vbmod"/></r></p><par n="imp_vend/e__cnjgt"/></e>
   <e>       <p><l>ued</l>       <r>oder<s n="vbmod"/></r></p><par n="imp_vend/a__cnjgt"/></e>
   <e>       <p><l>od</l>        <r>oder<s n="vbmod"/></r></p><par n="imp_vend/amos__cnjgt"/></e>
@@ -7445,6 +7466,20 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>eyi</l>       <r>eyir<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
 </pardef>
 
+<pardef n="imp_d/iz__cnjgt"> <!-- similar to imp_viv/iz__cnjgt but with i=yes for diz to avoid ambiguities with diz in pri -->
+  <e i="yes">       <p><l>iz</l>       <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
+  <e i="yes">       <p><l>iz</l>       <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p><par n="S__cantaz"/></e>
+
+  <e r="LR"><p><l>it</l>        <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
+  <e r="LR"><p><l>it</l>        <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p><par n="S__cantaz"/></e>
+    
+  <e r="LR"><p><l>itz</l>        <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
+  <e r="LR"><p><l>itz</l>        <r><s n="imp"/><s n="p2"/><s n="pl"/></r></p><par n="S__cantaz"/></e>
+    <!-- ignore non-normative imperative in r to avoid tagger problems -->
+  <e r="LR" i="yes"><p><l>ir</l><r><s n="imp"/><s n="p2"/><s n="pl"/></r></p></e>
+  <e r="LR" i="yes"><p><l>ir</l><r><s n="imp"/><s n="p2"/><s n="pl"/></r></p><par n="S__cantaz"/></e>    
+    
+</pardef>
 <pardef n="d/ecir__vblex">
   <e>       <p><l>igo</l>       <r>ecir<s n="vblex"/><s n="pri"/><s n="p1"/><s n="sg"/></r></p></e>
 
@@ -7518,7 +7553,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ici</l>       <r>ecir<s n="vblex"/></r></p><par n="imp_viv/amos__cnjgt"/></e>
   <e>       <p><l>ec</l>        <r>ecir<s n="vblex"/></r></p><par n="imp_viv/iz__cnjgt"/></e>
   <e r="LR"><p><l>ic</l>        <r>ecir<s n="vblex"/></r></p><par n="imp_viv/iz__cnjgt"/></e>
-  <e r="LR"><p><l></l>          <r>ecir<s n="vblex"/></r></p><par n="imp_viv/iz__cnjgt"/></e>
+  <e r="LR"><p><l></l>          <r>ecir<s n="vblex"/></r></p><par n="imp_d/iz__cnjgt"/></e>
 
   <e>       <p><l>ec</l>        <r>ecir<s n="vblex"/></r></p><par n="inf_ir__cnjgt"/></e>
   <e r="LR"><p><l>ic</l>        <r>ecir<s n="vblex"/></r></p><par n="inf_ir__cnjgt"/></e>
@@ -11798,6 +11833,20 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
 
 
+<pardef n="andalu/z__n">
+  <e>       <p><l>z</l>         <r>z<s n="n"/><s n="m"/><s n="sg"/></r></p></e>
+  <e>       <p><l>za</l>         <r>z<s n="n"/><s n="f"/><s n="sg"/></r></p></e>
+  <e>       <p><l>ces</l>       <r>z<s n="n"/><s n="m"/><s n="pl"/></r></p></e>
+  <e r="LR">    <p><l>zes</l>       <r>z<s n="n"/><s n="m"/><s n="pl"/></r></p></e>
+  <e>       <p><l>zas</l>         <r>z<s n="n"/><s n="f"/><s n="pl"/></r></p></e>
+</pardef>
+
+<pardef n="o_a_os_as__adj_lr"> <!-- regular flexion, but without o in <r> to allow the paradigm in LR entries -->
+<e><p><l>o</l><r><s n="adj"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>a</l><r><s n="adj"/><s n="f"/><s n="sg"/></r></p></e><e><p><l>os</l><r><s n="adj"/><s n="m"/><s n="pl"/></r></p></e><e><p><l>as</l><r><s n="adj"/><s n="f"/><s n="pl"/></r></p></e>
+</pardef>
+
+<pardef n="t/ermen__n"><e><p><l>ermen</l><r>ermen<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>érmens</l><r>ermen<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ermens</l><r>ermen<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
+
 </pardefs>
 
   <section id="main" type="standard">
@@ -11825,7 +11874,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="acceptable"><p><l>aceptable</l><r>acceptable</r></p><par n="social__adj"/></e>
 <e lm="acompanyant">     <i>acompany</i><par n="degrad/ant__adj"/></e>
 <e lm="aconfesional">    <i>aconfesional</i><par n="social__adj"/></e>
-<e r="LR" lm="aconsellable"><p><l>aconsellable</l><r>consellable</r></p><par n="social__adj"/></e>
+<e r="LR" lm="aconsellable"><p><l>aconsellable</l><r>aconsellable</r></p><par n="social__adj"/></e>
 <e lm="acorde">          <i>acorde</i><par n="social__adj_adv"/></e>
 <e lm="acorde"><p><l>acuerde</l><r>acorde</r></p><par n="social__adj"/></e>
 <e lm="acre">            <i>acre</i><par n="social__adj"/></e>
@@ -11995,8 +12044,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="audible">         <i>audible</i><par n="social__adj"/></e>
 <e lm="audiovisual">     <i>audiovisual</i><par n="social__adj"/></e>
 <e lm="augusto">         <i>august</i><par n="academic/o__adj_adv"/></e>
-<e lm="ausent">          <i>aus</i><par n="urch/ent__adj"/></e>
+<e lm="absent" r="LR">          <p><l>aus</l><r>abs</r></p><par n="urch/ent__adj"/></e>
 <e lm="austero">         <i>aust</i><par n="verdad/ero__adj"/></e>
+<e lm="altero"><i>alt</i><par n="verdad/ero__adj"/></e>
 <e lm="austral">         <i>austral</i><par n="social__adj"/></e>
 <e lm="australiano">     <i>australian</i><par n="academic/o__adj"/></e>
 <e lm="austriaco">       <i>austriac</i><par n="academic/o__adj"/></e>
@@ -12154,7 +12204,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="centralista">     <i>centralista</i><par n="social__adj"/></e>
 <e lm="centroafricano">  <i>centroafrican</i><par n="academic/o__adj"/></e>
 <e lm="cercano">         <i>cercan</i><par n="academic/o__adj"/></e>
-<e lm="ceremonioso">     <i>ceremonios</i><par n="alt/o__adj_adv"/></e>
+<e lm="cerimonioso" r="LR">     <p><l>ceremonios</l><r>cerimonios</r></p><par n="alt/o__adj_adv"/></e>
 <e r="LR" lm="zarrau">   <p><l>cerra</l>     <r>zarra</r></p><par n="sala/u__adj_adv"/></e>
 <e r="LR" lm="civil">    <p><l>cevil</l>     <r>civil</r></p><par n="social__adj_adv"/></e>
 <e lm="chaponés">        <i>chapon</i><par n="aragon/és__adj"/></e>
@@ -12258,7 +12308,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="conqueridor"><p><l>conquiridor</l><r>conqueridor</r></p><par n="opresor__adj"/></e>
 <e lm="conquistador">    <i>conquistador</i><par n="opresor__adj"/></e>
 <e lm="consecutivo">     <i>consecuti</i><par n="cursi/vo__adj"/></e>
-<e lm="consellable">     <i>consellable</i><par n="social__adj"/></e>
+<e lm="aconsellable" r="LR">     <p><l>consellable</l><r>aconsellable</r></p><par n="social__adj"/></e>
 <e lm="consensual">      <i>consensual</i><par n="social__adj"/></e>
 <e lm="conservador">     <i>conservad</i><par n="treballad/or__adj"/></e>
 <e lm="considerable">    <i>considerable</i><par n="social__adj"/></e>
@@ -12534,7 +12584,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="equivalent">      <i>equival</i><par n="difer/ent__adj"/></e>
 <e lm="erudito">         <i>erudit</i><par n="academic/o__adj"/></e>
 <e r="LR" lm="exacherau"><p><l>esachera</l>  <r>exachera</r></p><par n="sala/u__adj_adv"/></e>
-<e lm="esbelto">         <i>esbelt</i><par n="alt/o__adj"/></e>
+<e lm="esvelto" r="LR">         <p><l>esbelt</l><r>esvelt</r></p><par n="alt/o__adj"/></e>
 <e lm="escaixalau">      <i>escaixala</i><par n="adecua/u__adj"/></e>
 <e lm="escalable">       <i>escalable</i><par n="social__adj"/></e>
 <e lm="escalador">       <i>escalad</i><par n="treballad/or__adj"/></e>
@@ -12598,7 +12648,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="estricto">        <i>estrict</i><par n="alt/o__adj"/></e>
 <e lm="estructural">     <i>estructural</i><par n="social__adj"/></e>
 <e lm="estructuralista"> <i>estructuralista</i><par n="social__adj"/></e>
-<e lm="estrumental">     <i>estrumental</i><par n="social__adj"/></e>
+<e lm="instrumental" r="LR">     <p><l>estrumental</l><r>instrumental</r></p><par n="social__adj"/></e>
 <e lm="estudiantil">     <i>estudiantil</i><par n="social__adj"/></e>
 <e lm="estudioso">       <i>estudios</i><par n="alt/o__adj"/></e>
 <e lm="estupendo">       <i>estupend</i><par n="academic/o__adj"/></e>
@@ -12644,7 +12694,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="extra">           <i>extra</i><par n="social__adj"/></e>
 <e lm="extracomunitario"><i>extracomunitari</i><par n="academic/o__adj"/></e>
 <e lm="extranchero">     <i>extranch</i><par n="verdad/ero__adj"/></e>
-<e lm="extranyo">        <i>extrany</i><par n="alt/o__adj"/></e>
+<e lm="estranio" r="LR">        <p><l>extrany</l><r>estrani</r></p><par n="alt/o__adj"/></e>
 <e lm="extraordinario">  <i>extraordinari</i><par n="academic/o__adj_adv"/></e>
 <e lm="extremo">         <i>extrem</i><par n="academic/o__adj"/></e>
 <e lm="extremenyo">      <i>extremeny</i><par n="academic/o__adj"/></e>
@@ -12663,7 +12713,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="famoso">          <i>famos</i><par n="alt/o__adj"/></e>
 <e lm="farmaceutico">    <i>farmaceutic</i><par n="academic/o__adj"/></e>
 <e lm="farto">           <i>fart</i><par n="alt/o__adj_adv"/></e>
-<e lm="fascista">        <i>fascista</i><par n="social__adj"/></e>
+<e lm="faixista" r="LR">        <p><l>fascista</l><r>faixista</r></p><par n="social__adj"/></e>
 <e lm="fastuoso">        <i>fastuos</i><par n="alt/o__adj"/></e>
 <e lm="fatal">           <i>fatal</i><par n="social__adj"/></e>
 <e lm="fatigoso">        <i>fatigos</i><par n="alt/o__adj_adv"/></e>
@@ -12767,7 +12817,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="guerrero">        <i>guerr</i><par n="verdad/ero__adj_adv"/></e>
 <e lm="guerrillero">     <i>guerrill</i><par n="verdad/ero__adj"/></e>
 <e lm="guionista">       <i>guionista</i><par n="social__adj"/></e>
-<e lm="guipuzcoano">     <i>guipuzcoan</i><par n="academic/o__adj"/></e>
+<e lm="guipuzcuano" r="LR">     <p><l>guipuzcoan</l><r>guipuzcuan</r></p><par n="academic/o__adj"/></e>
 <e lm="guitarrista">     <i>guitarrista</i><par n="social__adj"/></e>
 <e r="LR" lm="buegant">  <p><l>güeg</l>      <r>bueg</r></p><par n="degrad/ant__adj"/></e>
 <e r="LR" lm="uiteno">   <p><l>güeit</l>     <r>uit</r></p><par n="dec/eno__adj"/></e>
@@ -12790,8 +12840,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="historico"><p><l>históric</l><r>historic</r></p><par n="academic/o__adj"/></e>
 <e lm="hitita">          <i>hitita</i><par n="social__adj"/></e>
 <e lm="homicida">        <i>homicida</i><par n="social__adj"/></e>
-<e lm="homogéneo">       <i>homogéne</i><par n="academic/o__adj"/></e>
-<e lm="homónimo">        <i>homónim</i><par n="academic/o__adj"/></e>
+
+
 <e lm="honorario">       <i>honorari</i><par n="academic/o__adj"/></e>
 <e lm="horario">         <i>horari</i><par n="academic/o__adj"/></e>
 <e lm="horizontal">      <i>horizontal</i><par n="social__adj"/></e>
@@ -12924,18 +12974,18 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="immutable"><p><l>inmutable</l> <r>immutable</r></p><par n="social__adj_adv"/></e>
 <e lm="innato">          <i>innat</i><par n="alt/o__adj"/></e>
 <e lm="innecesario">     <i>innecesari</i><par n="academic/o__adj"/></e>
-<e lm="inocuo">          <i>inocu</i><par n="academic/o__adj"/></e>
+<e lm="innocuo" r="LR">          <p><l>inocu</l><r>innocu</r></p><par n="academic/o__adj"/></e>
 <e lm="inodoro">         <i>inodor</i><par n="academic/o__adj"/></e>
 <e lm="inquisitorial">   <i>inquisitorial</i><par n="social__adj"/></e>
 <e lm="inseparable">     <i>inseparable</i><par n="social__adj"/></e>
 <e lm="inservible">      <i>inservible</i><par n="social__adj"/></e>
-<e lm="insoportable">    <i>insoportable</i><par n="social__adj_adv"/></e>
+<e lm="insuportable" r="LR">    <p><l>insoportable</l><r>insuportable</r></p><par n="social__adj_adv"/></e>
 <e lm="insostenible">    <i>insostenible</i><par n="social__adj"/></e>
 <e lm="instalador">      <i>instalador</i><par n="opresor__adj"/></e>
 <e lm="institucional">   <i>institucional</i><par n="social__adj"/></e>
-<e r="LR" lm="instrumental"><p><l>instrumental</l><r>estrumental</r></p><par n="social__adj"/></e>
+<e r="LR" lm="instrumental"><p><l>instrumental</l><r>instrumental</r></p><par n="social__adj"/></e>
 <e lm="insular">         <i>insular</i><par n="social__adj"/></e>
-<e lm="insólito">        <i>insólit</i><par n="academic/o__adj"/></e>
+<e lm="insolito" r="LR">        <p><l>insólit</l><r>insolit</r></p><par n="academic/o__adj"/></e>
 <e lm="intacto">         <i>intact</i><par n="alt/o__adj"/></e>
 <e lm="intanchible">     <i>intanchible</i><par n="social__adj"/></e>
 <e lm="integral">        <i>integral</i><par n="social__adj"/></e>
@@ -12991,7 +13041,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="isolacionista">   <i>isolacionista</i><par n="social__adj"/></e>
 <e lm="israelí">         <i>israelí</i><par n="social__adj"/></e>
 <e r="LR" lm="institucional"><p><l>istitucional</l><r>institucional</r></p><par n="social__adj"/></e>
-<e r="LR" lm="instrumental"><p><l>istrumental</l><r>estrumental</r></p><par n="social__adj"/></e>
+<e r="LR" lm="instrumental"><p><l>istrumental</l><r>instrumental</r></p><par n="social__adj"/></e>
 <e lm="italián">         <i>itali</i><par n="occit/án__adj"/></e>
 <e lm="itinerant">       <i>itiner</i><par n="degrad/ant__adj"/></e>
 <e r="LR" lm="hibernal"> <p><l>ivernal</l>   <r>hibernal</r></p><par n="social__adj"/></e>
@@ -13047,7 +13097,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="maoísta">         <i>maoísta</i><par n="social__adj"/></e>
 <e lm="marabilloso">     <i>marabillos</i><par n="alt/o__adj_adv"/></e>
 <e lm="marcau">          <i>marca</i><par n="sala/u__adj"/></e>
-<e lm="marchito">        <i>marchit</i><par n="alt/o__adj"/></e>
+
 <e lm="marcial">         <i>marcial</i><par n="social__adj_adv"/></e>
 <e lm="marguinal">       <i>marguinal</i><par n="social__adj"/></e>
 <e lm="marinero">        <i>marin</i><par n="verdad/ero__adj"/></e>
@@ -13132,20 +13182,20 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="modificador">     <i>modificad</i><par n="treballad/or__adj"/></e>
 <e lm="molar">           <i>molar</i><par n="social__adj"/></e>
 <e lm="molecular">       <i>molecular</i><par n="social__adj"/></e>
-<e r="LR" lm="monimental"><p><l>molimental</l><r>monimental</r></p><par n="social__adj"/></e>
+<e r="LR" lm="molimental"><p><l>molimental</l><r>molimental</r></p><par n="social__adj"/></e>
 <e r="LR" lm="muito">    <p><l>molt</l>      <r>muit</r></p><par n="alt/o__adj"/></e>
 <e lm="monastico">       <i>monastic</i><par n="academic/o__adj"/></e>
 <e r="LR" lm="municipal"><p><l>monecipal</l> <r>municipal</r></p><par n="social__adj"/></e>
 <e lm="monetario">       <i>monetari</i><par n="academic/o__adj"/></e>
 <e r="LR" lm="municipal"><p><l>monicipal</l> <r>municipal</r></p><par n="social__adj"/></e>
-<e lm="monimental">      <i>monimental</i><par n="social__adj"/></e>
+<e lm="molimental" r="LR">      <p><l>monimental</l><r>molimental</r></p><par n="social__adj"/></e>
 <e lm="monitor">         <i>monitor</i><par n="opresor__adj"/></e>
 <e lm="monocromo">       <i>monocrom</i><par n="academic/o__adj"/></e>
 <e lm="monolingüe">      <i>monolingüe</i><par n="social__adj"/></e>
 <e lm="monoteísta">      <i>monoteísta</i><par n="social__adj"/></e>
 <e lm="montanyero">      <i>montany</i><par n="verdad/ero__adj"/></e>
 <e lm="montanyoso">      <i>montanyos</i><par n="academic/o__adj"/></e>
-<e r="LR" lm="monimental"><p><l>monumental</l><r>monimental</r></p><par n="social__adj"/></e>
+<e r="LR" lm="molimental"><p><l>monumental</l><r>molimental</r></p><par n="social__adj"/></e>
 <e lm="moro">            <i>mor</i><par n="academic/o__adj"/></e>
 <e lm="moral">           <i>moral</i><par n="social__adj"/></e>
 <e lm="moreno">          <i>moren</i><par n="alt/o__adj"/></e>
@@ -13192,8 +13242,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="mobilment" r="LR">           <p><l>móbilm</l><r>mobilm</r></p><par n="malam/ent__adv"/></e>
 <e lm="mobilment" r="LR">           <p><l>movilm</l><r>mobilm</r></p><par n="malam/ent__adv"/></e>
 <e lm="mobilment" r="LR">           <p><l>móvilm</l><r>mobilm</r></p><par n="malam/ent__adv"/></e>
-<e lm="móvil">           <i>móvil</i><par n="social__adj"/></e>
-<e lm="múltiple">        <i>múltiple</i><par n="social__adj"/></e>
+<e lm="m&#xF3;bil" r="LR">           <p><l>móvil</l><r>móbil</r></p><par n="social__adj"/></e>
+<e lm="multiple" r="LR">        <p><l>múltiple</l><r>multiple</r></p><par n="social__adj"/></e>
 <e r="LR" lm="navarro">  <p><l>nabarr</l>    <r>navarr</r></p><par n="academic/o__adj"/></e>
 <e lm="nacional">        <i>nacional</i><par n="social__adj"/></e>
 <e lm="nacionalista">    <i>nacionalista</i><par n="social__adj"/></e>
@@ -13229,7 +13279,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="normativo">       <i>normati</i><par n="cursi/vo__adj"/></e>
 <e lm="noroccidental">   <i>noroccidental</i><par n="social__adj"/></e>
 <e lm="nororiental">     <i>nororiental</i><par n="social__adj"/></e>
-<e lm="norteafricano">   <i>norteafrican</i><par n="academic/o__adj"/></e>
+<e lm="nord-africano" r="LR">   <p><l>norteafrican</l><r>nord-african</r></p><par n="academic/o__adj"/></e>
 <e lm="norteamericano">  <i>norteameric</i><par n="occit/án__adj"/></e>
 <e lm="nortenyo">        <i>norteny</i><par n="academic/o__adj"/></e>
 <e lm="noruego">         <i>norueg</i><par n="academic/o__adj"/></e>
@@ -13391,12 +13441,12 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="perimetral">      <i>perimetral</i><par n="social__adj"/></e>
 <e lm="periodico">       <i>periodic</i><par n="academic/o__adj"/></e>
 <e lm="permanent">       <i>perman</i><par n="difer/ent__adj"/></e>
-<e lm="permeable">       <i>permeable</i><par n="social__adj"/></e>
-<e r="LR" lm="permeable"><p><l>permeable</l> <r>permeyable</r></p><par n="social__adj"/></e>
-<e r="LR" lm="permeable"><p><l>permeyable</l><r>permeyable</r></p><par n="social__adj"/></e>
-<e lm="permeyable">      <i>permeyable</i><par n="social__adj"/></e>
-<e r="LR" lm="permeable"><p><l>permiable</l> <r>permeable</r></p><par n="social__adj"/></e>
-<e r="LR" lm="permeable"><p><l>permiable</l> <r>permeyable</r></p><par n="social__adj"/></e>
+<e lm="permiable" r="LR">       <p><l>permeable</l><r>permiable</r></p><par n="social__adj"/></e>
+<e r="LR" lm="permiable"><p><l>permeable</l> <r>permiable</r></p><par n="social__adj"/></e>
+<e r="LR" lm="permiable"><p><l>permeyable</l><r>permiable</r></p><par n="social__adj"/></e>
+<e lm="permiable" r="LR">      <p><l>permeyable</l><r>permiable</r></p><par n="social__adj"/></e>
+<e r="LR" lm="permiable"><p><l>permiable</l> <r>permiable</r></p><par n="social__adj"/></e>
+<e r="LR" lm="permiable"><p><l>permiable</l> <r>permiable</r></p><par n="social__adj"/></e>
 <e lm="pernicioso">      <i>pernicios</i><par n="alt/o__adj"/></e>
 <e lm="peronista">       <i>peronista</i><par n="social__adj"/></e>
 <e lm="perpendicular">   <i>perpendicular</i><par n="social__adj"/></e>
@@ -13471,7 +13521,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="presidencialista"><i>presidencialista</i><par n="social__adj"/></e>
 <e r="LR" lm="personal"> <p><l>presonal</l>  <r>personal</r></p><par n="social__adj"/></e>
 <e lm="presto">          <i>prest</i><par n="academic/o__adj"/></e>
-<e lm="prestigioso">     <i>prestigios</i><par n="alt/o__adj"/></e>
+
 <e lm="presunto">        <i>presunt</i><par n="alt/o__adj"/></e>
 <e lm="preto">           <i>pret</i><par n="alt/o__adj"/></e>
 <e lm="pretencioso">     <i>pretencios</i><par n="academic/o__adj"/></e>
@@ -13503,7 +13553,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="propietario">     <i>propietari</i><par n="academic/o__adj_adv"/></e>
 <e lm="proporcional">    <i>proporcional</i><par n="social__adj"/></e>
 <e lm="proposicional">   <i>proposicional</i><par n="social__adj"/></e>
-<e lm="próspero">        <i>prosp</i><par n="verdad/ero__adj"/></e>
+<e lm="prospero">        <i>prosp</i><par n="verdad/ero__adj"/></e>
 <e lm="protagonista">    <i>protagonista</i><par n="social__adj"/></e>
 <e lm="protector">       <i>protector</i><par n="opresor__adj"/></e>
 <e lm="proteico">        <i>proteic</i><par n="academic/o__adj"/></e>
@@ -13569,7 +13619,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="reflexivo">       <i>reflexi</i><par n="cursi/vo__adj"/></e>
 <e lm="reformatorio">    <i>reformatori</i><par n="academic/o__adj"/></e>
 <e lm="refractivo">      <i>refracti</i><par n="cursi/vo__adj"/></e>
-<e lm="regio">           <i>regi</i><par n="academic/o__adj"/></e>
+
 <e lm="regresivo">       <i>regresi</i><par n="cursi/vo__adj"/></e>
 <e lm="regular">         <i>regular</i><par n="social__adj"/></e>
 <e lm="reiterau">        <i>reitera</i><par n="sala/u__adj"/></e>
@@ -13631,7 +13681,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="rudo">            <i>rud</i><par n="academic/o__adj"/></e>
 <e lm="rudimentario">    <i>rudimentari</i><par n="academic/o__adj"/></e>
 <e lm="rugoso">          <i>rugos</i><par n="academic/o__adj"/></e>
-<e lm="ruidoso">         <i>ruidos</i><par n="alt/o__adj"/></e>
+<e lm="rudioso" r="LR">         <p><l>ruidos</l><r>rudios</r></p><par n="alt/o__adj"/></e>
 <e lm="ruinoso">         <i>ruinos</i><par n="alt/o__adj"/></e>
 <e lm="rumano">          <i>ruman</i><par n="academic/o__adj"/></e>
 <e lm="rupestre">        <i>rupestre</i><par n="social__adj"/></e>
@@ -13665,12 +13715,12 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="sectario">        <i>sectari</i><par n="academic/o__adj"/></e>
 <e lm="sectorial">       <i>sectorial</i><par n="social__adj"/></e>
 <e lm="secular">         <i>secular</i><par n="social__adj"/></e>
-<e r="LR" lm="segundario"><p><l>secundari</l><r>segundari</r></p><par n="academic/o__adj"/></e>
+<e r="LR" lm="secundario"><p><l>secundari</l><r>secundari</r></p><par n="academic/o__adj"/></e>
 <e lm="sedentario">      <i>sedentari</i><par n="academic/o__adj"/></e>
 <e lm="sedimentario">    <i>sedimentari</i><par n="academic/o__adj"/></e>
 <e lm="seguiu">          <i>segui</i><par n="sala/u__adj"/></e>
 <e lm="segundo">         <i>segund</i><par n="segund/o__adj_adv"/></e>
-<e lm="segundario">      <i>segundari</i><par n="academic/o__adj_adv"/></e>
+<e lm="secundario" r="LR">      <p><l>segundari</l><r>secundari</r></p><par n="academic/o__adj_adv"/></e>
 <e lm="seguro">          <i>segur</i><par n="alt/o__adj"/></e>
 <e lm="selectivo">       <i>selecti</i><par n="cursi/vo__adj"/></e>
 <e lm="sellau">          <i>sella</i><par n="sala/u__adj"/></e>
@@ -13721,7 +13771,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="sionista">        <i>sionista</i><par n="social__adj"/></e>
 <e lm="sirio">           <i>siri</i><par n="academic/o__adj"/></e>
 <e lm="sito">            <i>sit</i><par n="academic/o__adj"/></e>
-<e lm="soberano">        <i>soberan</i><par n="academic/o__adj_adv"/></e>
+<e lm="sobirano" r="LR">        <p><l>soberan</l><r>sobiran</r></p><par n="academic/o__adj_adv"/></e>
 <e lm="soberanista">     <i>soberanista</i><par n="social__adj"/></e>
 <e lm="sobrio">          <i>sobri</i><par n="academic/o__adj"/></e>
 <e lm="sociable">        <i>sociable</i><par n="social__adj"/></e>
@@ -13778,9 +13828,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="surtiu">          <i>surti</i><par n="sala/u__adj"/></e>
 <e lm="susceptible">     <i>susceptible</i><par n="social__adj"/></e>
 <e lm="suspenso">        <i>suspens</i><par n="academic/o__adj"/></e>
-<e lm="sustituible">     <i>sustituible</i><par n="social__adj"/></e>
-<e r="LR" lm="sustituible"><p><l>sustituyible</l><r>sustituible</r></p><par n="social__adj"/></e>
-<e lm="sutil">           <i>sutil</i><par n="social__adj"/></e>
+<e lm="substituyible" r="LR">     <p><l>sustituible</l><r>substituyible</r></p><par n="social__adj"/></e>
+<e r="LR" lm="substituyible"><p><l>sustituyible</l><r>substituyible</r></p><par n="social__adj"/></e>
+<e lm="sotil" r="LR">           <p><l>sutil</l><r>sotil</r></p><par n="social__adj"/></e>
 <e lm="suyo">            <i>suy</i><par n="mí/o__adj"/></e>
 <e lm="tal">             <i>tal</i><par n="social__adj"/></e>
 <e lm="tanto">           <i>tant</i><par n="alt/o__adj"/></e>
@@ -14412,7 +14462,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="RL" lm="muito pertinaz"><par n="/muito__var"/><i>pertinaz</i><par n="/_superlativo__adj"/></e>
 <e r="RL" lm="muito plural"><par n="/muito__var"/><i>plural</i><par n="/_superlativo__adj"/></e>
 <e r="RL" lm="muito precoz"><par n="/muito__var"/><i>precoz</i><par n="/_superlativo__adj"/></e>
-<e r="RL" lm="muito sutil"><par n="/muito__var"/><i>sutil</i><par n="/_superlativo__adj"/></e>
+<e r="RL" lm="muito sotil"><par n="/muito__var"/><i>sotil</i><par n="/_superlativo__adj"/></e>
 <e r="RL" lm="muito tenaz"><par n="/muito__var"/><i>tenaz</i><par n="/_superlativo__adj"/></e>
 <e r="RL" lm="muito veloz"><par n="/muito__var"/><i>veloz</i><par n="/_superlativo__adj"/></e>
 <e r="RL" lm="muito veraz"><par n="/muito__var"/><i>veraz</i><par n="/_superlativo__adj"/></e>
@@ -14809,7 +14859,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="boscoso">         <i>boscos</i><par n="academic/o__adj_adv"/></e>
 <e lm="bravo">           <i>brav</i><par n="academic/o__adj_adv"/></e>
 <e lm="breu">            <i>bre</i><par n="bre/u__adj_adv"/></e>
-<e lm="brillant">        <i>brill</i><par n="import/ant__adj_adv"/></e>
+<e lm="brilant" r="LR">        <p><l>brill</l><r>bril</r></p><par n="import/ant__adj_adv"/></e>
 <e lm="britanico">       <i>britanic</i><par n="academic/o__adj_adv"/></e>
 <e lm="brusco">          <i>brusc</i><par n="academic/o__adj_adv"/></e>
 <e lm="brutal">          <i>brutal</i><par n="social__adj_adv"/></e>
@@ -15648,7 +15698,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="estival">         <i>estival</i><par n="social__adj_adv"/></e>
 <e lm="estoico">         <i>estoic</i><par n="academic/o__adj_adv"/></e>
 <e lm="estoliu">         <i>estoli</i><par n="adecua/u__adj_adv"/></e>
-<e lm="estranyo">        <i>estrany</i><par n="alt/o__adj_adv"/></e>
+<e lm="estranio" r="LR">        <p><l>estrany</l><r>estrani</r></p><par n="alt/o__adj_adv"/></e>
 <e lm="estratechico">    <i>estratechic</i><par n="academic/o__adj_adv"/></e>
 <e lm="estratosferico">  <i>estratosferic</i><par n="academic/o__adj_adv"/></e>
 <e lm="estreito">        <i>estreit</i><par n="academic/o__adj_adv"/></e>
@@ -15847,7 +15897,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="floral">          <i>floral</i><par n="social__adj_adv"/></e>
 <e lm="flotant">         <i>flot</i><par n="degrad/ant__adj_adv"/></e>
 <e lm="fluctuant">       <i>fluctu</i><par n="degrad/ant__adj_adv"/></e>
-<e lm="fluiu">           <i>flui</i><par n="adecua/u__adj_adv"/></e>
+<e lm="fluyiu" r="LR">           <p><l>flui</l><r>fluyi</r></p><par n="adecua/u__adj_adv"/></e>
 <e lm="fluixo">          <i>fluix</i><par n="academic/o__adj_adv"/></e>
 <e lm="fluorescent">     <i>fluoresc</i><par n="difer/ent__adj_adv"/></e>
 <e lm="fluvial">         <i>fluvial</i><par n="social__adj_adv"/></e>
@@ -16634,7 +16684,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="malintencionau">  <i>malintenciona</i><par n="sala/u__adj_adv"/></e>
 <e lm="malvau">          <i>malva</i><par n="sala/u__adj_adv"/></e>
 <e lm="maneyable">       <i>maneyable</i><par n="social__adj_adv"/></e>
-<e lm="manifesto">       <i>manifest</i><par n="academic/o__adj_adv"/></e>
+<e lm="manifiesto" r="LR">       <p><l>manifest</l><r>manifiest</r></p><par n="academic/o__adj_adv"/></e>
 <e lm="manipulable">     <i>manipulable</i><par n="social__adj_adv"/></e>
 <e lm="manipulador">     <i>manipulador</i><par n="opresor__adj_adv"/></e>
 <e lm="maniqueo">        <i>manique</i><par n="academic/o__adj_adv"/></e>
@@ -16785,7 +16835,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="mundano">         <i>mund</i><par n="tard/ano__adj_adv"/></e>
 <e lm="mundial">         <i>mundial</i><par n="social__adj_adv"/></e>
 <e lm="municipal">       <i>municipal</i><par n="social__adj_adv"/></e>
-<e lm="muntanyenco">     <i>muntanyenc</i><par n="academic/o__adj_adv"/></e>
+
 <e lm="mural">           <i>mural</i><par n="social__adj_adv"/></e>
 <e lm="murrio">          <i>murri</i><par n="academic/o__adj_adv"/></e>
 <e lm="muscular">        <i>muscular</i><par n="social__adj_adv"/></e>
@@ -16954,7 +17004,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="parabolico">      <i>parabolic</i><par n="academic/o__adj_adv"/></e>
 <e lm="paradigmatico">   <i>paradigmatic</i><par n="academic/o__adj_adv"/></e>
 <e lm="paradoxal">       <i>paradoxal</i><par n="social__adj_adv"/></e>
-<e lm="paraguayano">     <i>paraguay</i><par n="tard/ano__adj_adv"/></e>
+
 <e lm="paralelo">        <i>paralel</i><par n="academic/o__adj_adv"/></e>
 <e r="LR" lm="paralelo"> <p><l>paralel</l>   <r>paralel</r></p><par n="academic/o__adj_adv"/></e>
 <e lm="paralimpico">     <i>paralimpic</i><par n="academic/o__adj_adv"/></e>
@@ -17020,9 +17070,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="periodistico">    <i>periodistic</i><par n="academic/o__adj_adv"/></e>
 <e lm="peritectico">     <i>peritectic</i><par n="academic/o__adj_adv"/></e>
 <e lm="permanent">       <i>perman</i><par n="difer/ent__adj_adv"/></e>
-<e r="LR" lm="permeyable"><p><l>permeable</l><r>permeyable</r></p><par n="social__adj_adv"/></e>
-<e lm="permeyable">      <i>permeyable</i><par n="social__adj_adv"/></e>
-<e r="LR" lm="permeyable"><p><l>permiable</l><r>permeyable</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="permiable"><p><l>permeable</l><r>permiable</r></p><par n="social__adj_adv"/></e>
+<e lm="permiable" r="LR">      <p><l>permeyable</l><r>permiable</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="permiable"><p><l>permiable</l><r>permiable</r></p><par n="social__adj_adv"/></e>
 <e lm="permisivo">       <i>permisi</i><par n="cursi/vo__adj_adv"/></e>
 <e lm="permisible">      <i>permisible</i><par n="social__adj_adv"/></e>
 <e lm="pernicioso">      <i>pernicios</i><par n="academic/o__adj_adv"/></e>
@@ -17171,7 +17221,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="previo">          <i>previ</i><par n="academic/o__adj_adv"/></e>
 <e lm="previsible">      <i>previsible</i><par n="social__adj_adv"/></e>
 <e lm="previsto">        <i>previst</i><par n="academic/o__adj_adv"/></e>
-<e lm="prezoso">         <i>prezos</i><par n="academic/o__adj_adv"/></e>
+<e lm="perezoso" r="LR">         <p><l>prezos</l><r>perezos</r></p><par n="academic/o__adj_adv"/></e>
 <e lm="primer">          <i>prim</i><par n="prim/ero__adj_adv"/></e>   <!-- primero, zaguero, tercero... -->
 <e lm="primario" a="prompsit2uoc"><i>primari</i><par n="academic/o__adj_adv"/></e>
 <e lm="primerenco">      <i>primerenc</i><par n="academic/o__adj_adv"/></e>
@@ -17569,12 +17619,12 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="somarda">         <i>somarda</i><par n="social__adj_adv"/></e>
 <e lm="somnambulo">      <i>somnambul</i><par n="academic/o__adj_adv"/></e>
 <e r="LR" lm="somnambulo"><p><l>sonambul</l> <r>somnambul</r></p><par n="academic/o__adj_adv"/></e>
-<e r="LR" lm="sonyador"> <p><l>soniaderam</l><r>sonyador</r></p><par n="opresor__adj_adv"/></e>
-<e r="LR" lm="sonyador"> <p><l>soniador</l>  <r>sonyador</r></p><par n="opresor__adj_adv"/></e>
+<e r="LR" lm="soniador"> <p><l>soniaderam</l><r>soniador</r></p><par n="opresor__adj"/></e>
+<e r="LR" lm="soniador"> <p><l>soniador</l>  <r>soniador</r></p><par n="opresor__adj"/></e>
 <e lm="sonoro">          <i>sonor</i><par n="academic/o__adj_adv"/></e>
 <e lm="sonrient">        <i>sonri</i><par n="difer/ent__adj_adv"/></e>
-<e r="LR" lm="sonyador"> <p><l>sonyaderam</l><r>sonyador</r></p><par n="opresor__adj"/></e>
-<e lm="sonyador">        <i>sonyador</i><par n="opresor__adj_adv"/></e>
+<e r="LR" lm="soniador"> <p><l>sonyaderam</l><r>soniador</r></p><par n="opresor__adj"/></e>
+<e lm="soniador" r="LR">        <p><l>sonyador</l><r>soniador</r></p><par n="opresor__adj"/></e>
 <e r="LR" lm="suportable"><p><l>soportable</l><r>suportable</r></p><par n="social__adj_adv"/></e>
 <e lm="sordiu">          <i>sordi</i><par n="adecua/u__adj_adv"/></e>
 <e lm="sorprendent">     <i>sorprend</i><par n="difer/ent__adj_adv"/></e>
@@ -17599,12 +17649,12 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="subsistent">      <i>subsist</i><par n="difer/ent__adj_adv"/></e>
 <e lm="substancial">     <i>substancial</i><par n="social__adj_adv"/></e>
 <e lm="substantivo">     <i>substanti</i><par n="cursi/vo__adj_adv"/></e>
-<e lm="substituible">    <i>substituible</i><par n="social__adj_adv"/></e>
+<e lm="substituyible" r="LR">    <p><l>substituible</l><r>substituyible</r></p><par n="social__adj_adv"/></e>
 <e lm="substitutivo">    <i>substituti</i><par n="cursi/vo__adj_adv"/></e>
 <e lm="substitutorio">   <i>substitutori</i><par n="academic/o__adj_adv"/></e>
-<e r="LR" lm="substituible"><p><l>substituyible</l><r>substituible</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="substituyible"><p><l>substituyible</l><r>substituyible</r></p><par n="social__adj_adv"/></e>
 <e lm="subterranio">     <i>subterrani</i><par n="academic/o__adj_adv"/></e>
-<e lm="subtil">          <i>subtil</i><par n="social__adj_adv"/></e>
+<e lm="sotil" r="LR">          <p><l>subtil</l><r>sotil</r></p><par n="social__adj_adv"/></e>
 <e lm="subversivo">      <i>subversi</i><par n="cursi/vo__adj_adv"/></e>
 <e lm="succedanio">      <i>succedani</i><par n="academic/o__adj_adv"/></e>
 <e lm="succesivo">       <i>succesi</i><par n="cursi/vo__adj_adv"/></e>
@@ -17652,9 +17702,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="substancial"><p><l>sustancial</l><r>substancial</r></p><par n="social__adj_adv"/></e>
 <e r="LR" lm="substantivo"><p><l>sustanti</l><r>substanti</r></p><par n="cursi/vo__adj_adv"/></e>
 <e lm="sustentable">     <i>sustentable</i><par n="social__adj_adv"/></e>
-<e r="LR" lm="substituible"><p><l>sustituible</l><r>substituible</r></p><par n="social__adj_adv"/></e>
-<e r="LR" lm="substituible"><p><l>sustituyible</l><r>substituible</r></p><par n="social__adj_adv"/></e>
-<e r="LR" lm="subtil">   <p><l>sutil</l>     <r>subtil</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="substituyible"><p><l>sustituible</l><r>substituyible</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="substituyible"><p><l>sustituyible</l><r>substituyible</r></p><par n="social__adj_adv"/></e>
+<e r="LR" lm="sotil">   <p><l>sutil</l>     <r>sotil</r></p><par n="social__adj_adv"/></e>
 <e lm="tacito">          <i>tacit</i><par n="academic/o__adj_adv"/></e>
 <e lm="taciturno">       <i>taciturn</i><par n="academic/o__adj_adv"/></e>
 <e lm="tactico" a="prompsit2uoc"><i>tactic</i><par n="academic/o__adj_adv"/></e>
@@ -18011,7 +18061,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="petón"><i>pet</i><par n="campi/ón__adj_adv"/></e>
 <e lm="pocón"><i>poc</i><par n="campi/ón__adj"/></e>
 <e lm="criticón"><i>critic</i><par n="campi/ón__adj"/></e>
-<e lm="criticón"><p><l>cretic</l><r>critic</r></p><par n="campi/ón__adj"/></e>
+<e r="LR" lm="criticón"><p><l>cretic</l><r>critic</r></p><par n="campi/ón__adj"/></e>
 <e lm="forrón"><i>forr</i><par n="campi/ón__adj"/></e>
 <e lm="tronlirón"><i>tronlir</i><par n="campi/ón__adj"/></e>
 <e lm="zancarrón"><i>zancarr</i><par n="campi/ón__adj_adv"/></e>
@@ -18626,7 +18676,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="a la deriva">     <i>a<b/>la<b/>deriva</i><par n="agora__adv"/></e>
 <e r="LR" lm="a la defensiva"><p><l>a<b/>la<b/>esfensiva</l><r>a<b/>la<b/>defensiva</r></p><par n="agora__adv"/></e>
 <e lm="a la fin">        <i>a<b/>la<b/>fin</i><par n="agora__adv"/></e>
-<e r="LR" lm="amán">     <p><l>a<b/>man</l>  <r>amán</r></p><par n="agora__adv"/></e>
+
 <e lm="a mansalva">      <i>a<b/>mansalva</i><par n="agora__adv"/></e>
 <e lm="a manta">         <i>a<b/>manta</i><par n="agora__adv"/></e>
 <e r="LR" lm="amás">     <p><l>a<b/>mas</l>  <r>amás</r></p><par n="agora__adv"/></e>
@@ -18769,6 +18819,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="bella miqueta"><p><l>bella<b/>miquina</l><r>bella<b/>miqueta</r></p><par n="agora__adv"/></e>
 <e r="LR" lm="bella micarrona"><p><l>bella<b/>miquinina</l><r>bella<b/>micarrona</r></p><par n="agora__adv"/></e>
 <e lm="bien">            <i>bien</i><par n="agora__adv"/></e>
+<e r="LR" lm="ben"><p><l>ben</l><r>bien</r></p><par n="agora__adv"/></e>
 <e lm="bien se vale">    <i>bien<b/>se<b/>vale</i><par n="agora__adv"/></e>
 <e r="LR" lm="brenca">   <p><l>branca</l>    <r>brenca</r></p><par n="agora__adv"/></e>
 <e r="LR" lm="brenca">   <p><l>branga</l>    <r>brenca</r></p><par n="agora__adv"/></e>
@@ -19144,7 +19195,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="y sigs.">  <p><l>y<b/>ss.</l>  <r>y<b/>sigs.</r></p><par n="agora__adv"/></e>
 <e lm="ya">              <i>ya</i><par n="agora__adv"/></e>
 <e r="LR" lm="adintro">  <p><l>á<b/>dintro</l><r>adintro</r></p><par n="agora__adv"/></e>
-<e r="LR" lm="amán">     <p><l>á<b/>man</l>  <r>amán</r></p><par n="agora__adv"/></e>
+
 <e r="LR" lm="a ran" i="yes"><p><l>á<b/>ran</l><r>a<b/>ran</r></p><par n="agora__adv"/></e>
 <e r="LR" lm="á redol">  <p><l>á<b/>redol</l><r>arredol</r></p><par n="agora__adv"/></e>
 <e r="LR" lm="á ón">     <p><l>á<b/>ón</l>   <r>án</r></p><par n="án__adv"/></e>
@@ -22895,8 +22946,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="esporte">         <i>esporte</i><par n="libro__n"/></e>
 <e lm="esportista">      <i>esportista</i><par n="accionista__n"/></e>
 <e lm="esposo">          <i>espos</i><par n="amig/o__n"/></e>
-<e r="LR" lm="exprisión"><p><l>espresi</l>   <r>exprisi</r></p><par n="divisi/ón__n"/></e>
-<e r="LR" lm="exprisión"><p><l>esprisi</l>   <r>exprisi</r></p><par n="divisi/ón__n"/></e>
+<e r="LR" lm="expresi&#xF3;n"><p><l>espresi</l>   <r>expresi</r></p><par n="divisi/ón__n"/></e>
+<e r="LR" lm="expresi&#xF3;n"><p><l>esprisi</l>   <r>expresi</r></p><par n="divisi/ón__n"/></e>
 <e lm="espritismo">      <i>espritismo</i><par n="libro__n"/></e>
 <e lm="esprito">         <i>esprito</i><par n="libro__n"/></e>
 <e r="LR" lm="esprito">  <p><l>espritu</l>   <r>esprito</r></p><par n="libro__n"/></e>
@@ -23106,8 +23157,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="expresión">       <i>expresi</i><par n="divisi/ón__n"/></e>
 <e lm="expresionismo">   <i>expresionismo</i><par n="libro__n"/></e>
 <e lm="exprimidora">     <i>exprimidora</i><par n="luenga__n"/></e>
-<e lm="exprisión">       <i>exprisi</i><par n="divisi/ón__n"/></e>
-<e r="LR" lm="exprisión"><p><l>exprisi</l>   <r>exprisi</r></p><par n="divisi/ón__n"/></e>
+<e lm="expresi&#xF3;n" r="LR">       <p><l>exprisi</l><r>expresi</r></p><par n="divisi/ón__n"/></e>
+<e r="LR" lm="expresi&#xF3;n"><p><l>exprisi</l>   <r>expresi</r></p><par n="divisi/ón__n"/></e>
 <e lm="expropiación">    <i>expropia</i><par n="actua/ción__n"/></e>
 <e lm="expulsión">       <i>expulsi</i><par n="divisi/ón__n"/></e>
 <e lm="extensión">       <i>extensi</i><par n="divisi/ón__n"/></e>
@@ -23486,7 +23537,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="goyo">     <p><l>goi</l>       <r>goyo</r></p><par n="libro__n"/></e>
 <e lm="gol">             <i>gol</i><par n="libro__n"/></e>
 <e lm="golfista">        <i>golfista</i><par n="accionista__n"/></e>
-<e r="LR" lm="uellada">  <p><l>gollada</l>   <r>uellada</r></p><par n="luenga__n"/></e>
+<e lm="gollada"><i>gollada</i><par n="luenga__n"/></e>
 <e lm="golpista">        <i>golpista</i><par n="accionista__n"/></e>
 <e lm="goma">            <i>goma</i><par n="luenga__n"/></e>
 <e lm="gorila">          <i>gorila</i><par n="accionista__n"/></e>
@@ -23560,7 +23611,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="vueitre">  <p><l>güeitre</l>   <r>vueitre</r></p><par n="libro__n"/></e>
 <e lm="avuelo" r="LR"><p><l>güel</l><r>avuel</r></p><par n="amig/o__n"/></e>
 <e r="LR" lm="uella">    <p><l>güella</l>    <r>uella</r></p><par n="luenga__n"/></e>
-<e r="LR" lm="uellada">  <p><l>güellada</l>  <r>uellada</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="gollada"><p><l>güellada</l><r>gollada</r></p><par n="luenga__n"/></e>
 <e r="LR" lm="güello">   <p><l>güello</l>    <r>uello</r></p><par n="libro__n"/></e>
 <e r="LR" lm="uembra">   <p><l>güembra</l>   <r>uembra</r></p><par n="luenga__n"/></e>
 <e r="LR" lm="huembro">  <p><l>güembro</l>   <r>huembro</r></p><par n="libro__n"/></e>
@@ -26702,7 +26753,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="teoría">          <i>teoría</i><par n="luenga__n"/></e>
 <e lm="tercermundista">  <i>tercermundista</i><par n="accionista__n"/></e>
 <e lm="terchiversación" a="prompsit2adn"><i>terchiversa</i><par n="actua/ción__n"/></e>
-<e r="LR" lm="termin">   <p><l>termen</l>    <r>termin</r></p><par n="libro__n"/></e>
+
 <e r="LR" lm="termin">   <p><l>termi</l>     <r>termin</r></p><par n="libro__n"/></e>
 <e lm="termin"><p><l>termin</l><r>termin<s n="n"/><s n="m"/><s n="sg"/></r></p></e>
 <e lm="termin"><p><l>términs</l><r>termin<s n="n"/><s n="m"/><s n="pl"/></r></p></e>
@@ -26905,7 +26956,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="ucrainiano"><p><l>ucrani</l>   <r>ucraini</r></p><par n="cristi/ano__n"/></e>
 <e lm="uego">            <i>uego</i><par n="libro__n"/></e>
 <e lm="uella">           <i>uella</i><par n="luenga__n"/></e>
-<e lm="uellada">         <i>uella</i><par n="vega/da__n"/></e>
+<e r="LR" lm="gollada"><p><l>uella</l><r>golla</r></p><par n="vega/da__n"/></e>
 <e lm="uello">           <i>uello</i><par n="libro__n"/></e>
 <e lm="uembra">          <i>uembra</i><par n="luenga__n"/></e>
 <e r="LR" lm="huembro">  <p><l>uembro</l>    <r>huembro</r></p><par n="libro__n"/></e>
@@ -27258,7 +27309,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="las Canarias">    <par n="detarticle_f_pl_np"/><i><b/>Canarias</i><par n="Balears__np"/></e>
 <e lm="la Canonja">      <par n="detarticle_f_sg_np"/><i><b/>Canonja</i><par n="Africa__np"/></e>
 <e lm="la Canyada">      <par n="detarticle_f_sg_np"/><i><b/>Canyada</i><par n="Africa__np"/></e>
-<e lm="lo Castell">      <par n="detarticle_m_sg_np"/><i><b/>Castell</i><par n="Irán__np"/></e>
+<e lm="lo Castell" r="LR">      <par n="detarticle_m_sg_np"/><i><b/>Castell</i><par n="Irán__np"/></e>
 <e lm="lo Castell de Guadalest"><par n="detarticle_m_sg_np"/><i><b/>Castell<b/>de<b/>Guadalest</i><par n="Afganistán__np"/></e>
 <e lm="lo Castell de Guadalest"><par n="detarticle_m_sg_np"/><i><b/>Castell<b/>de<b/>Guadalest</i><par n="Irán__np"/></e>
 <e lm="lo Castell de Vilamalefa"><par n="detarticle_m_sg_np"/><i><b/>Castell<b/>de<b/>Vilamalefa</i><par n="Afganistán__np"/></e>
@@ -27301,7 +27352,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="los Garidells">   <par n="detarticle_m_pl_np"/><i><b/>Garidells</i><par n="Irán__np"/></e>
 <e lm="la Garriga">      <par n="detarticle_f_sg_np"/><i><b/>Garriga</i><par n="Africa__np"/></e>
 <e lm="la Generalitat">  <par n="detarticle_f_sg_np"/><i><b/>Generalitat</i><par n="Wikipedia__np"/></e>
-<e lm="lo Genovés">      <par n="detarticle_m_sg_np"/><i><b/>Genovés</i><par n="Irán__np"/></e>
+<e lm="lo Genov&#xE9;s" r="LR">      <par n="detarticle_m_sg_np"/><i><b/>Genovés</i><par n="Irán__np"/></e>
 <e lm="la Gornal">       <par n="detarticle_f_sg_np"/><i><b/>Gornal</i><par n="Africa__np"/></e>
 <e lm="la Granada">      <par n="detarticle_f_sg_np"/><i><b/>Granada</i><par n="Africa__np"/></e>
 <e lm="la Granadella">   <par n="detarticle_f_sg_np"/><i><b/>Granadella</i><par n="Africa__np"/></e>
@@ -27310,7 +27361,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="la Granja de la Costera"><par n="detarticle_f_sg_np"/><i><b/>Granja<b/>de<b/>la<b/>Costera</i><par n="Africa__np"/></e>
 <e lm="lo Greco">        <par n="detarticle_m_sg_np"/><i><b/>Greco</i><par n="Saussure__np"/></e>
 <e lm="lo Greco">        <par n="detarticle_m_sg_np"/><i><b/>Greco</i><par n="Marc__np"/></e>
-<e lm="los Guiamets">    <par n="detarticle_m_pl_np"/><i><b/>Guiamets</i><par n="Irán__np"/></e>
+<e lm="los Guiamets" r="LR">    <par n="detarticle_m_pl_np"/><i><b/>Guiamets</i><par n="Irán__np"/></e>
 <e lm="la Guingueta d'Àneu"><par n="detarticle_f_sg_np"/><i><b/>Guingueta<b/>d'Àneu</i><par n="Africa__np"/></e>
 <e lm="lo Havre">        <par n="detarticle_m_sg_np"/><i><b/>Havre</i><par n="Irán__np"/></e>
 <e lm="los Hostalets de Balenyà"><par n="detarticle_m_pl_np"/><i><b/>Hostalets<b/>de<b/>Balenyà</i><par n="Irán__np"/></e>
@@ -27325,7 +27376,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="la Llacuna">      <par n="detarticle_f_sg_np"/><i><b/>Llacuna</i><par n="Afganistán__np"/></e>
 <e lm="la Llagosta">     <par n="detarticle_f_sg_np"/><i><b/>Llagosta</i><par n="Africa__np"/></e>
 <e lm="la Llancuna">     <par n="detarticle_f_sg_np"/><i><b/>Llancuna</i><par n="Africa__np"/></e>
-<e lm="lo Lloar">        <par n="detarticle_m_sg_np"/><i><b/>Lloar</i><par n="Irán__np"/></e>
+<e lm="lo Lloar" r="LR">        <par n="detarticle_m_sg_np"/><i><b/>Lloar</i><par n="Irán__np"/></e>
 <e lm="la Llosa">        <par n="detarticle_f_sg_np"/><i><b/>Llosa</i><par n="Africa__np"/></e>
 <e lm="la Llosa de Ranes"><par n="detarticle_f_sg_np"/><i><b/>Llosa<b/>de<b/>Ranes</i><par n="Africa__np"/></e>
 <e lm="la Llosa del Bisbe"><par n="detarticle_f_sg_np"/><i><b/>Llosa<b/>del<b/>Bisbe</i><par n="Africa__np"/></e>
@@ -27354,7 +27405,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="lo Milà">         <par n="detarticle_m_sg_np"/><i><b/>Milà</i><par n="Irán__np"/></e>
 <e lm="lo Misisipi">     <par n="detarticle_m_sg_np"/><i><b/>Misisipi</i><par n="Irán__np"/></e>
 <e r="LR" lm="lo Misisipi"><par n="detarticle_m_sg_np"/><p><l><b/>Mississipi</l><r><b/>Misisipi</r></p><par n="Irán__np"/></e>
-<e lm="lo Molar">        <par n="detarticle_m_sg_np"/><i><b/>Molar</i><par n="Irán__np"/></e>
+<e lm="lo Molar" r="LR">        <par n="detarticle_m_sg_np"/><i><b/>Molar</i><par n="Irán__np"/></e>
 <e lm="la Molsosa">      <par n="detarticle_f_sg_np"/><i><b/>Molsosa</i><par n="Africa__np"/></e>
 <e lm="los Monegres">    <par n="detarticle_m_pl_np"/><i><b/>Monegres</i><par n="Irán__np"/></e>
 <e lm="los Monegros">    <par n="detarticle_m_pl_np"/><i><b/>Monegros</i><par n="Afganistán__np"/></e>
@@ -27372,7 +27423,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="los Pallaresos">  <par n="detarticle_m_pl_np"/><i><b/>Pallaresos</i><par n="Irán__np"/></e>
 <e lm="las Pallargues">  <par n="detarticle_f_pl_np"/><i><b/>Pallargues</i><par n="Irán__np"/></e>
 <e lm="la Palma d'Ebre"> <par n="detarticle_f_sg_np"/><i><b/>Palma<b/>d'Ebre</i><par n="Africa__np"/></e>
-<e lm="lo Palomar">      <par n="detarticle_m_sg_np"/><i><b/>Palomar</i><par n="Irán__np"/></e>
+<e lm="lo Palomar" r="LR">      <par n="detarticle_m_sg_np"/><i><b/>Palomar</i><par n="Irán__np"/></e>
 <e lm="lo Papiol">       <par n="detarticle_m_sg_np"/><i><b/>Papiol</i><par n="Irán__np"/></e>
 <e lm="la Parroquia d'Hortó"><par n="detarticle_f_sg_np"/><i><b/>Parroquia<b/>d'Hortó</i><par n="Africa__np"/></e>
 <e lm="la Parroquia de Ripoll"><par n="detarticle_f_sg_np"/><i><b/>Parroquia<b/>de<b/>Ripoll</i><par n="Africa__np"/></e>
@@ -27384,7 +27435,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="los Países Catalans"><par n="detarticle_m_pl_np"/><i><b/>Países<b/>Catalans</i><par n="Estaus_Unius__np"/></e>
 <e lm="lo Penyón d'Ifach"><par n="detarticle_m_sg_np"/><i><b/>Penyón<b/>d'Ifach</i><par n="Irán__np"/></e>
 <e lm="la Pera">         <par n="detarticle_f_sg_np"/><i><b/>Pera</i><par n="Africa__np"/></e>
-<e lm="lo Perelló">      <par n="detarticle_m_sg_np"/><i><b/>Perelló</i><par n="Irán__np"/></e>
+<e lm="lo Perell&#xF3;" r="LR">      <par n="detarticle_m_sg_np"/><i><b/>Perelló</i><par n="Irán__np"/></e>
 <e r="LR" lm="los Pireneus"><par n="detarticle_m_pl_np"/><p><l><b/>Perineus</l><r><b/>Pireneus</r></p><par n="Estaus_Unius__np"/></e>
 <e r="LR" lm="los Pireneus"><par n="detarticle_m_pl_np"/><p><l><b/>Perinés</l><r><b/>Pireneus</r></p><par n="Estaus_Unius__np"/></e>
 <e lm="lo Pilar de la Foradada"><par n="detarticle_m_sg_np"/><i><b/>Pilar<b/>de<b/>la<b/>Foradada</i><par n="Irán__np"/></e>
@@ -27395,7 +27446,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="la Pinya">        <par n="detarticle_f_sg_np"/><i><b/>Pinya</i><par n="Africa__np"/></e>
 <e lm="lo Pinós">        <par n="detarticle_m_sg_np"/><i><b/>Pinós</i><par n="Irán__np"/></e>
 <e r="LR" lm="los Pireneu"><par n="detarticle_m_pl_np"/><p><l><b/>Pireneos</l><r><b/>Pireneus</r></p><par n="Afganistán__np"/></e>
-<e lm="lo Pireneu">      <par n="detarticle_m_sg_np"/><i><b/>Pireneu</i><par n="Irán__np"/></e>
+<e lm="lo Pireneu" r="LR">      <par n="detarticle_m_sg_np"/><i><b/>Pireneu</i><par n="Irán__np"/></e>
 <e lm="los Pireneus">    <par n="detarticle_m_pl_np"/><i><b/>Pireneus</i><par n="Estaus_Unius__np"/></e>
 <e r="LR" lm="los Pireneus"><par n="detarticle_m_pl_np"/><p><l><b/>Pireneus</l><r><b/>Pireneus</r></p><par n="Estaus_Unius__np"/></e>
 <e lm="los Pireneus Atlanticos"><par n="detarticle_m_pl_np"/><i><b/>Pireneus<b/>Atlanticos</i><par n="Estaus_Unius__np"/></e>
@@ -27440,7 +27491,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="lo Pont de Suert"><par n="detarticle_m_sg_np"/><i><b/>Pont<b/>de<b/>Suert</i><par n="Irán__np"/></e>
 <e lm="lo Pont de Vilomara"><par n="detarticle_m_sg_np"/><i><b/>Pont<b/>de<b/>Vilomara</i><par n="Irán__np"/></e>
 <e lm="lo Pont de Vilomara i Rocafort"><par n="detarticle_m_sg_np"/><i><b/>Pont<b/>de<b/>Vilomara<b/>i<b/>Rocafort</i><par n="Irán__np"/></e>
-<e lm="lo Port de la Selva"><par n="detarticle_m_sg_np"/><i><b/>Port<b/>de<b/>la<b/>Selva</i><par n="Irán__np"/></e>
+<e lm="lo Port de la Selva" r="LR"><par n="detarticle_m_sg_np"/><i><b/>Port<b/>de<b/>la<b/>Selva</i><par n="Irán__np"/></e>
 <e lm="la Portella">     <par n="detarticle_f_sg_np"/><i><b/>Portella</i><par n="Africa__np"/></e>
 <e lm="los Ports">       <par n="detarticle_m_pl_np"/><i><b/>Ports</i><par n="Irán__np"/></e>
 <e lm="lo Prat">         <par n="detarticle_m_sg_np"/><i><b/>Prat</i><par n="Irán__np"/></e>
@@ -39312,7 +39363,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="Giovannina">      <i>Giovannina</i><par n="María__np"/></e>
 <e lm="Giovanno">        <i>Giovanno</i><par n="Marc__np"/></e>
 <e lm="Giovanny">        <i>Giovanny</i><par n="Marc__np"/></e>
-<e lm="Gipuzkoa">        <i>Gipuzkoa</i><par n="Afganistán__np"/></e>
+<e lm="Guipuzcua" r="LR">        <p><l>Gipuzkoa</l><r>Guipuzcua</r></p><par n="Afganistán__np"/></e>
 <e lm="Gipuzkoa eta Donostiako Aurrezki Kutxa"><i>Gipuzkoa<b/>eta<b/>Donostiako<b/>Aurrezki<b/>Kutxa</i><par n="ABC__np"/></e>
 <e lm="Giral" a="hector"><i>Giral</i><par n="Saussure__np"/></e>
 <e lm="Giraldeau" a="hector"><i>Giraldeau</i><par n="Saussure__np"/></e>
@@ -39913,7 +39964,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="Guiomar" a="hector"><i>Guiomar</i><par n="María__np"/></e>
 <e lm="Guipuzcoano" a="prompsit"><i>Guipuzcoano</i><par n="ABC__np"/></e>
 <e lm="Guipuzcua">       <i>Guipuzcua</i><par n="Africa__np"/></e>
-<e lm="Guipúzcoa">       <i>Guipúzcoa</i><par n="Afganistán__np"/></e>
+<e lm="Guipuzcua" r="LR">       <p><l>Guipúzcoa</l><r>Guipuzcua</r></p><par n="Afganistán__np"/></e>
 <e lm="Guirado">         <i>Guirado</i><par n="Saussure__np"/></e>
 <e lm="Guiral" a="hector"><i>Guiral</i><par n="Saussure__np"/></e>
 <e lm="Guirao">          <i>Guirao</i><par n="Saussure__np"/></e>
@@ -44194,8 +44245,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
     <e lm="L'Hospitalet de Llobregat"><i>L'Hospitalet<b/>de<b/>Llobregat</i><par n="Afganistán__np"/></e>
     -->
 <e lm="Líbano">          <i>Líbano</i><par n="Afganistán__np"/></e>
-<e lm="Lídia" a="prompsit"><i>Lídia</i><par n="Abad__np"/></e>
-<e lm="Lídia">           <i>Lídia</i><par n="María__np"/></e>
+<e lm="Lidia" a="prompsit" r="LR"><p><l>Lídia</l><r>Lidia</r></p><par n="Abad__np"/></e>
+<e lm="Lidia" r="LR">           <p><l>Lídia</l><r>Lidia</r></p><par n="María__np"/></e>
 <e lm="Lídoro">          <i>Lídoro</i><par n="Marc__np"/></e>
 <e lm="Lòria">           <i>Lòria</i><par n="Saussure__np"/></e>
 <e lm="López">           <i>López</i><par n="Saussure__np"/></e>
@@ -54655,7 +54706,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="Valldosera" a="hector"><i>Valldosera</i><par n="Saussure__np"/></e>
 <e lm="Valle">           <i>Valle</i><par n="Saussure__np"/></e>
 <e lm="Valle de Aosta" a="prompsit"><i>Valle<b/>de<b/>Aosta</i><par n="Afganistán__np"/></e>
-<e lm="Valle de Arán">   <i>Valle<b/>de<b/>Arán</i><par n="Afganistán__np"/></e>
+
 <e lm="Vallecas">        <i>Vallecas</i><par n="Irán__np"/></e>
 <e lm="Vallecillos" a="hector"><i>Vallecillos</i><par n="Saussure__np"/></e>
 <e lm="Vallehermoso" a="prompsit2adn"><i>Vallehermoso</i><par n="Abad__np"/></e>
@@ -58565,7 +58616,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="luengache">       <par n="/l_ll__var"/><i>uengache</i><par n="libro__n"/></e>
 <e r="LR" lm="luen">     <par n="/l_ll__var"/><p><l>uent</l><r>uen</r></p><par n="agora__adv"/></e>
 <e lm="lugar">           <par n="/l_ll__var"/><i>ugar</i><par n="libro__n"/></e>
-<e lm="fluido">          <par n="/fl_fll__var"/><i>uid</i><par n="academic/o__adj"/></e>
+<e lm="fluyiu" r="LR">          <p><l>fluid</l><r>fluyiu</r></p><par n="o_a_os_as__adj_lr"/></e>
 <e lm="fluido">          <par n="/fl_fll__var"/><i>uido</i><par n="libro__n"/></e>
 <e lm="luitar">          <par n="/l_ll__var"/><i>uit</i><par n="cant/ar__vblex"/></e>
 <e lm="luitador">        <par n="/l_ll__var"/><i>uitad</i><par n="treballad/or__adj"/></e>
@@ -59535,7 +59586,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="chubilar">        <i>chubil</i><par n="cant/ar__vblex"/></e>
 <e lm="chudgar">         <i>chudg</i><par n="pag/ar__vblex"/></e>
 <e lm="chugar">          <i>chug</i><par n="pag/ar__vblex"/></e>
-<e lm="chuntar">         <i>chunt</i><par n="cant/ar__vblex"/></e>
+<e lm="achuntar" r="LR">         <p><l>chunt</l><r>achunt</r></p><par n="cant/ar__vblex"/></e>
 <e lm="chupir">          <i>chup</i><par n="viv/ir__vblex"/></e>
 <e lm="churar">          <i>chur</i><par n="cant/ar__vblex"/></e>
 <e lm="churriar">        <i>churr</i><par n="clar/iar__vblex"/></e>
@@ -60522,7 +60573,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="esmentar">        <i>esment</i><par n="cant/ar__vblex"/></e>
 <e lm="esmicazar">       <i>esmica</i><par n="ca/zar__vblex"/></e>
 <e lm="esmolar">         <i>esmol</i><par n="cant/ar__vblex"/></e>
-<e lm="esmutilar">       <i>esmutil</i><par n="cant/ar__vblex"/></e>
+
 <e lm="espentar">        <i>esp</i><par n="cal/entar__vblex"/></e>
 <e lm="espiar">          <i>esp</i><par n="esp/iar__vblex"/></e>
 <e r="LR" lm="expedir">  <p><l>esp</l>       <r>exp</r></p><par n="m/edir__vblex"/></e>
@@ -60720,7 +60771,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="trasegar"><i>tras</i><par n="s/egar__vblex"/></e>
 <e lm="desasusegar"><i>desasus</i><par n="s/egar__vblex"/></e>
 <e lm="susegar"><i>sus</i><par n="s/egar__vblex"/></e>
-<e lm="susegar">      <p><l>asus</l> <r>sus</r></p><par n="s/egar__vblex"/></e> <!-- diphtong forms -->
+<e r="LR" lm="susegar">      <p><l>asus</l> <r>sus</r></p><par n="s/egar__vblex"/></e> <!-- diphtong forms -->
 <e lm="esbategar"><i>esbateg</i><par n="pag/ar__vblex"/></e>
 
 
@@ -63161,7 +63212,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="esmorteixiu"><p><l>esmorteci</l><r>esmorteixi</r></p><par n="sala/u__adj"/></e>
 
 <e lm="esclariu" r="LR"><p><l>esclareci</l><r>esclari</r></p><par n="sala/u__adj_adv"/></e>
-<e lm="ausent"><i>aus</i><par n="difer/ent__adj"/></e>
+<e lm="absent" r="LR"><p><l>aus</l><r>abs</r></p><par n="difer/ent__adj"/></e>
 <e lm="baixant"><i>baix</i><par n="degrad/ant__adj"/></e>
 <e lm="latent"><i>lat</i><par n="difer/ent__adj"/></e>
 <e lm="naixent"><i>naix</i><par n="difer/ent__adj"/></e>
@@ -64514,424 +64565,383 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="tuto"><i>tut</i><par n="academic/o__adj"/></e>
 <e lm="larguirucio"><i>larguiruci</i><par n="academic/o__adj"/></e>
 
-  </section>
-  <section id="apostrophes" type="postblank">
-    <!-- ******************************
-          group pr
-      ****************************** -->
-    <!-- ******************************
-          group pr
-      ****************************** -->
-    <!-- ******************************
-          group pr
-      ****************************** -->
-<e r="LR" lm="a consonant de"><p><l>a'l<b/>consonant<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a consonant de"><p><l>a'l<b/>consonante<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>a<b/>dentro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>a<b/>dintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>a<b/>dintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>a<b/>drento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la fin de"><i>a<b/>la<b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>a<b/>mas<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>a<b/>mes<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>a<b/>más<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>a<b/>més<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a pesar de"><p><l>a<b/>penar<b/></l><r>a<b/>pesar<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a pesar de"><i>a<b/>pesar<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><p><l>a<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a resguardo de"><i>a<b/>resguardo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a salvo de"><i>a<b/>salvo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>ademés<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>adintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><i>adintro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>adrento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>aintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a consonant de"><p><l>al<b/>consonant<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a consonant de"><p><l>al<b/>consonante<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><p><l>al<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><p><l>alredol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><p><l>alredor<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amán de">  <i>amán<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <i>amás<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>amés<b/></l>  <r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="antes de"> <i>antes<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="amás de">  <p><l>antimás<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="antiparte de"><i>antiparte<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="antiparte de"><p><l>antiparti<b/></l><r>antiparte<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="antes de"> <p><l>antis<b/></l> <r>antes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="antiparte de"><p><l>aparte<b/></l><r>antiparte<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><i>arredol<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arreo de"> <p><l>arreo<b/></l> <r>arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arreu de"> <i>arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a ran de"> <p><l>arrán<b/></l> <r>a<b/>ran<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="baixo capa de"><i>baixo<b/>capa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="baixo color de"><p><l>baixo<b/>color<b/></l><r>chus<b/>color<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="baixo pena de"><p><l>baixo<b/>pena<b/></l><r>chus<b/>pena<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con a finalidat de"><i>con<b/>a<b/>finalidat<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con a finalidat de"><p><l>con<b/>la<b/>finalidat<b/></l><r>con<b/>a<b/>finalidat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><i>con<b/>o<b/>risgo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>con<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="d'arreo de"><p><l>d'arreo<b/></l><r>d'arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="d'arreu de"><i>d'arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="de meyaus de"><p><l>de<b/>mediatos<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="de meyaus de"><p><l>de<b/>mediaus<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="de meyaus de"><p><l>de<b/>meyatos<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="de meyaus de"><i>de<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="debant de"><i>debant<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="debant de"><p><l>debán<b/></l> <r>debant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dinantes de"><p><l>denantes<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dinantes de"><p><l>denantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dencima de"><i>dencima<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dende meyaus de"><p><l>dende<b/>mediatos<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dende meyaus de"><p><l>dende<b/>mediaus<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dende meyaus de"><p><l>dende<b/>meyatos<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dende meyaus de"><i>dende<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dentro de"><i>dentro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dencima de"><p><l>denzima<b/></l><r>dencima<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dezaga de"><i>dezaga<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>dica<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><i>dica<b/>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>dica<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica meyaus de"><p><l>dica<b/>mediatos<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica meyaus de"><p><l>dica<b/>mediaus<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica meyaus de"><p><l>dica<b/>meyatos<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica meyaus de"><i>dica<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dimpués de"><p><l>dimpuesas<b/></l><r>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dimpués de"><i>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dinantes de"><i>dinantes<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dinantes de"><p><l>dinantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dentro de"><p><l>dintre<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dentro de"><p><l>dintro<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dimpués de"><p><l>dispués<b/></l><r>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dentro de"><p><l>drento<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en actitut de"><i>en<b/>actitut<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en actitut de"><p><l>en<b/>actitú<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en actitut de"><p><l>en<b/>autitut<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en actitut de"><p><l>en<b/>autitú<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en busca de"><i>en<b/>busca<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en cuenta de"><i>en<b/>cuenta<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en cuentas de"><i>en<b/>cuentas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en defecto de"><i>en<b/>defecto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><p><l>en<b/>dentro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><p><l>en<b/>dintro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><p><l>en<b/>drento<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en emparo de"><p><l>en<b/>emparo<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en guis de"><i>en<b/>guis<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en interés de"><i>en<b/>interés<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en interés de"><p><l>en<b/>intrés<b/></l><r>en<b/>interés<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en l'alto de"><i>en<b/>l'alto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en metat de"><i>en<b/>metat<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en metat de"><p><l>en<b/>metá<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="enmeyo de"><p><l>en<b/>meyo<b/></l><r>enmeyo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en metat de"><p><l>en<b/>mitat<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en metat de"><p><l>en<b/>mitá<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><i>en<b/>o<b/>comienzo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>o<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>en<b/>o<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><i>en<b/>o<b/>sino<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en pagas de"><p><l>en<b/>paga<b/></l><r>en<b/>pagas<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en pagas de"><i>en<b/>pagas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en pagas de"><p><l>en<b/>pago<b/></l><r>en<b/>pagas<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en plan de"><i>en<b/>plan<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en primeras de"><i>en<b/>primeras<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en primerías de"><i>en<b/>primerías<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en puesto de"><i>en<b/>puesto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en refirme de"><i>en<b/>refirme<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en soport de"><p><l>en<b/>soporte<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en suporte de"><p><l>en<b/>suporte<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en vista de"><i>en<b/>vista<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><i>endentro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><p><l>endintro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="endentro de"><p><l>endrento<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="enmeyo de"><i>enmeyo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="fueras de"><i>fueras<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="dinantes de"><p><l>inantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="leixos de"><i>leixos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="leixos de"><p><l>lleixos<b/></l><r>leixos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="luen de">  <i>luen<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="luen de">  <p><l>luent<b/></l> <r>luen<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="milars de"><i>milars<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="milars y milars de"><i>milars<b/>y<b/>milars<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="milars de"><p><l>millars<b/></l><r>milars<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="milars y milars de"><p><l>millars<b/>y<b/>millars<b/></l><r>milars<b/>y<b/>milars<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="milars de"><i>mils<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="miles y miles de"><i>mils<b/>y<b/>mils<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>n'o<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>n'o<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="en o sino de"><p><l>n'o<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="poco dimpués de"><p><l>poco<b/>dimpuesas<b/></l><r>poco<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="poco dimpués de"><i>poco<b/>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="poco dimpués de"><p><l>poco<b/>dispués<b/></l><r>poco<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="pro de">   <i>pro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>el<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>lo<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="seguntes o pareixer de"><i>seguntes<b/>o<b/>pareixer<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>o<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="ta meyaus de"><p><l>ta<b/>mediatos<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="ta meyaus de"><p><l>ta<b/>mediaus<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="ta meyaus de"><p><l>ta<b/>meyatos<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="ta meyaus de"><i>ta<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>á<b/>dentro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>á<b/>dintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>á<b/>dintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="adintro de"><p><l>á<b/>drento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="arredol de"><p><l>á<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-    <!-- ******************************
-          group pr_symbol
-      ****************************** -->
 
-    <!-- ******************************
-          group pr_symbol
-      ****************************** -->
-<e r="LR" lm="a'">       <p><l>a'</l>        <r>a<s n="pr"/></r></p></e>
-<e r="LR" lm="d'">       <p><l>d'</l>        <r>de<s n="pr"/></r></p></e>
-<e r="LR" lm="dend'">    <p><l>dend'</l>     <r>dende<s n="pr"/></r></p></e>
-<e r="LR" lm="ent'">     <p><l>ent'</l>      <r>enta<s n="pr"/></r></p></e>
-<e r="LR" lm="enta'">    <p><l>enta'</l>     <r>enta<s n="pr"/></r></p></e>
-<e r="LR" lm="n'">       <p><l>n'</l>        <r>en<s n="pr"/></r></p></e>
-<e r="LR" lm="p'">       <p><l>p'</l>        <r>pa<s n="pr"/></r></p></e>
-<e r="LR" lm="pa'">      <p><l>pa'</l>       <r>pa<s n="pr"/></r></p></e>
-<e r="LR" lm="pe'">      <p><l>pe'</l>       <r>por<s n="pr"/></r></p></e>
-<e r="LR" lm="po'">      <p><l>po'</l>       <r>por<s n="pr"/></r></p></e>
-<e r="LR" lm="t'">       <p><l>t'</l>        <r>ta<s n="pr"/></r></p></e>
-<e r="LR" lm="ta'">      <p><l>ta'</l>       <r>ta<s n="pr"/></r></p></e>
-    <!-- ******************************
-          group prn
-      ****************************** -->
+<e lm="reporte"><i>reporte</i><par n="libro__n"/></e>
+<e lm="minchar"><i>minchar</i><par n="libro__n"/></e>
+<e lm="pesca"><i>pesca</i><par n="luenga__n"/></e>
+<e lm="chapeu"><i>chapeu</i><par n="libro__n"/></e>
+<e lm="foratau"><i>forata</i><par n="adecua/u__adj"/></e>
+<e lm="trafegau"><i>trafega</i><par n="adecua/u__adj"/></e>
 
-    <!-- ******************************
-          group prn
-      ****************************** -->
-<e r="LR" lm="m'">       <p><l>m'</l>        <r>me</r></p><par n="me__prn"/></e>
-<e r="LR" lm="t'">       <p><l>t'</l>        <r>te</r></p><par n="te__prn"/></e>
-    <!-- ******************************
-          group prn_symbol
-      ****************************** -->
+<e lm="ent"><i>ent</i><par n="libro__n"/></e>
+<e lm="prorrogar"><i>prorrog</i><par n="pag/ar__vblex"/></e>
+<e lm="adiar"><i>ad</i><par n="esp/iar__vblex"/></e>
+<e lm="enloquir"><i>enlo</i><par n="enri/quir__vblex"/></e>
 
-    <!-- ******************************
-          group prn_symbol
-      ****************************** -->
-<e r="LR" lm="b'">       <p><l>b'</l>        <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
-<e r="LR" lm="ib'">      <p><l>ib'</l>       <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
-<e r="LR" lm="ibi'">     <p><l>ibi'</l>      <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
-<e r="LR" lm="igu'">     <p><l>igu'</l>      <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
-    <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e> -->
-<e r="LR" lm="n'">       <p><l>n'</l>        <r>en<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
-<e r="LR" lm="s'">       <p><l>s'</l>        <r>se<s n="prn"/><s n="pro"/><s n="ref"/><s n="p3"/><s n="mf"/><s n="sp"/></r></p></e>
-    <!-- ******************************
-          group var
-      ****************************** -->
+<e lm="ninvio"><i>ninvio</i><par n="libro__n"/></e>
+<e lm="ninvío"><i>ninvío</i><par n="libro__n"/></e>
+<e lm="miradero"><i>mirad</i><par n="plant/ero__n"/></e>
+<e lm="mosquito"><i>mosquito</i><par n="libro__n"/></e>
+<e lm="toronchera"><i>toronchera</i><par n="luenga__n"/></e>
+<e lm="quesería"><i>quesería</i><par n="luenga__n"/></e>
 
-    <!-- ******************************
-          group var
-      ****************************** -->
-<e r="LR" lm="a'l canto de"><par n="/a_á__var"/><p><l>'l<b/>canto<b/></l><r><b/>canto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l>'l<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l>'l<b/>costau<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/></l><r><b/>lo<b/>largo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/>y<b/>amplo<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/>y<b/>ancho<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><p><l>'l<b/>piet<b/></l><r><b/>lo<b/>piet<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l>'ls<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'ls<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'ls<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l>'ls<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l>'s<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'s<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'s<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l>'s<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por alto de"><par n="/por__var"/><i><b/>alto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por debaixo de"><par n="/por__var"/><p><l><b/>ba</l><r><b/>deba</r></p><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a canto de"><par n="/a_á__var"/><i><b/>canto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a cargo de"><par n="/a_á__var"/><i><b/>cargo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por causa de"><par n="/por__var"/><i><b/>causa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a causa de"><par n="/a_á__var"/><i><b/>causa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><i><b/>comienzos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>comienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a consonant de"><par n="/a_á__var"/><i><b/>consonant<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a consonant de"><par n="/a_á__var"/><p><l><b/>consonante<b/></l><r><b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a costa de"><par n="/a_á__var"/><i><b/>costa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por debaixo de"><par n="/por__var"/><i><b/>deba</i><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por dencima de"><par n="/por__var"/><p><l><b/>dencima<b/></l><r><b/>alto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a disposición de"><par n="/a_á__var"/><i><b/>disposición<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>encomienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>es<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>es<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>escomencipios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>escomienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a espaldas de"><par n="/a_á__var"/><i><b/>espaldas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a esquena de"><par n="/a_á__var"/><i><b/>esquena<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a falta de"><par n="/a_á__var"/><i><b/>falta<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a causa de"><par n="/a_á__var"/><i><b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a finals de"><par n="/a_á__var"/><i><b/>finals<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a fuerza de"><par n="/a_á__var"/><i><b/>fuerza<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por intermedio de"><par n="/por__var"/><i><b/>intermedio<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por intermedio de"><par n="/por__var"/><p><l><b/>intermeyo<b/></l><r><b/>intermedio<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a l'arreo de"><par n="/a_á__var"/><p><l><b/>l'arreo<b/></l><r><b/>l'arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-   
-    
-    
-    
-<e r="LR" lm="a l'arreu de"><par n="/a_á__var"/><i><b/>l'arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a l'efecto de"><par n="/a_á__var"/><i><b/>l'efecto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la disposición de"><par n="/a_á__var"/><i><b/>la<b/>disposición<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la encerca de"><par n="/a_á__var"/><i><b/>la<b/>encerca<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la fin de"><par n="/a_á__var"/><i><b/>la<b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la rechira de"><par n="/a_á__var"/><i><b/>la<b/>rechira<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a'l canto de"><par n="/a_á__var"/><p><l><b/>lo<b/>canto<b/></l><r><b/>canto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l><b/>lo<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><i><b/>lo<b/>costau<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo de"><par n="/a_á__var"/><i><b/>lo<b/>largo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><i><b/>lo<b/>largo<b/>y<b/>amplo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l><b/>lo<b/>largo<b/>y<b/>ancho<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><i><b/>lo<b/>piet<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>los<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><i><b/>los<b/>piez<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><i><b/>los<b/>solos<b/>efectos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>los<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a mans de"><par n="/a_á__var"/><i><b/>mans<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>mediatos<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>mediaus<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por medio de"><par n="/por__var"/><i><b/>medio<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a mercé de"><par n="/a_á__var"/><i><b/>mercé<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>meyatos<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><i><b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por medio de"><par n="/por__var"/><p><l><b/>meyo<b/></l><r><b/>medio<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a modo de"><par n="/a_á__var"/><i><b/>modo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l><b/>o<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><p><l><b/>o<b/>piet<b/></l><r><b/>lo<b/>piet<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>os<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l><b/>os<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l><b/>os<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>os<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a partir de"><par n="/a_á__var"/><i><b/>partir<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>prencipios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a primers de"><par n="/a_á__var"/><i><b/>primers<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>principios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a pur de"> <par n="/a_á__var"/><i><b/>pur<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a pur de"> <par n="/a_á__var"/><p><l><b/>puro<b/></l><r><b/>pur<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a la fin de"><par n="/a_á__var"/><p><l><b/>ra<b/>fin<b/></l><r><b/>la<b/>fin<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a ran de"> <par n="/a_á__var"/><i><b/>ran<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a razón de"><par n="/a_á__var"/><i><b/>razón<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><p><l><b/>risco<b/></l><r><b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><p><l><b/>risco<b/>y<b/>periglo<b/></l><r><b/>risgo<b/>y<b/>periglo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><i><b/>risgo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><i><b/>risgo<b/>y<b/>periglo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><p><l><b/>risque<b/></l><r><b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><p><l><b/>risque<b/>y<b/>periglo<b/></l><r><b/>risgo<b/>y<b/>periglo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por tal de"><par n="/por__var"/><i><b/>tal<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="por tot arreu de"><par n="/por__var"/><i><b/>tot<b/>arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a uellos de"><par n="/a_á__var"/><i><b/>uellos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="a zaguers de"><par n="/a_á__var"/><i><b/>zaguers<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-<e r="LR" lm="debaixo de"><i>deba</i><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
-    <!-- ******************************
-          group vbmod
-      ****************************** -->
+<e lm="desayuno"><i>desayuno</i><par n="libro__n"/></e>
+<e r="LR" lm="desayuno"><p><l>desachuno</l><r>desayuno</r></p><par n="libro__n"/></e>
 
-    <!-- ******************************
-          group vbmod
-      ****************************** -->
-<e r="LR" lm="deber d'"> <i>deb</i><par n="deb/er__vbmod"/><p><l><b/>d'</l><r><g><b/>de</g></r></p></e>
-<e r="LR" lm="haber d'"> <i>h</i><par n="h/aber__vbmod"/><p><l><b/>d'</l><r><g><b/>de</g></r></p></e>
+<e lm="trino"><i>trino</i><par n="libro__n"/></e>
 
-    <!-- ******************************
-          group vbmod_symbol
-      ****************************** -->
-    <!-- ******************************
-          group vbmod_symbol
-      ****************************** -->
-<e r="LR" lm="be de">    <p><l>be<b/>d'</l>  <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
-<e r="LR" lm="ben de">   <p><l>ben<b/>d'</l> <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p3"/><s n="pl"/></r></p></e>
-<e r="LR" lm="bes de">   <p><l>bes<b/>d'</l> <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p2"/><s n="sg"/></r></p></e>
+<e lm="escurrimiento"><i>escurrimiento</i><par n="libro__n"/></e>
+<e lm="monstro"><i>monstro</i><par n="libro__n"/></e>
+<e lm="esberreco"><i>esberreco</i><par n="libro__n"/></e>
+<e lm="brabant"><i>brabant</i><par n="libro__n"/></e>
+<e lm="carretillo"><i>carretillo</i><par n="libro__n"/></e>
+<e lm="pediuelo"><i>pediuelo</i><par n="libro__n"/></e>
+<e lm="bandicialla"><i>bandicialla</i><par n="luenga__n"/></e>
+<e r="LR" lm="zucre"><p><l>azúcal</l><r>zucre</r></p><par n="libro__n"/></e>
+<e r="LR" lm="frau"><p><l>fraude</l><r>frau</r></p><par n="libro__n"/></e>
+<e r="LR" lm="monstro"><p><l>monstrugo</l><r>monstro</r></p><par n="libro__n"/></e>
+<e r="LR" lm="albolba"><p><l>olva</l><r>albolba</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="apargata"><p><l>espadrilla</l><r>apargata</r></p><par n="luenga__n"/></e>
 
-    <!-- ******************************
-          group(s) with only one element
-      ****************************** -->
-    <!-- ******************************
-          group(s) with only one element
-      ****************************** -->
-<e r="LR" lm="qu'">      <p><l>qu'</l>       <r>que</r></p><par n="que__cnjsub"/></e>
-    <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>o<s n="det"/><s n="def"/><s n="m"/><s n="sg"/></r></p></e> -->
-     <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>o<s n="det"/><s n="def"/><s n="f"/><s n="sg"/></r></p></e> -->
-<e r="LR" lm="l'">       <p><l>l'</l>        <r>o<s n="det"/><s n="def"/><s n="mf"/><s n="sg"/></r></p></e>
-<e r="LR" lm="qu'">      <p><l>qu'</l>       <r>que</r></p><par n="que__rel"/></e>
-<e r="LR" lm="mirar d'" i="yes"><i>mir</i><par n="cant/ar__vblex"/><p><l>d'</l><r><g>de</g></r></p></e>
+<e r="LR" lm="corrotiella"><p><l>curribialla</l><r>corrotiella</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="desconsuelo"><p><l>esconsuelo</l><r>desconsuelo</r></p><par n="libro__n"/></e>
+<e r="LR" lm="espígol"><p><l>esplico</l><r>espígol</r></p><par n="libro__n"/></e>
 
+<e lm="gordura"><i>gordura</i><par n="luenga__n"/></e>
+<e lm="feiticero"><i>feitic</i><par n="vaqu/ero__n"/></e>
+<e r="LR" lm="feiticero"><p><l>enchic</l><r>feitic</r></p><par n="vaqu/ero__n"/></e>
+<e lm="lipo"><i>lipo</i><par n="libro__n"/></e>
+<e lm="sangluc"><i>sangluc</i><par n="libro__n"/></e>
+<e lm="samucón"><i>samuc</i><par n="avi/ón__n"/></e>
+<e lm="nyadriu"><i>nyadriu</i><par n="libro__n"/></e>
+<e lm="cerniento"><i>cerniento</i><par n="libro__n"/></e>
+<e lm="leuto"><i>leuto</i><par n="libro__n"/></e>
+<e lm="legustre"><i>legustre</i><par n="luenga__n"/></e>
+<e lm="capicuerno"><i>capicuerno</i><par n="libro__n"/></e>
+<e lm="alfenya"><i>alfenya</i><par n="luenga__n"/></e>
+<e lm="alibustre"><i>alibustre</i><par n="libro__n"/></e>
+<e lm="malignidat"><i>malignid</i><par n="privacid/at__n"/></e>
+<e lm="madraza"><i>madraza</i><par n="luenga__n"/></e>
+<e lm="oto"><i>oto</i><par n="libro__n"/></e>
+<e lm="porpullón"><i>porpull</i><par n="avi/ón__n"/></e>
+<e lm="mollet"><i>moll</i><par n="almir/et__n"/></e>
+<e lm="murillo"><i>murillo</i><par n="libro__n"/></e>
+<e lm="mármol"><i>mármol</i><par n="libro__n"/></e>
+<e lm="pixal"><i>pixal</i><par n="libro__n"/></e>
+<e lm="gavinyet"><i>gaviny</i><par n="almir/et__n"/></e>
+<e lm="bodollo"><i>bodollo</i><par n="libro__n"/></e>
+<e lm="nesga"><i>nesga</i><par n="luenga__n"/></e>
+<e lm="secre"><i>secre</i><par n="libro__n"/></e>
+<e lm="xucamorros"><i>xucamorros</i><par n="dermis__n"/></e>
+<e lm="tendero"><i>tend</i><par n="vaqu/ero__n"/></e>
+<e lm="torba"><i>torba</i><par n="luenga__n"/></e>
+<e lm="tuerba"><i>tuerba</i><par n="luenga__n"/></e>
+<e lm="treintena"><i>treintena</i><par n="luenga__n"/></e>
+<e lm="vafada"><i>vafada</i><par n="luenga__n"/></e>
+<e lm="elo"><i>elo</i><par n="libro__n"/></e>
+<e lm="viasmo"><i>viasmo</i><par n="libro__n"/></e>
+<e lm="pobleza"><i>pobleza</i><par n="luenga__n"/></e>
+<e lm="chuntamanetas"><i>chuntamanetas</i><par n="dermis__n"/></e>
+<e r="LR" lm="chentota"><p><l>chentucia</l><r>chentota</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="nobleza"><p><l>nopleza</l><r>nobleza</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="palitroque"><p><l>palistroque</l><r>palitroque</r></p><par n="libro__n"/></e>
+<e r="LR" lm="palitroque"><p><l>palitroc</l><r>palitroque</r></p><par n="libro__n"/></e>
+<e r="LR" lm="reliquia"><p><l>relica</l><r>reliquia</r></p><par n="luenga__n"/></e>
 
+<e lm="ambra"><i>ambra</i><par n="luenga__n"/></e>
+<e lm="antevispra"><i>antevispra</i><par n="luenga__n"/></e>
+<e lm="perennel"><i>perennel</i><par n="social__adj_adv"/></e>
+<e lm="rispo"><i>risp</i><par n="alt/o__adj_adv"/></e>
+<e lm="solterón"><i>solter</i><par n="campi/ón__adj_adv"/></e>
+<e lm="arriesgar"><i>arriesg</i><par n="pag/ar__vblex"/></e>
+<e lm="desusegar"><i>desus</i><par n="s/egar__vblex"/></e>
+<e lm="esconsolar"><i>esconsol</i><par n="cant/ar__vblex"/></e>
+<e lm="esconhortar"><i>esconhort</i><par n="cant/ar__vblex"/></e>
+<e lm="esfundar"><i>esfund</i><par n="cant/ar__vblex"/></e>
+<e lm="desentumir"><i>desentum</i><par n="viv/ir__vblex"/></e>
+<e lm="estapar"><i>estap</i><par n="cant/ar__vblex"/></e>
+<e lm="desatornillar"><i>desatornill</i><par n="cant/ar__vblex"/></e>
+<e lm="dobanar"><i>doban</i><par n="cant/ar__vblex"/></e>
+<e lm="festeixar"><i>festeix</i><par n="cant/ar__vblex"/></e>
+<e lm="corteixar"><i>corteix</i><par n="cant/ar__vblex"/></e>
+<e lm="esgotarciar"><i>esgotarc</i><par n="clar/iar__vblex"/></e>
+<e lm="sulfatar"><i>sulfat</i><par n="cant/ar__vblex"/></e>
+<e lm="xufrar"><i>xufr</i><par n="cant/ar__vblex"/></e>
+<e lm="trunfallo"><i>trunfallo</i><par n="libro__n"/></e>
+<e lm="bubón"><i>bub</i><par n="peir/ón__n_m"/></e>
+<e lm="tocineta"><i>tocineta</i><par n="luenga__n"/></e>
+<e lm="lopetón"><i>lopet</i><par n="peir/ón__n_m"/></e>
+<e lm="corribandero"><i>corriband</i><par n="vaqu/ero__n"/></e>
+<e lm="secador"><i>secador</i><par n="treballador__n"/></e>
+  <e lm="vulturín"><i>vultur</i><par n="bolet/ín__n_m"/></e>
+<e lm="bandolera"><i>bandolera</i><par n="luenga__n"/></e>
+<e lm="caballet d'o diaple"><i>caballet</i><par n="libro__n"/><p><l><b/>d'o<b/>diaple</l><r><g><b/>d'o<b/>diaple</g></r></p></e>
+<e lm="libelula"><i>libelula</i><par n="luenga__n"/></e>
+<e lm="capín"><i>cap</i><par n="coch/ín__n"/></e>
 
-  </section>
-  <section id="regexp" type="standard">
-<e>                      <par n="emails"/></e>
-<e>                      <par n="hour-digital"/></e>
-<e>                      <par n="ip"/></e>
-<e>                      <par n="numeros"/></e>
-<e>                      <par n="ordinals"/></e>
-<e>                      <par n="urls"/></e>
-  </section>
-  <section id="final" type="inconditional">
-<e>                      <par n="coma"/></e>
-<e>                      <par n="pardret"/></e>
-<e>                      <par n="paresq"/></e>
-<e>                      <par n="separ"/></e>
-<e>                      <par n="separa"/></e>
+<e r="LR" lm="cuitiello"><p><l>cuchiello</l><r>cuitiello</r></p><par n="libro__n"/></e>
+<e r="LR" lm="cantaire"><p><l>cantant</l><r>cantaire</r></p><par n="comun_s__n"/></e>
+<e r="LR" lm="laco"><p><l>lago</l><r>laco</r></p><par n="libro__n"/></e>
+<e lm="present"><i>present</i><par n="libro__n"/></e>
+<e r="LR" lm="present"><p><l>regalo</l><r>present</r></p><par n="libro__n"/></e>
+<e lm="choya"><i>choya</i><par n="luenga__n"/></e>
+<e lm="lladre"><i>lladre</i><par n="comun_s__n"/></e>
+<e lm="forno de pan"><i>forno</i><par n="libro__n"/><p><l><b/>de<b/>pan</l><r><g><b/>de<b/>pan</g></r></p></e>
+<e lm="escaques"><i>escaques</i><par n="pantalons__n"/></e>
+<e lm="perdida"><i>perdida</i><par n="luenga__n"/></e>
+<e r="LR" lm="perdida"><p><l>perdua</l><r>perdida</r></p><par n="luenga__n"/></e>
+<e r="LR" lm="perdida"><p><l>perdula</l><r>perdida</r></p><par n="luenga__n"/></e>
+
+<e lm="dios"><i>dios</i><par n="país__n"/></e>
+<e lm="Dios"><i>Dios</i><par n="Marc__np"/></e>
+<e r="LR" lm="dios"><p><l>deu</l><r>dios</r></p><par n="libro__n"/></e>
+<e r="LR" lm="dios"><p><l>dieu</l><r>dios</r></p><par n="libro__n"/></e>
+<e r="LR" lm="Dios"><p><l>Deu</l><r>Dios</r></p><par n="Marc__np"/></e>
+<e r="LR" lm="Dios"><p><l>Dieu</l><r>Dios</r></p><par n="Marc__np"/></e>
+<e lm="disposau"><i>disposa</i><par n="sala/u__adj"/></e>
+<e lm="emprestamo"><i>emprestamo</i><par n="libro__n"/></e>
+<e lm="cola"><i>cola</i><par n="luenga__n"/></e>
+
+<e r="LR" lm="dios"><p><l>dieus</l><r>dios</r></p><par n="atletismo__n"/></e>
+<e r="LR" lm="Dios"><p><l>Dieus</l><r>Dios</r></p><par n="Marc__np"/></e>
+
+<e lm="sacerdot"><i>sacerd</i><par n="tric/ot__n"/></e>
+<e lm="suceso"><i>suceso</i><par n="libro__n"/></e>
+<e lm="local"><i>local</i><par n="libro__n"/></e>
+<e lm="atentau"><i>atenta</i><par n="cudia/u__n"/></e>
+<e lm="adolescent"><i>adolescent</i><par n="comun_s__n"/></e>
+<e lm="arco"><i>arco</i><par n="libro__n"/></e>
+<e lm="dorau"><i>dora</i><par n="sala/u__adj"/></e>
+<e lm="integrant"><i>integrant</i><par n="social__adj"/></e>
+<e lm="editorial"><i>editorial</i><par n="libro__n"/></e>
+<e lm="familiar"><i>familiar</i><par n="comun_s__n"/></e>
+<e lm="culto"><i>culto</i><par n="libro__n"/></e>
+<e lm="equilibrio"><i>equilibrio</i><par n="libro__n"/></e>
+<e lm="fundament"><i>fundament</i><par n="libro__n"/></e>
+<e lm="ment"><i>ment</i><par n="luenga__n"/></e>
+<e lm="vacanza"><i>vacanza</i><par n="luenga__n"/></e>
+<e lm="expediente"><i>expediente</i><par n="libro__n"/></e>
+<e lm="tramite"><i>tramite</i><par n="libro__n"/></e>
+<e lm="entrega"><i>entrega</i><par n="luenga__n"/></e>
+<e lm="gaucho"><i>gauch</i><par n="amig/o__n"/></e>
+<e lm="adiós"><i>adiós</i><par n="libro__n"/></e>
+<e lm="comunicau"><i>comunica</i><par n="cudia/u__n"/></e>
+<e lm="horario"><i>horario</i><par n="libro__n"/></e>
+<e lm="continent"><i>continent</i><par n="libro__n"/></e>
+<e lm="docent"><i>docent</i><par n="comun_s__n"/></e>
+<e lm="pantalón"><i>pantal</i><par n="avi/ón__n"/></e>
+<e lm="protagonizar"><i>protagoniz</i><par n="cant/ar__vblex"/></e>
+<e lm="maneyo"><i>maneyo</i><par n="libro__n"/></e>
+<e lm="uterino"><i>uterin</i><par n="alt/o__adj"/></e>
+<e lm="maxima"><i>maxima</i><par n="luenga__n"/></e>
+<e lm="adversario"><i>adversari</i><par n="amig/o__n"/></e>
+<e lm="era"><i>era</i><par n="luenga__n"/></e>
+<e lm="combat"><i>comb</i><par n="deb/at__n"/></e>
+<e lm="israelín"><i>israel</i><par n="coch/ín__n"/></e>
+<e lm="antecedent"><i>antecedent</i><par n="libro__n"/></e>
+<e lm="liquidador"><i>liquidad</i><par n="treballad/or__adj"/></e>
+<e lm="solucionar"><i>solucion</i><par n="cant/ar__vblex"/></e>
+<e lm="refuse"><i>refuse</i><par n="libro__n"/></e>
+<e lm="pase"><i>pase</i><par n="libro__n"/></e>
+<e lm="prolongar"><i>prolong</i><par n="cant/ar__vblex"/></e>
+<e lm="amant"><i>amant</i><par n="comun_s__n"/></e>
+<e lm="ecuatoriano"><i>ecuatorian</i><par n="alt/o__adj"/></e>
+<e lm="delincuent"><i>delincuent</i><par n="comun_s__n"/></e>
+<e lm="habito"><i>habito</i><par n="libro__n"/></e>
+<e lm="potencial"><i>potencial</i><par n="libro__n"/></e>
+<e lm="venezolano"><i>venezolan</i><par n="alt/o__adj"/></e>
+<e lm="diagnostico"><i>diagnostico</i><par n="libro__n"/></e>
+<e lm="feriu"><i>feri</i><par n="acusa/u__n"/></e>
+<e lm="guía"><i>guía</i><par n="comun_s__n"/></e>
+<e lm="pecau"><i>pecau</i><par n="libro__n"/></e>
+<e lm="romero"><i>romero</i><par n="libro__n"/></e>
+<e lm="vientre"><i>vientre</i><par n="libro__n"/></e>
+<e lm="valurar"><i>valur</i><par n="cant/ar__vblex"/></e>
+<e lm="golfo"><i>golfo</i><par n="libro__n"/></e>
+<e lm="abandono"><i>abandono</i><par n="libro__n"/></e>
+<e lm="paralisar"><i>paralis</i><par n="cant/ar__vblex"/></e>
+<e lm="apartau"><i>aparta</i><par n="cudia/u__n"/></e>
+<e lm="fiscal"><i>fiscal</i><par n="comun_s__n"/></e>
+<e lm="indichena"><i>indichena</i><par n="comun_s__n"/></e>
+<e lm="maya"><i>maya</i><par n="comun_s__adj"/></e>
+<e lm="comandant"><i>comandant</i><par n="comun_s__n"/></e>
+<e lm="luxo"><i>luxo</i><par n="libro__n"/></e>
+<e r="LR" lm="recurrir"><i>recurr</i><par n="viv/ir__vblex"/></e>
+<e r="LR" lm="contratar"><i>contrat</i><par n="cant/ar__vblex"/></e>
+<e r="LR" lm="contractar"><i>contract</i><par n="cant/ar__vblex"/></e>
+<e r="LR" lm="vacanza"><p><l>vacación</l><r>vacanza<s n="n"/><s n="f"/><s n="sg"/></r></p></e>
+<e r="LR" lm="vacanza"><p><l>vacacions</l><r>vacanza<s n="n"/><s n="f"/><s n="pl"/></r></p></e>
+<e lm="residir"><i>resid</i><par n="viv/ir__vblex"/></e>
+<e lm="montant"><i>montant</i><par n="libro__n"/></e>
+<e lm="editorial"><i>editorial</i><par n="luenga__n"/></e>
+
+<e lm="abuso"><i>abuso</i><par n="libro__n"/></e>
+<e lm="andaluz"><i>andalu</i><par n="andalu/z__n"/></e>
+<e lm="cambiario"><i>cambiari</i><par n="alt/o__adj"/></e>
+<e lm="desafiamiento"><i>desafiamiento</i><par n="libro__n"/></e>
+<e lm="editor"><i>editor</i><par n="treballador__n"/></e>
+<e lm="encargau"><i>encarga</i><par n="acusa/u__n"/></e>
+<e lm="gremio"><i>gremio</i><par n="libro__n"/></e>
+<e lm="intermediario"><i>intermediari</i><par n="amig/o__n"/></e>
+<e lm="profundizar"><i>profundi</i><par n="ca/zar__vblex"/></e>
+<e lm="amaneixer"><i>amaneixer</i><par n="libro__n"/></e>
+<e lm="atardeixer"><i>atardeixer</i><par n="libro__n"/></e>
+
+<e lm="mosico"><i>mosic</i><par n="amig/o__n"/></e>
+<e lm="sobre"><i>sobre</i><par n="libro__n"/></e>
+<e lm="cheneral"><i>cheneral</i><par n="treballador__n"/></e>
+<e lm="perqué"><i>perqué</i><par n="libro__n"/></e>
+<e lm="bien"><i>bien</i><par n="libro__n"/></e>
+<e lm="chermano"><i>cherman</i><par n="alt/o__adj"/></e>
+<e lm="total"><i>total</i><par n="libro__n"/></e>
+<e lm="civil"><i>civil</i><par n="comun_s__n"/></e>
+<e lm="central"><i>central</i><par n="luenga__n"/></e>
+<e lm="militar"><i>milit</i><par n="cant/ar__vblex"/></e>
+<e lm="obstar"><i>obst</i><par n="cant/ar__vblex"/></e>
+<e lm="interior"><i>interior</i><par n="libro__n"/></e>
+<e lm="superior"><i>superior</i><par n="treballador__n"/></e>
+<e lm="seriar"><i>seri</i><par n="cant/ar__vblex"/></e>
+<e lm="oriental"><i>oriental</i><par n="comun_s__n"/></e>
+<e lm="estructurar"><i>estructur</i><par n="cant/ar__vblex"/></e>
+<e lm="puebla"><i>puebla</i><par n="luenga__n"/></e>
+<e lm="forofo"><i>forof</i><par n="amig/o__n"/></e>
+<e lm="menor"><i>menor</i><par n="comun_s__n"/></e>
+<e lm="britanico"><i>britanic</i><par n="amig/o__n"/></e>
+<e lm="publico"><i>publico</i><par n="libro__n"/></e>
+<e lm="reinau"><i>reina</i><par n="cudia/u__n"/></e>
+<e lm="aliau"><i>alia</i><par n="acusa/u__n"/></e>
+<e lm="obchectar"><i>obchect</i><par n="cant/ar__vblex"/></e>
+<e lm="material"><i>material</i><par n="libro__n"/></e>
+<e lm="reveyer"><i>rev</i><par n="v/eyer__vblex"/></e>
+<e lm="revistar"><i>revist</i><par n="cant/ar__vblex"/></e>
+<e lm="asasinamiento"><i>asasinamiento</i><par n="libro__n"/></e>
+<e lm="fuerte"><i>fuerte</i><par n="libro__n"/></e>
+<e lm="corrient"><i>corrient</i><par n="luenga__n"/></e>
+<e lm="futuro"><i>futuro</i><par n="libro__n"/></e>
+<e lm="orquestrar"><i>orquestr</i><par n="cant/ar__vblex"/></e>
+<e lm="exterior"><i>exterior</i><par n="libro__n"/></e>
+<e lm="ser"><i>ser</i><par n="libro__n"/></e>
+<e lm="marín"><i>mar</i><par n="coch/ín__n"/></e>
+<e lm="personal"><i>personal</i><par n="libro__n"/></e>
+<e lm="particular"><i>particular</i><par n="comun_s__n"/></e>
+<e lm="formant"><i>formant</i><par n="libro__n"/></e>
+<e lm="maximo"><i>maximo</i><par n="libro__n"/></e>
+<e lm="ninviau"><i>ninvia</i><par n="acusa/u__n"/></e>
+<e lm="mosico"><i>mosi</i><par n="ri/co__adj"/></e>
+<e r="LR" lm="calendar"><p><l>dat</l><r>calend</r></p><par n="cant/ar__vblex"/></e>
+<e r="LR" lm="lión"><p><l>le</l><r>li</r></p><par n="on_ona__n"/></e>
+<e r="LR" lm="aduya"><p><l>achuda</l><r>aduya</r></p><par n="luenga__n"/></e>
+<e r="RL" lm="los dos"><p><l>los<b/>dos</l><r>ambos<s n="adj"/><s n="ind"/><s n="m"/><s n="pl"/></r></p></e>
+<e r="RL" lm="las dos"><p><l>las<b/>dos</l><r>ambos<s n="adj"/><s n="ind"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="RL" lm="los dos"><p><l>los<b/>dos</l><r>ambos<s n="det"/><s n="ind"/><s n="m"/><s n="pl"/></r></p></e>
+<e r="RL" lm="las dos"><p><l>las<b/>dos</l><r>ambos<s n="det"/><s n="ind"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="RL" lm="los dos"><p><l>los<b/>dos</l><r>ambos<s n="prn"/><s n="tn"/><s n="m"/><s n="pl"/></r></p></e>
+<e r="RL" lm="las dos"><p><l>las<b/>dos</l><r>ambos<s n="prn"/><s n="tn"/><s n="f"/><s n="pl"/></r></p></e>
+
+<e lm="acido"><i>acid</i><par n="alt/o__adj"/></e>
+<e lm="acido"><i>acido</i><par n="libro__n"/></e>
+<e lm="almirant"><i>almirant</i><par n="comun_s__n"/></e>
+<e lm="archent"><i>archent</i><par n="libro__n"/></e>
+<e lm="breu"><i>breu</i><par n="libro__n"/></e>
+<e lm="cara"><i>cara</i><par n="luenga__n"/></e>
+<e lm="chen"><i>chen</i><par n="libro__n"/></e>
+<e lm="chudieu"><i>chudie</i><par n="escla/u__adj"/></e>
+<e lm="chudieu"><i>chudie</i><par n="escla/u__n"/></e>
+<e lm="claro"><i>claro</i><par n="libro__n"/></e>
+<e lm="colorau"><i>colorau</i><par n="libro__n"/></e>
+<e lm="complexo"><i>complexo</i><par n="libro__n"/></e>
+<e lm="compostar"><i>compost</i><par n="cant/ar__vblex"/></e>
+<e lm="contrario"><i>contrari</i><par n="amig/o__n"/></e>
+<e lm="creixient"><i>creixient</i><par n="libro__n"/></e>
+<e lm="dedicau"><i>dedica</i><par n="sala/u__adj"/></e>
+<e lm="descendient"><i>descendient</i><par n="comun_s__n"/></e>
+<e lm="diario"><i>diario</i><par n="libro__n"/></e>
+<e lm="donant"><i>don</i><par n="ant_ants__adj"/></e>
+<e lm="donant"><i>donant</i><par n="comun_s__n"/></e>
+<e lm="ducau"><i>ducau</i><par n="libro__n"/></e>
+<e lm="escrito"><i>escrito</i><par n="libro__n"/></e>
+<e lm="gotico"><i>gotico</i><par n="libro__n"/></e>
+<e lm="ixera"><i>ixera</i><par n="luenga__n"/></e>
+<e lm="lateral"><i>lateral</i><par n="libro__n"/></e>
+<e lm="liberal"><i>liberal</i><par n="comun_s__n"/></e>
+<e lm="mamifero"><i>mamifero</i><par n="libro__n"/></e>
+<e lm="nazi"><i>nazi</i><par n="social__adj"/></e>
+<e lm="nazi"><i>nazi</i><par n="comun_s__n"/></e>
+<e lm="notable"><i>notable</i><par n="comun_s__n"/></e>
+<e lm="novelar"><i>novel</i><par n="cant/ar__vblex"/></e>
+<e lm="ocupa"><i>ocupa</i><par n="comun_s__n"/></e>
+<e lm="pasant"><i>pasant</i><par n="comun_s__n"/></e>
+<e lm="persa"><i>persa</i><par n="comun_s__n"/></e>
+<e lm="piloto"><i>pilot</i><par n="amig/o__n"/></e>
+<e lm="practico"><i>practico</i><par n="libro__n"/></e>
+<e lm="profesional"><i>profesional</i><par n="comun_s__n"/></e>
+<e lm="reforma"><i>reforma</i><par n="luenga__n"/></e>
+<e lm="retorno"><i>retorno</i><par n="libro__n"/></e>
+<e lm="rock"><i>rock</i><par n="libro__n"/></e>
+<e lm="terreno"><i>terreno</i><par n="libro__n"/></e>
+<e lm="vera"><i>vera</i><par n="luenga__n"/></e>
+<e lm="vesant"><i>ves</i><par n="ant_ants__adj"/></e>
+<e lm="viello"><i>viell</i><par n="amig/o__n"/></e>
+<e r="LR" lm="doble"><p><l>dople</l><r>doble</r></p><par n="libro__n"/></e>
+<e lm="esdevenidor"><i>esdevenidor</i><par n="libro__n"/></e>
+
+<e lm="barbeta"><i>barbeta</i><par n="luenga__n"/></e>
+<e lm="desaliniación"><i>desalinia</i><par n="actua/ción__n"/></e>
+<e lm="ensaladilla"><i>ensaladilla</i><par n="luenga__n"/></e>
+
+<e lm="estranio"><i>estrani</i><par n="academic/o__adj_adv"/></e>
+<e lm="fluyiu"><i>fluyi</i><par n="sala/u__adj_adv"/></e>
+<e lm="molimental"><i>molimental</i><par n="social__adj"/></e>
+<e lm="substituyible"><i>substituyible</i><par n="social__adj_adv"/></e>
+<e lm="fluyiu" r="LR">          <p><l>flluid</l><r>fluyiu</r></p><par n="o_a_os_as__adj_lr"/></e>
+<e lm="permiable"><i>permiable</i><par n="social__adj_adv"/></e>
+<e lm="soniador"><i>soniad</i><par n="treballad/or__adj_adv"/></e>
+<e r="LR" lm="soniaderament"><p><l>sonyadoram</l><r>soniaderam</r></p><par n="malam/ent__adv"/></e>
+<e r="LR" lm="soniaderament"><p><l>sonyaderam</l><r>soniaderam</r></p><par n="malam/ent__adv"/></e>
+<e lm="fracasau"><i>fracasa</i><par n="sala/u__adj_adv"/></e>
+<e lm="angusto"><i>angust</i><par n="alt/o__adj_adv"/></e>
+<e lm="lo Pla de Santa Mar&#xED;a"><p><l>Lo<b/>Pla<b/>de<b/>Santa<b/>María</l><r>lo<b/>Pla<b/>de<b/>Santa<b/>María</r></p><par n="Afganistán__np"/></e>
+
+<e lm="brilant"><p><l>brilant</l><r>brilant</r></p><par n="sup_0__adj"/></e>
+<e lm="esvelto"><p><l>esvelt</l><r>esvelto</r></p><par n="sup_0__adj"/></e>
+<e lm="estranio"><p><l>estran</l><r>estranio</r></p><par n="sup_0__adj"/></e>
+<e lm="prestichioso"><p><l>prestichios</l><r>prestichioso</r></p><par n="sup_0__adj"/></e>
+<e lm="rudioso"><p><l>rudios</l><r>rudioso</r></p><par n="sup_0__adj"/></e>
+<e lm="serioso"><p><l>serios</l><r>serioso</r></p><par n="sup_0__adj"/></e>
+<e r="LR" lm="prospero"><p><l>prósp</l><r>prosp</r></p><par n="verdad/ero__adj_adv"/></e>
+<e lm="montanyero"><i>montany</i><par n="verdad/ero__adj_adv"/></e>
+<e lm="paraguayo"><i>paraguay</i><par n="academic/o__adj_adv"/></e>
+
+<e lm="lo Castell"><p><l>Lo<b/>Castell</l><r>lo<b/>Castell</r></p><par n="Irán__np"/></e>
+<e lm="lo Genov&#xE9;s"><p><l>Lo<b/>Genovés</l><r>lo<b/>Genovés</r></p><par n="Irán__np"/></e>
+<e lm="lo Lloar"><p><l>Lo<b/>Lloar</l><r>lo<b/>Lloar</r></p><par n="Irán__np"/></e>
+<e lm="lo Molar"><p><l>Lo<b/>Molar</l><r>lo<b/>Molar</r></p><par n="Irán__np"/></e>
+<e lm="lo Palomar"><p><l>Lo<b/>Palomar</l><r>lo<b/>Palomar</r></p><par n="Irán__np"/></e>
+<e lm="lo Perell&#xF3;"><p><l>Lo<b/>Perelló</l><r>lo<b/>Perelló</r></p><par n="Irán__np"/></e>
+<e lm="lo Pireneu"><p><l>Lo<b/>Pireneu</l><r>lo<b/>Pireneu</r></p><par n="Irán__np"/></e>
+<e lm="lo Port de la Selva"><p><l>Lo<b/>Port<b/>de<b/>la<b/>Selva</l><r>lo<b/>Port<b/>de<b/>la<b/>Selva</r></p><par n="Irán__np"/></e>
+<e lm="los Guiamets"><p><l>Los<b/>Guiamets</l><r>los<b/>Guiamets</r></p><par n="Irán__np"/></e>
+<e lm="les Alqueries"><p><l>Les<b/>Alqueries</l><r>les<b/>Alqueries</r></p><par n="Irán__np"/></e>
+<e lm="les Borges Blanques"><p><l>Les<b/>Borges<b/>Blanques</l><r>les<b/>Borges<b/>Blanques</r></p><par n="Irán__np"/></e>
+
+<e lm="Marieta"><i>Marieta</i><par n="María__np"/></e>
+
+<e r="LR" lm="paixarela"><p><l>paxarela</l><r>paixarela</r></p><par n="luenga__n"/></e>
+<e lm="termen"><i>t</i><par n="t/ermen__n"/></e>
+<e lm="superposar"><i>superpos</i><par n="cant/ar__vblex"/></e>
+<e lm="farchar"><i>farch</i><par n="cant/ar__vblex"/></e>
+<e r="LR" lm="mica"><p><l>miaja</l><r>mica</r></p><par n="agora__adv"/></e>
+
+<e lm="animalet"><i>animal</i><par n="almir/et__n"/></e>
+<e lm="pescador"><i>pescador</i><par n="treballador__n"/></e>
+<e lm="golet"><i>gol</i><par n="sinyor/et__n"/></e>
+<e r="LR" lm="conoiximiento"><p><l>conoci</l><r>conoixi</r></p><par n="achunta/miento__n"/></e>
+
+<e r="LR" lm="vust&#xE9;"><p><l>ust</l><r>vust</r></p><par n="vust/é__prn"/></e>
+
+<e r="LR" lm="cenisoso"><p><l>cenizos</l><r>cenisos</r></p><par n="academic/o__adj"/></e>
+<e r="LR" lm="sin"><p><l>sinse</l><r>sin</r></p><par n="dica__pr"/></e>
+
   <!-- Approved EFA batch adjectives -->
 <e lm="adevino"><i>adevin</i><par n="alt/o__adj"/></e>
 <e lm="amariposau"><i>amariposa</i><par n="sala/u__adj"/></e>
@@ -66037,7 +66047,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="enganyosament"><p><l>engañosam</l><r>enganyosam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="ensinyadament"><p><l>ensiñadam</l><r>ensinyadam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="entranyablement"><p><l>entrañablem</l><r>entranyablem</r></p><par n="malam/ent__adv"/></e>
-<e r="LR" lm="estranyament"><p><l>estrañam</l><r>estranyam</r></p><par n="malam/ent__adv"/></e>
+<e r="LR" lm="estraniament"><p><l>estrañam</l><r>estraniam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="esvaneixidament"><p><l>esvanexidam</l><r>esvaneixidam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="flaccidament"><p><l>flacidam</l><r>flaccidam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="fraccionablement"><p><l>fracionablem</l><r>fraccionablem</r></p><par n="malam/ent__adv"/></e>
@@ -66061,7 +66071,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="senyorialment"><p><l>señorialm</l><r>senyorialm</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="senyorilment"><p><l>señorilm</l><r>senyorilm</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="sobreixientment"><p><l>sobrexientm</l><r>sobreixientm</r></p><par n="malam/ent__adv"/></e>
-<e r="LR" lm="sonyadorament"><p><l>soñadoram</l><r>sonyadoram</r></p><par n="malam/ent__adv"/></e>
+<e r="LR" lm="soniaderament"><p><l>soñadoram</l><r>soniaderam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="vergonyantment"><p><l>vergoñantm</l><r>vergonyantm</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="vergonyosament"><p><l>vergoñosam</l><r>vergonyosam</r></p><par n="malam/ent__adv"/></e>
 <e r="LR" lm="obchectivament"><p><l>obchetivam</l><r>obchectivam</r></p><par n="malam/ent__adv"/></e>
@@ -66376,7 +66386,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="agraz"><i>agra</i><par n="enla/z__n"/></e>
 <e lm="agre"><i>agre</i><par n="libro__n"/></e>
 <e lm="agremiación"><i>agremia</i><par n="actua/ción__n"/></e>
-<e lm="agrimensor"><i>agrimensor</i><par n="libro__n"/></e>
+<e lm="agrimensor"><i>agrimensor</i><par n="treballador__n"/></e>
 <e lm="agror"><i>agror</i><par n="luenga__n"/></e>
 <e lm="agrura"><i>agrura</i><par n="luenga__n"/></e>
 <e lm="aguacil"><i>aguacil</i><par n="libro__n"/></e>
@@ -69851,8 +69861,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="miolla"><i>miolla</i><par n="luenga__n"/></e>
 <e lm="mirache"><i>mirache</i><par n="libro__n"/></e>
 <e lm="miraglo"><i>miraglo</i><par n="libro__n"/></e>
-<e lm="mirasol"><i>mirasol</i><par n="libro__n"/></e>
-<e lm="mirasol"><i>mirasol</i><par n="afueras__n"/></e>
+<e lm="chirasol" r="LR"><p><l>mirasol</l><r>chirasol</r></p><par n="libro__n"/></e>
+
 <e lm="miriada"><i>miriada</i><par n="luenga__n"/></e>
 <e lm="mirilla"><i>mirilla</i><par n="luenga__n"/></e>
 <e lm="mirra"><i>mirra</i><par n="luenga__n"/></e>
@@ -71047,7 +71057,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="sabuquero"><i>sabuqu</i><par n="plant/ero__n"/></e>
 <e lm="sabón"><i>sab</i><par n="peir/ón__n_m"/></e>
 <e lm="sacatacas"><i>sacatacas</i><par n="campus__n"/></e>
-<e lm="sacerdote"><i>sacerdote</i><par n="libro__n"/></e>
+<e lm="sacerdot" r="LR"><p><l>sacerdote</l><r>sacerdot</r></p><par n="libro__n"/></e>
 <e lm="sacramento"><i>sacramento</i><par n="libro__n"/></e>
 <e lm="sacrificio"><i>sacrificio</i><par n="libro__n"/></e>
 <e lm="sacuto"><i>sacuto</i><par n="libro__n"/></e>
@@ -71376,7 +71386,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="testaferro"><i>testaferro</i><par n="libro__n"/></e>
 <e lm="testiclo"><i>testiclo</i><par n="libro__n"/></e>
 <e lm="testigo"><i>testig</i><par n="amig/o__n"/></e>
-<e lm="testimonio"><i>testimoni</i><par n="amig/o__n"/></e>
+<e lm="testimonio"><i>testimonio</i><par n="libro__n"/></e>
 <e lm="tetanos"><i>tetanos</i><par n="campus__n"/></e>
 <e lm="tetraedro"><i>tetraedro</i><par n="libro__n"/></e>
 <e lm="teísmo"><i>teísmo</i><par n="libro__n"/></e>
@@ -72154,7 +72164,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="desconto"><p><l>desconto</l><r>desconto</r></p><par n="libro__n"/></e>
 <e lm="desempellador"><p><l>desempellador</l><r>desempellador</r></p><par n="libro__n"/></e>
 <e lm="disvraz"><p><l>disvra</l><r>disvra</r></p><par n="enla/z__n"/></e>
-<e lm="desenchusticia"><p><l>desenchusticia</l><r>desenchusticia</r></p><par n="luenga__n"/></e>
+<e lm="inchusticia" r="LR"><p><l>desenchusticia</l><r>inchusticia</r></p><par n="luenga__n"/></e>
 <e lm="erisipela"><p><l>erisipela</l><r>erisipela</r></p><par n="luenga__n"/></e>
 <e lm="desasusiego"><p><l>desasusiego</l><r>desasusiego</r></p><par n="libro__n"/></e>
 <e lm="desavantalla"><p><l>desavantalla</l><r>desavantalla</r></p><par n="luenga__n"/></e>
@@ -72208,7 +72218,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="ferret"><p><l>ferr</l><r>ferr</r></p><par n="almir/et__n"/></e>
 <e lm="ferrunchón"><p><l>ferrunch</l><r>ferrunch</r></p><par n="peir/ón__n_m"/></e>
 <e lm="febrada"><p><l>febrada</l><r>febrada</r></p><par n="luenga__n"/></e>
-<e lm="fraire"><p><l>fraire</l><r>fraire</r></p><par n="libro__n"/></e>
+<e r="LR" lm="fraire"><p><l>flaire</l><r>fraire</r></p><par n="libro__n"/></e>
 <e lm="fleumón"><p><l>fleum</l><r>fleum</r></p><par n="peir/ón__n_m"/></e>
 <e lm="floronco"><p><l>floronco</l><r>floronco</r></p><par n="libro__n"/></e>
 <e lm="fogaza"><p><l>fogaza</l><r>fogaza</r></p><par n="luenga__n"/></e>
@@ -72285,7 +72295,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="mogor"><p><l>mogor</l><r>mogor</r></p><par n="libro__n"/></e>
 <e lm="muriciego"><p><l>muriciego</l><r>muriciego</r></p><par n="libro__n"/></e>
 <e lm="musicaire"><p><l>musicaire</l><r>musicaire</r></p><par n="comun_s__n"/></e>
-<e lm="musico"><p><l>music</l><r>music</r></p><par n="amig/o__n"/></e>
+<e r="LR" lm="mosico"><p><l>music</l><r>mosic</r></p><par n="amig/o__n"/></e>
 <e lm="mostrario"><p><l>mostrario</l><r>mostrario</r></p><par n="libro__n"/></e>
 <e lm="murciagalo"><p><l>murciagalo</l><r>murciagalo</r></p><par n="libro__n"/></e>
 <e lm="nasarre"><p><l>nasarre</l><r>nasarre</r></p><par n="libro__n"/></e>
@@ -72609,7 +72619,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="descuento" r="LR"><p><l>descuento</l><r>desconto</r></p><par n="libro__n"/></e>
 <e lm="desempillador" r="LR"><p><l>desempillador</l><r>desempellador</r></p><par n="libro__n"/></e>
 <e lm="desfraz" r="LR"><p><l>desfra</l><r>disvra</r></p><par n="enla/z__n"/></e>
-<e lm="desinchusticia" r="LR"><p><l>desinchusticia</l><r>desenchusticia</r></p><par n="luenga__n"/></e>
+
 <e lm="desipela" r="LR"><p><l>desipela</l><r>erisipela</r></p><par n="luenga__n"/></e>
 <e lm="desusiego" r="LR"><p><l>desusiego</l><r>desasusiego</r></p><par n="libro__n"/></e>
 <e lm="desventalla" r="LR"><p><l>desventalla</l><r>desavantalla</r></p><par n="luenga__n"/></e>
@@ -72666,7 +72676,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="ferrete" r="LR"><p><l>ferrete</l><r>ferret</r></p><par n="libro__n"/></e>
 <e lm="ferrinchón" r="LR"><p><l>ferrinch</l><r>ferrunch</r></p><par n="peir/ón__n_m"/></e>
 <e lm="fiebrada" r="LR"><p><l>fiebrada</l><r>febrada</r></p><par n="luenga__n"/></e>
-<e lm="flaire" r="LR"><p><l>flaire</l><r>fraire</r></p><par n="libro__n"/></e>
+<e lm="fraire"><i>fraire</i><par n="libro__n"/></e>
 <e lm="flemón" r="LR"><p><l>flem</l><r>fleum</r></p><par n="peir/ón__n_m"/></e>
 <e lm="florongo" r="LR"><p><l>florongo</l><r>floronco</r></p><par n="libro__n"/></e>
 <e lm="focaza" r="LR"><p><l>focaza</l><r>fogaza</r></p><par n="luenga__n"/></e>
@@ -72681,7 +72691,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="furniello" r="LR"><p><l>furniello</l><r>forniello</r></p><par n="libro__n"/></e>
 <e lm="gabinete" r="LR"><p><l>gabinete</l><r>gabinet</r></p><par n="libro__n"/></e>
 <e lm="gallinazo" r="LR"><p><l>gallinazo</l><r>gallinaz</r></p><par n="libro__n"/></e>
-<e lm="garrastolendas" r="LR"><p><l>garrastolendas</l><r>carnestuliendas</r></p><par n="afueras__n"/></e>
+<e r="LR" lm="carnestuliendas"><p><l>garrastolendas</l><r>carnestuliendas</r></p><par n="afueras__n"/></e>
 <e lm="gobernaire" r="LR"><p><l>gobernaire</l><r>gubernaire</r></p><par n="comun_s__n"/></e>
 <e lm="gorrinyón" r="LR"><p><l>gorriny</l><r>goliny</r></p><par n="on_ona__n"/></e>
 <e lm="gortet" r="LR"><p><l>gort</l><r>huert</r></p><par n="almir/et__n"/></e>
@@ -72744,7 +72754,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="morgor" r="LR"><p><l>morgor</l><r>mogor</r></p><par n="libro__n"/></e>
 <e lm="moriciego" r="LR"><p><l>moriciego</l><r>muriciego</r></p><par n="libro__n"/></e>
 <e lm="mosicaire" r="LR"><p><l>mosicaire</l><r>musicaire</r></p><par n="comun_s__n"/></e>
-<e lm="mosico" r="LR"><p><l>mosic</l><r>music</r></p><par n="amig/o__n"/></e>
+
 <e lm="muestrario" r="LR"><p><l>muestrario</l><r>mostrario</r></p><par n="libro__n"/></e>
 <e lm="murciacalo" r="LR"><p><l>murciacalo</l><r>murciagalo</r></p><par n="libro__n"/></e>
 <e lm="nasarro" r="LR"><p><l>nasarro</l><r>nasarre</r></p><par n="libro__n"/></e>
@@ -73018,7 +73028,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="zanquín-zanquiando" r="LR"><p><l>zanquín-zanquiando</l><r>zanquín-zanquiand</r></p><par n="agora__adv"/></e>
 
 <e lm="acuario"><p><l>acuari</l><r>acuari</r></p><par n="academic/o__adj"/></e>
-<e lm="acuario"><p><l>acuari</l><r>acuari</r></p><par n="amig/o__n"/></e>
+<e lm="acuario"><i>acuario</i><par n="libro__n"/></e>
 <e lm="amoratau"><p><l>amorata</l><r>amorata</r></p><par n="u_da__adj"/></e>
 <e lm="apriseta"><p><l>apriseta</l><r>apriseta</r></p><par n="agora__adv"/></e>
 <e lm="arsenico"><p><l>arsenic</l><r>arsenic</r></p><par n="academic/o__adj"/></e>
@@ -73320,7 +73330,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="choza"><p><l>choza</l><r>choza</r></p><par n="luenga__n"/></e>
 <e lm="chugada"><p><l>chugada</l><r>chugada</r></p><par n="luenga__n"/></e>
 <e lm="chupo"><p><l>chupo</l><r>chupo</r></p><par n="libro__n"/></e>
-<e lm="churau"><p><l>chura</l><r>chura</r></p><par n="acusa/u__n"/></e>
+<e lm="churau"><i>chura</i><par n="cudia/u__n"/></e>
 <e lm="churrión"><p><l>churri</l><r>churri</r></p><par n="peir/ón__n_m"/></e>
 <e lm="chusta"><p><l>chusta</l><r>chusta</r></p><par n="luenga__n"/></e>
 <e lm="chuta"><p><l>chuta</l><r>chuta</r></p><par n="luenga__n"/></e>
@@ -73630,7 +73640,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="brinco" r="LR"><p><l>brinco</l><r>blinco</r></p><par n="libro__n"/></e>
 <e lm="brocato" r="LR"><p><l>brocato</l><r>brocau</r></p><par n="libro__n"/></e>
 <e lm="cayita" r="LR"><p><l>cayita</l><r>cayida</r></p><par n="luenga__n"/></e>
-<e lm="condena" r="LR"><p><l>condena</l><r>condemna</r></p><par n="luenga__n"/></e>
+<e lm="condena"><i>condena</i><par n="luenga__n"/></e>
 <e lm="cuentra" r="LR"><p><l>cuentra</l><r>contra</r></p><par n="luenga__n"/></e>
 <e lm="cuentra" r="LR"><p><l>cuentra</l><r>contra</r></p><par n="libro__n"/></e>
 <e lm="desagrado" r="LR"><p><l>desagrado</l><r>desagrau</r></p><par n="libro__n"/></e>
@@ -73929,7 +73939,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="suaveza"><p><l>suaveza</l><r>suaveza</r></p><par n="luenga__n"/></e>
 <e lm="subministro"><p><l>subministro</l><r>subministro</r></p><par n="libro__n"/></e>
 <e lm="sucarrada"><p><l>sucarrada</l><r>sucarrada</r></p><par n="luenga__n"/></e>
-<e lm="subchecto"><p><l>subchect</l><r>subchect</r></p><par n="amig/o__n"/></e>
+<e lm="subchecto"><i>subchecto</i><par n="libro__n"/></e>
 <e lm="suco"><p><l>suco</l><r>suco</r></p><par n="libro__n"/></e>
 <e lm="sudada"><p><l>sudada</l><r>sudada</r></p><par n="luenga__n"/></e>
 <e lm="suenio"><p><l>suenio</l><r>suenio</r></p><par n="libro__n"/></e>
@@ -74048,7 +74058,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="siembra" r="LR"><p><l>siembra</l><r>sembra</r></p><par n="luenga__n"/></e>
 <e lm="soldata" r="LR"><p><l>soldata</l><r>soldada</r></p><par n="luenga__n"/></e>
 <e lm="solfato" r="LR"><p><l>solfato</l><r>solfate</r></p><par n="libro__n"/></e>
-<e lm="sucheto" r="LR"><p><l>suchet</l><r>subchect</r></p><par n="amig/o__n"/></e>
+<e lm="sucheto" r="LR"><p><l>sucheto</l><r>subchecto</r></p><par n="libro__n"/></e>
 <e lm="triga" r="LR"><p><l>triga</l><r>tría</r></p><par n="luenga__n"/></e>
 <e lm="troixo" r="LR"><p><l>troixo</l><r>trueixo</r></p><par n="libro__n"/></e>
 <e lm="trueno" r="LR"><p><l>trueno</l><r>truen</r></p><par n="libro__n"/></e>
@@ -74208,14 +74218,14 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="estropicio"><i>estropicio</i><par n="libro__n"/></e>
 <e lm="oceano"><i>oceano</i><par n="libro__n"/></e>
 <e lm="sinyorío"><i>sinyorío</i><par n="libro__n"/></e>
-<e lm="succeso"><i>succeso</i><par n="libro__n"/></e>
+<e lm="suceso" r="LR"><p><l>succeso</l><r>suceso</r></p><par n="libro__n"/></e>
 <e lm="ictericia"><i>ictericia</i><par n="luenga__n"/></e>
 <e lm="xalcera"><i>xalcera</i><par n="luenga__n"/></e>
 <e lm="cibadío"><i>cibadío</i><par n="libro__n"/></e>
 <e lm="audencia" r="LR"><p><l>audencia</l><r>audiencia</r></p><par n="luenga__n"/></e>
 <e lm="becicleta" r="LR"><p><l>becicleta</l><r>bicicleta</r></p><par n="luenga__n"/></e>
 <e lm="desichencia" r="LR"><p><l>desichencia</l><r>exichencia</r></p><par n="luenga__n"/></e>
-<e lm="desinchusticia" r="LR"><p><l>desinchusticia</l><r>inchusticia</r></p><par n="luenga__n"/></e>
+<e lm="inchusticia" r="LR"><p><l>desinchusticia</l><r>inchusticia</r></p><par n="luenga__n"/></e>
 <e lm="diocesis" r="LR"><p><l>diocesis</l><r>diocesi</r></p><par n="cuaresma__n"/></e>
 <e lm="elición" r="LR"><p><l>eli</l><r>elec</r></p><par n="actua/ción__n"/></e>
 <e lm="lumeración" r="LR"><p><l>lumera</l><r>numera</r></p><par n="actua/ción__n"/></e>
@@ -77098,5 +77108,426 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="xervicar"><i>xervi</i><par n="trafu/car__vblex"/></e>
 
 <e r="LR" lm="batir"><i>bat</i><par n="viv/ir__vblex"/></e>
+
+
 </section>
+  <section id="apostrophes" type="postblank">
+    <!-- ******************************
+          group pr
+      ****************************** -->
+    <!-- ******************************
+          group pr
+      ****************************** -->
+    <!-- ******************************
+          group pr
+      ****************************** -->
+<e r="LR" lm="a consonant de"><p><l>a'l<b/>consonant<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a consonant de"><p><l>a'l<b/>consonante<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>a<b/>dentro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>a<b/>dintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>a<b/>dintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>a<b/>drento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la fin de"><i>a<b/>la<b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>a<b/>mas<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>a<b/>mes<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>a<b/>más<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>a<b/>més<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a pesar de"><p><l>a<b/>penar<b/></l><r>a<b/>pesar<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a pesar de"><i>a<b/>pesar<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><p><l>a<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a resguardo de"><i>a<b/>resguardo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a salvo de"><i>a<b/>salvo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>ademés<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>adintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><i>adintro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>adrento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>aintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a consonant de"><p><l>al<b/>consonant<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a consonant de"><p><l>al<b/>consonante<b/></l><r>a<b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><p><l>al<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><p><l>alredol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><p><l>alredor<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amán de">  <i>amán<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <i>amás<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>amés<b/></l>  <r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>anda<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="antes de"> <i>antes<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="amás de">  <p><l>antimás<b/></l><r>amás<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="antiparte de"><i>antiparte<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="antiparte de"><p><l>antiparti<b/></l><r>antiparte<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="antes de"> <p><l>antis<b/></l> <r>antes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="antiparte de"><p><l>aparte<b/></l><r>antiparte<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><i>arredol<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arreo de"> <p><l>arreo<b/></l> <r>arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arreu de"> <i>arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a ran de"> <p><l>arrán<b/></l> <r>a<b/>ran<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="baixo capa de"><i>baixo<b/>capa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="baixo color de"><p><l>baixo<b/>color<b/></l><r>chus<b/>color<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="baixo pena de"><p><l>baixo<b/>pena<b/></l><r>chus<b/>pena<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>basta<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con a finalidat de"><i>con<b/>a<b/>finalidat<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>el<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con a finalidat de"><p><l>con<b/>la<b/>finalidat<b/></l><r>con<b/>a<b/>finalidat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>lo<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><i>con<b/>o<b/>risgo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>o<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>con<b/>risque<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="d'arreo de"><p><l>d'arreo<b/></l><r>d'arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="d'arreu de"><i>d'arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>riesgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>risco<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="con o riesgo de"><p><l>dan<b/>el<b/>risgo<b/></l><r>con<b/>o<b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="de meyaus de"><p><l>de<b/>mediatos<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="de meyaus de"><p><l>de<b/>mediaus<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="de meyaus de"><p><l>de<b/>meyatos<b/></l><r>de<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="de meyaus de"><i>de<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="debant de"><i>debant<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="debant de"><p><l>debán<b/></l> <r>debant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dinantes de"><p><l>denantes<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dinantes de"><p><l>denantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dencima de"><i>dencima<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dende meyaus de"><p><l>dende<b/>mediatos<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dende meyaus de"><p><l>dende<b/>mediaus<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dende meyaus de"><p><l>dende<b/>meyatos<b/></l><r>dende<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dende meyaus de"><i>dende<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dentro de"><i>dentro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dencima de"><p><l>denzima<b/></l><r>dencima<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dezaga de"><i>dezaga<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>dica<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><i>dica<b/>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>dica<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica meyaus de"><p><l>dica<b/>mediatos<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica meyaus de"><p><l>dica<b/>mediaus<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica meyaus de"><p><l>dica<b/>meyatos<b/></l><r>dica<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica meyaus de"><i>dica<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dimpués de"><p><l>dimpuesas<b/></l><r>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dimpués de"><i>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dinantes de"><i>dinantes<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dinantes de"><p><l>dinantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dentro de"><p><l>dintre<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dentro de"><p><l>dintro<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dimpués de"><p><l>dispués<b/></l><r>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dentro de"><p><l>drento<b/></l><r>dentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en actitut de"><i>en<b/>actitut<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en actitut de"><p><l>en<b/>actitú<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en actitut de"><p><l>en<b/>autitut<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en actitut de"><p><l>en<b/>autitú<b/></l><r>en<b/>actitut<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en busca de"><i>en<b/>busca<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en cuenta de"><i>en<b/>cuenta<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en cuentas de"><i>en<b/>cuentas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en defecto de"><i>en<b/>defecto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><p><l>en<b/>dentro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><p><l>en<b/>dintro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><p><l>en<b/>drento<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>el<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>el<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en emparo de"><p><l>en<b/>emparo<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en guis de"><i>en<b/>guis<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en interés de"><i>en<b/>interés<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en interés de"><p><l>en<b/>intrés<b/></l><r>en<b/>interés<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en l'alto de"><i>en<b/>l'alto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>l'escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>lo<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>lo<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en metat de"><i>en<b/>metat<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en metat de"><p><l>en<b/>metá<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="enmeyo de"><p><l>en<b/>meyo<b/></l><r>enmeyo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en metat de"><p><l>en<b/>mitat<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en metat de"><p><l>en<b/>mitá<b/></l><r>en<b/>metat<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><i>en<b/>o<b/>comienzo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>en<b/>o<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>o<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>en<b/>o<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><i>en<b/>o<b/>sino<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en pagas de"><p><l>en<b/>paga<b/></l><r>en<b/>pagas<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en pagas de"><i>en<b/>pagas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en pagas de"><p><l>en<b/>pago<b/></l><r>en<b/>pagas<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en plan de"><i>en<b/>plan<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en primeras de"><i>en<b/>primeras<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en primerías de"><i>en<b/>primerías<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en puesto de"><i>en<b/>puesto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en refirme de"><i>en<b/>refirme<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en soport de"><p><l>en<b/>soporte<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en suporte de"><p><l>en<b/>suporte<b/></l><r>en<b/>refirme<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en vista de"><i>en<b/>vista<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><i>endentro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><p><l>endintro<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="endentro de"><p><l>endrento<b/></l><r>endentro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="enmeyo de"><i>enmeyo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="fueras de"><i>fueras<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dimpuesas<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dimpués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dica dimpués de"><p><l>hasta<b/>dispués<b/></l><r>dica<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="dinantes de"><p><l>inantis<b/></l><r>dinantes<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="leixos de"><i>leixos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="leixos de"><p><l>lleixos<b/></l><r>leixos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="luen de">  <i>luen<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="luen de">  <p><l>luent<b/></l> <r>luen<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="milars de"><i>milars<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="milars y milars de"><i>milars<b/>y<b/>milars<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="milars de"><p><l>millars<b/></l><r>milars<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="milars y milars de"><p><l>millars<b/>y<b/>millars<b/></l><r>milars<b/>y<b/>milars<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="milars de"><i>mils<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="miles y miles de"><i>mils<b/>y<b/>mils<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>comienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>encomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>escomencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>escomienzo<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>prencipio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o comienzo de"><p><l>n'o<b/>principio<b/></l><r>a<b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>n'o<b/>seno<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>n'o<b/>sin<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="en o sino de"><p><l>n'o<b/>sino<b/></l><r>en<b/>o<b/>sino<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="poco dimpués de"><p><l>poco<b/>dimpuesas<b/></l><r>poco<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="poco dimpués de"><i>poco<b/>dimpués<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="poco dimpués de"><p><l>poco<b/>dispués<b/></l><r>poco<b/>dimpués<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="pro de">   <i>pro<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>el<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>lo<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="seguntes o pareixer de"><i>seguntes<b/>o<b/>pareixer<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="seguntes o pareixer de"><p><l>seguntes<b/>o<b/>pareixer<b/></l><r>seguntes<b/>o<b/>pareixer<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="ta meyaus de"><p><l>ta<b/>mediatos<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="ta meyaus de"><p><l>ta<b/>mediaus<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="ta meyaus de"><p><l>ta<b/>meyatos<b/></l><r>ta<b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="ta meyaus de"><i>ta<b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>á<b/>dentro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>á<b/>dintre<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>á<b/>dintro<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="adintro de"><p><l>á<b/>drento<b/></l><r>adintro<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="arredol de"><p><l>á<b/>redol<b/></l><r>arredol<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+    <!-- ******************************
+          group pr_symbol
+      ****************************** -->
+
+    <!-- ******************************
+          group pr_symbol
+      ****************************** -->
+<e r="LR" lm="a'">       <p><l>a'</l>        <r>a<s n="pr"/></r></p></e>
+<e r="LR" lm="d'">       <p><l>d'</l>        <r>de<s n="pr"/></r></p></e>
+<e r="LR" lm="dend'">    <p><l>dend'</l>     <r>dende<s n="pr"/></r></p></e>
+<e r="LR" lm="ent'">     <p><l>ent'</l>      <r>enta<s n="pr"/></r></p></e>
+<e r="LR" lm="enta'">    <p><l>enta'</l>     <r>enta<s n="pr"/></r></p></e>
+<e r="LR" lm="n'">       <p><l>n'</l>        <r>en<s n="pr"/></r></p></e>
+<e r="LR" lm="p'">       <p><l>p'</l>        <r>pa<s n="pr"/></r></p></e>
+<e r="LR" lm="pa'">      <p><l>pa'</l>       <r>pa<s n="pr"/></r></p></e>
+<e r="LR" lm="pe'">      <p><l>pe'</l>       <r>por<s n="pr"/></r></p></e>
+<e r="LR" lm="po'">      <p><l>po'</l>       <r>por<s n="pr"/></r></p></e>
+<e r="LR" lm="t'">       <p><l>t'</l>        <r>ta<s n="pr"/></r></p></e>
+<e r="LR" lm="ta'">      <p><l>ta'</l>       <r>ta<s n="pr"/></r></p></e>
+    <!-- ******************************
+          group prn
+      ****************************** -->
+
+    <!-- ******************************
+          group prn
+      ****************************** -->
+<e r="LR" lm="m'">       <p><l>m'</l>        <r>me</r></p><par n="me__prn"/></e>
+<e r="LR" lm="t'">       <p><l>t'</l>        <r>te</r></p><par n="te__prn"/></e>
+    <!-- ******************************
+          group prn_symbol
+      ****************************** -->
+
+    <!-- ******************************
+          group prn_symbol
+      ****************************** -->
+<e r="LR" lm="b'">       <p><l>b'</l>        <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
+<e r="LR" lm="ib'">      <p><l>ib'</l>       <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
+<e r="LR" lm="ibi'">     <p><l>ibi'</l>      <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
+<e r="LR" lm="igu'">     <p><l>igu'</l>      <r>i<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
+    <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>lo<s n="prn"/><s n="pro"/><s n="p3"/><s n="m"/><s n="sg"/></r></p></e> -->
+<e r="LR" lm="n'">       <p><l>n'</l>        <r>en<s n="prn"/><s n="pro"/><s n="adv"/></r></p></e>
+<e r="LR" lm="s'">       <p><l>s'</l>        <r>se<s n="prn"/><s n="pro"/><s n="ref"/><s n="p3"/><s n="mf"/><s n="sp"/></r></p></e>
+    <!-- ******************************
+          group var
+      ****************************** -->
+
+    <!-- ******************************
+          group var
+      ****************************** -->
+<e r="LR" lm="a'l canto de"><par n="/a_á__var"/><p><l>'l<b/>canto<b/></l><r><b/>canto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l>'l<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l>'l<b/>costau<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/></l><r><b/>lo<b/>largo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/>y<b/>amplo<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l>'l<b/>largo<b/>y<b/>ancho<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><p><l>'l<b/>piet<b/></l><r><b/>lo<b/>piet<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l>'ls<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'ls<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'ls<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l>'ls<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l>'s<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'s<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l>'s<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l>'s<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por alto de"><par n="/por__var"/><i><b/>alto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por debaixo de"><par n="/por__var"/><p><l><b/>ba</l><r><b/>deba</r></p><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a canto de"><par n="/a_á__var"/><i><b/>canto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a cargo de"><par n="/a_á__var"/><i><b/>cargo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por causa de"><par n="/por__var"/><i><b/>causa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a causa de"><par n="/a_á__var"/><i><b/>causa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><i><b/>comienzos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>comienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a consonant de"><par n="/a_á__var"/><i><b/>consonant<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a consonant de"><par n="/a_á__var"/><p><l><b/>consonante<b/></l><r><b/>consonant<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a costa de"><par n="/a_á__var"/><i><b/>costa<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por debaixo de"><par n="/por__var"/><i><b/>deba</i><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por dencima de"><par n="/por__var"/><p><l><b/>dencima<b/></l><r><b/>alto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a disposición de"><par n="/a_á__var"/><i><b/>disposición<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>encomienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>es<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>es<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>escomencipios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>escomienzos<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a espaldas de"><par n="/a_á__var"/><i><b/>espaldas<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a esquena de"><par n="/a_á__var"/><i><b/>esquena<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a falta de"><par n="/a_á__var"/><i><b/>falta<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a causa de"><par n="/a_á__var"/><i><b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a finals de"><par n="/a_á__var"/><i><b/>finals<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a fuerza de"><par n="/a_á__var"/><i><b/>fuerza<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por intermedio de"><par n="/por__var"/><i><b/>intermedio<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por intermedio de"><par n="/por__var"/><p><l><b/>intermeyo<b/></l><r><b/>intermedio<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a l'arreo de"><par n="/a_á__var"/><p><l><b/>l'arreo<b/></l><r><b/>l'arreu<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+   
+    
+    
+    
+<e r="LR" lm="a l'arreu de"><par n="/a_á__var"/><i><b/>l'arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a l'efecto de"><par n="/a_á__var"/><i><b/>l'efecto<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la disposición de"><par n="/a_á__var"/><i><b/>la<b/>disposición<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la encerca de"><par n="/a_á__var"/><i><b/>la<b/>encerca<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la fin de"><par n="/a_á__var"/><i><b/>la<b/>fin<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la rechira de"><par n="/a_á__var"/><i><b/>la<b/>rechira<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a'l canto de"><par n="/a_á__var"/><p><l><b/>lo<b/>canto<b/></l><r><b/>canto<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l><b/>lo<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><i><b/>lo<b/>costau<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo de"><par n="/a_á__var"/><i><b/>lo<b/>largo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><i><b/>lo<b/>largo<b/>y<b/>amplo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo largo y amplo de"><par n="/a_á__var"/><p><l><b/>lo<b/>largo<b/>y<b/>ancho<b/></l><r><b/>lo<b/>largo<b/>y<b/>amplo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><i><b/>lo<b/>piet<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>los<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><i><b/>los<b/>piez<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><i><b/>los<b/>solos<b/>efectos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>los<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a mans de"><par n="/a_á__var"/><i><b/>mans<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>mediatos<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>mediaus<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por medio de"><par n="/por__var"/><i><b/>medio<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a mercé de"><par n="/a_á__var"/><i><b/>mercé<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><p><l><b/>meyatos<b/></l><r><b/>meyaus<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a meyaus de"><par n="/a_á__var"/><i><b/>meyaus<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por medio de"><par n="/por__var"/><p><l><b/>meyo<b/></l><r><b/>medio<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a modo de"><par n="/a_á__var"/><i><b/>modo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo costau de"><par n="/a_á__var"/><p><l><b/>o<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a lo piet de"><par n="/a_á__var"/><p><l><b/>o<b/>piet<b/></l><r><b/>lo<b/>piet<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los efectos de"><par n="/a_á__var"/><p><l><b/>os<b/>efectos<b/></l><r><b/>los<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l><b/>os<b/>piez<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los piez de"><par n="/a_á__var"/><p><l><b/>os<b/>pietz<b/></l><r><b/>los<b/>piez<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a los solos efectos de"><par n="/a_á__var"/><p><l><b/>os<b/>solos<b/>efectos<b/></l><r><b/>los<b/>solos<b/>efectos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a partir de"><par n="/a_á__var"/><i><b/>partir<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>prencipios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a primers de"><par n="/a_á__var"/><i><b/>primers<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a comienzos de"><par n="/a_á__var"/><p><l><b/>principios<b/></l><r><b/>comienzos<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a pur de"> <par n="/a_á__var"/><i><b/>pur<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a pur de"> <par n="/a_á__var"/><p><l><b/>puro<b/></l><r><b/>pur<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a la fin de"><par n="/a_á__var"/><p><l><b/>ra<b/>fin<b/></l><r><b/>la<b/>fin<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a ran de"> <par n="/a_á__var"/><i><b/>ran<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a razón de"><par n="/a_á__var"/><i><b/>razón<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><p><l><b/>risco<b/></l><r><b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><p><l><b/>risco<b/>y<b/>periglo<b/></l><r><b/>risgo<b/>y<b/>periglo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><i><b/>risgo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><i><b/>risgo<b/>y<b/>periglo<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo de"><par n="/a_á__var"/><p><l><b/>risque<b/></l><r><b/>risgo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a riesgo y periglo de"><par n="/a_á__var"/><p><l><b/>risque<b/>y<b/>periglo<b/></l><r><b/>risgo<b/>y<b/>periglo<b/></r></p><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por tal de"><par n="/por__var"/><i><b/>tal<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="por tot arreu de"><par n="/por__var"/><i><b/>tot<b/>arreu<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a uellos de"><par n="/a_á__var"/><i><b/>uellos<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="a zaguers de"><par n="/a_á__var"/><i><b/>zaguers<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+<e r="LR" lm="debaixo de"><i>deba</i><par n="/ix_x__var"/><i>o<b/></i><p><l>d'</l><r>de</r></p><par n="dica__pr"/></e>
+    <!-- ******************************
+          group vbmod
+      ****************************** -->
+
+    <!-- ******************************
+          group vbmod
+      ****************************** -->
+<e r="LR" lm="deber d'"> <i>deb</i><par n="deb/er__vbmod"/><p><l><b/>d'</l><r><g><b/>de</g></r></p></e>
+<e r="LR" lm="haber d'"> <i>h</i><par n="h/aber__vbmod"/><p><l><b/>d'</l><r><g><b/>de</g></r></p></e>
+
+    <!-- ******************************
+          group vbmod_symbol
+      ****************************** -->
+    <!-- ******************************
+          group vbmod_symbol
+      ****************************** -->
+<e r="LR" lm="be de">    <p><l>be<b/>d'</l>  <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p3"/><s n="sg"/></r></p></e>
+<e r="LR" lm="ben de">   <p><l>ben<b/>d'</l> <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p3"/><s n="pl"/></r></p></e>
+<e r="LR" lm="bes de">   <p><l>bes<b/>d'</l> <r>deber<g><b/>de</g><s n="vbmod"/><s n="pri"/><s n="p2"/><s n="sg"/></r></p></e>
+
+    <!-- ******************************
+          group(s) with only one element
+      ****************************** -->
+    <!-- ******************************
+          group(s) with only one element
+      ****************************** -->
+<e r="LR" lm="qu'">      <p><l>qu'</l>       <r>que</r></p><par n="que__cnjsub"/></e>
+    <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>o<s n="det"/><s n="def"/><s n="m"/><s n="sg"/></r></p></e> -->
+     <!-- <e lm="l'" r="LR"><p><l>l'</l>                    <r>o<s n="det"/><s n="def"/><s n="f"/><s n="sg"/></r></p></e> -->
+<e r="LR" lm="l'">       <p><l>l'</l>        <r>o<s n="det"/><s n="def"/><s n="mf"/><s n="sg"/></r></p></e>
+<e r="LR" lm="qu'">      <p><l>qu'</l>       <r>que</r></p><par n="que__rel"/></e>
+<e r="LR" lm="mirar d'" i="yes"><i>mir</i><par n="cant/ar__vblex"/><p><l>d'</l><r><g>de</g></r></p></e>
+
+
+
+  </section>
+  <section id="regexp" type="standard">
+<e>                      <par n="emails"/></e>
+<e>                      <par n="hour-digital"/></e>
+<e>                      <par n="ip"/></e>
+<e>                      <par n="numeros"/></e>
+<e>                      <par n="ordinals"/></e>
+<e>                      <par n="urls"/></e>
+  </section>
+  <section id="final" type="inconditional">
+<e>                      <par n="coma"/></e>
+<e>                      <par n="pardret"/></e>
+<e>                      <par n="paresq"/></e>
+<e>                      <par n="separ"/></e>
+<e>                      <par n="separa"/></e>
+  </section>
+  
 </dictionary>
