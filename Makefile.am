@@ -43,7 +43,6 @@ $(LANG1).autopgen.bin: $(BASENAME).post-$(LANG1).dix
 ###############################################################################
 
 $(LANG1).rlx.bin: $(BASENAME).$(LANG1).rlx
-$(LANG1).prefs.rlx.bin: $(BASENAME).$(LANG1).prefs.rlx
 	cg-comp $< $@
 ###############################################################################
 ## Preferences
@@ -57,6 +56,7 @@ $(LANG1).prefs.rlx.bin: $(BASENAME).$(LANG1).prefs.rlx
 EXTRA_DIST=$(BASENAME).$(LANG1).dix		\
 		$(BASENAME).$(LANG1).acx	\
 		$(BASENAME).$(LANG1).rlx	\
+		$(BASENAME).$(LANG1).prefs.rlx	\
 		$(BASENAME).post-$(LANG1).dix	\
 		$(LANG1).prob			\
 		$(LANG1).preferences.xml	\
