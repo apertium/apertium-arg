@@ -23,4 +23,8 @@
 		<description lang="arg">Emplegar vos en cuenta de tos</description>
 		<description lang="spa">Usar vos en lugar de tos</description>
 	</preference>
+<preference id="past_periphrastic">
+    <description lang="arg">Pasau perifrástico (va trobar)</description>
+    <description lang="spa">Pasado perifrástico (va trobar)</description>
+  </preference>
 </preferences>

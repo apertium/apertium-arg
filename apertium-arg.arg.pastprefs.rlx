@@ -1,0 +1,4 @@
+DELIMITERS = "<sent>";
+SECTION
+# Mark only the target reading; retain source tags for structural matching.
+SUBSTITUTE:past_preference (ifi) (ifi_periphrastic) TARGET (vblex ifi) OR (vbser ifi) OR (vbmod ifi) OR (vbhaver ifi) OR (vaux ifi) (0 (VAR:past_periphrastic)) ;

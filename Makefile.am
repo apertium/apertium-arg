@@ -12,6 +12,7 @@ TARGETS_COMMON =			\
 	$(LANG1).autogen.att.gz		\
 	$(LANG1).autopgen.bin		\
 	$(LANG1).prefs.rlx.bin		\
+	$(LANG1).pastprefs.rlx.bin		\
 	$(LANG1).rlx.bin
 
 # This include defines goals for install-modes, .deps/.d, autobil.prefixes and .mode files:
@@ -50,6 +51,9 @@ $(LANG1).rlx.bin: $(BASENAME).$(LANG1).rlx
 $(LANG1).prefs.rlx.bin: $(BASENAME).$(LANG1).prefs.rlx
 	cg-comp $< $@
 
+$(LANG1).pastprefs.rlx.bin: $(BASENAME).$(LANG1).pastprefs.rlx
+	cg-comp $< $@
+
 ###############################################################################
 ## Distribution
 ###############################################################################
@@ -57,6 +61,7 @@ EXTRA_DIST=$(BASENAME).$(LANG1).dix		\
 		$(BASENAME).$(LANG1).acx	\
 		$(BASENAME).$(LANG1).rlx	\
 		$(BASENAME).$(LANG1).prefs.rlx	\
+		$(BASENAME).$(LANG1).pastprefs.rlx	\
 		$(BASENAME).post-$(LANG1).dix	\
 		$(LANG1).prob			\
 		$(LANG1).preferences.xml	\
