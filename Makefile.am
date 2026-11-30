@@ -43,6 +43,7 @@ $(LANG1).autopgen.bin: $(BASENAME).post-$(LANG1).dix
 ###############################################################################
 
 $(LANG1).rlx.bin: $(BASENAME).$(LANG1).rlx
+$(LANG1).prefs.rlx.bin: $(BASENAME).$(LANG1).prefs.rlx
 	cg-comp $< $@
 ###############################################################################
 ## Preferences

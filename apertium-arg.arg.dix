@@ -88,8 +88,29 @@
 
     <sdef n="v:y_e" c="Variant: conjunction (y -> e)" />
 
-  </sdefs>
+  <sdef n="v:pp_to" c="Optional generation preference: pp_to"/>
+<sdef n="v:per_por" c="Optional generation preference: per_por"/>
+<sdef n="v:mas_mes" c="Optional generation preference: mas_mes"/>
+<sdef n="v:nos_mos" c="Optional pronoun generation preference"/>
+<sdef n="v:tos_vos" c="Optional pronoun generation preference"/>
+</sdefs>
   <pardefs>
+<pardef n="v:pp_to">
+  <e r="RL"><p><l><s n="v:pp_to"/></l><r/></p></e>
+</pardef>
+<pardef n="v:per_por">
+  <e r="RL"><p><l><s n="v:per_por"/></l><r/></p></e>
+</pardef>
+<pardef n="v:mas_mes">
+  <e r="RL"><p><l><s n="v:mas_mes"/></l><r/></p></e>
+</pardef>
+<pardef n="v:nos_mos">
+  <e r="RL"><p><l><s n="v:nos_mos"/></l><r/></p></e>
+</pardef>
+<pardef n="v:tos_vos">
+  <e r="RL"><p><l><s n="v:tos_vos"/></l><r/></p></e>
+</pardef>
+
   
 <pardef n="hd-hour">
   <e>       <re>[0-9]</re></e>
@@ -302,6 +323,8 @@
   <e>       <p><l>per</l>       <r>por</r></p></e>
 
 
+
+<e r="RL"><p><l>por</l>       <r>por</r></p><par n="v:per_por"/></e>
 </pardef>
     
 <pardef n="/mas__var">
@@ -317,6 +340,8 @@
   <e r="LR"><p><l>más</l>       <r>mas</r></p></e>
 
 
+
+<e r="RL"><p><l>mes</l>       <r>mas</r></p><par n="v:mas_mes"/></e>
 </pardef>
 
 <pardef n="/e_i__var">
@@ -524,6 +549,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>'mo</l>       <r><j/>nos<s n="prn"/><s n="enc"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>'no</l>       <r><j/>nos<s n="prn"/><s n="enc"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p></e>
       
+
+<e r="RL"><p><l>-mos</l>      <r><j/>nos<s n="prn"/><s n="enc"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p><par n="v:nos_mos"/></e>
 </pardef>
 
 <pardef n="-tos__enc">
@@ -538,6 +565,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>-o</l>        <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>-so</l>       <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>-zo</l>       <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>-vos</l>      <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p><par n="v:tos_vos"/></e>
 </pardef>
 
 
@@ -553,6 +582,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>-o</l>        <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR" i="yes"><p><l>-so</l><r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>-zo</l>       <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>-vos</l>      <r><j/>tos<s n="prn"/><s n="enc"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p><par n="v:tos_vos"/></e>
 </pardef>
 
 
@@ -1169,6 +1200,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>es<b/>de<b/>demés</l><r>os<b/>de<b/>demás<s n="prn"/><s n="tn"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>els<b/>de<b/>demás</l><r>os<b/>de<b/>demás<s n="prn"/><s n="tn"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>els<b/>de<b/>demés</l><r>os<b/>de<b/>demás<s n="prn"/><s n="tn"/><s n="m"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>os<b/>de<b/>demés</l><r>os<b/>de<b/>demás<s n="prn"/><s n="tn"/><s n="m"/><s n="pl"/></r></p><par n="v:mas_mes"/></e>
+<e r="RL"><p><l>as<b/>de<b/>demés</l><r>os<b/>de<b/>demás<s n="prn"/><s n="tn"/><s n="f"/><s n="pl"/></r></p><par n="v:mas_mes"/></e>
 </pardef>
     
 
@@ -1500,6 +1534,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <pardef n="/nos__prn">
   <e>       <p><l>nos</l>       <r>nos<s n="prn"/><s n="pro"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>mos</l>       <r>nos<s n="prn"/><s n="pro"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>mos</l>       <r>nos<s n="prn"/><s n="pro"/><s n="p1"/><s n="mf"/><s n="pl"/></r></p><par n="v:nos_mos"/></e>
 </pardef>
     
 <pardef n="/tos__prn">
@@ -1507,6 +1543,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>vos</l>       <r>tos<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>sos</l>       <r>tos<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>os</l>        <r>tos<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>vos</l>       <r>tos<s n="prn"/><s n="pro"/><s n="p2"/><s n="mf"/><s n="pl"/></r></p><par n="v:tos_vos"/></e>
 </pardef>
     
 <pardef n="me__prn">
@@ -2094,6 +2132,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>us</l>        <r><s n="pp"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>tas</l>       <r><s n="pp"/><s n="f"/><s n="pl"/></r></p></e>
   <e>       <p><l>das</l>       <r><s n="pp"/><s n="f"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>to</l>        <r><s n="pp"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l>        <r><s n="pp"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l>       <r><s n="pp"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l>       <r><s n="pp"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
 </pardef>
 <pardef n="pp_eu_eda__cnjgt">
   <!-- Participios eu/eda: nomás u,da,us,das; sin eto/eta ni ts participial. -->
@@ -3018,6 +3061,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ubi</l>       <r>aber<s n="vbmod"/></r></p><par n="ger_endo__cnjgt"/></e>
   <e>       <p><l>abiu</l>      <r>aber<s n="vbmod"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
   <e r="LR"><p><l>abito</l>     <r>aber<s n="vbmod"/><s n="pp"/><s n="m"/><s n="sg"/></r></p></e>
+
+<e r="RL"><p><l>abito</l><r>aber<s n="vbmod"/><s n="pp"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
 </pardef>
         
 <pardef n="v/a_ir__vaux">  <!-- only in case periphrastic forms were to be generated: oriental dialect -->
@@ -11471,6 +11516,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <pardef n="cudia/u__n">
   <e r="LR"><p><l>to</l>        <r>u</r></p><par n="libro__n"/></e>
   <e>       <i>u</i><par n="libro__n"/></e>
+
+<e r="RL"><p><l>to</l><r>u</r></p><par n="libro__n"/><par n="v:pp_to"/></e>
 </pardef>
     
     
@@ -11478,6 +11525,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ta</l>        <r>da</r></p><par n="luenga__n"/></e>
   <e>       <i>da</i><par n="luenga__n"/></e>
     
+
+<e r="RL"><p><l>ta</l><r>da</r></p><par n="luenga__n"/><par n="v:pp_to"/></e>
 </pardef>
     
     
@@ -11486,6 +11535,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <i>u</i><par n="libro__n"/></e>
   <e r="LR"><p><l>ta</l>        <r>u</r></p><par n="luenga__n"/></e>
   <e>       <p><l>da</l>        <r>u</r></p><par n="luenga__n"/></e>
+
+<e r="RL"><p><l>to</l><r>u</r></p><par n="libro__n"/><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l><r>u</r></p><par n="luenga__n"/><par n="v:pp_to"/></e>
 </pardef>
     
   
@@ -11498,6 +11550,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>us</l>        <r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>tas</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p></e>
   <e>       <p><l>das</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p></e>
+
+<e r="RL"><p><l>to</l>        <r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l>        <r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l>       <r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
 </pardef>
 
 <pardef n="adecua/u__adj_adv">
@@ -11511,6 +11568,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>das</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p></e>
   <e>       <p><l>dam</l>       <r>dam</r></p><par n="malam/ent__adv"/></e>
   <e r="LR"><p><l>tam</l>       <r>dam</r></p><par n="malam/ent__adv"/></e>
+
+<e r="RL"><p><l>to</l>        <r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l>        <r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l>       <r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
 </pardef>
 
 <pardef n="sala/u__adj">
@@ -11536,6 +11598,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>tismos</l>    <r>u<s n="adj"/><s n="sup"/><s n="m"/><s n="pl"/></r></p></e>
 
   <e r="LR"><p><l>tismo</l>     <r>u<s n="adj"/><s n="sup"/><s n="m"/><s n="sg"/></r></p></e>
+
+<e r="RL"><p><l>to</l>        <r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l>        <r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l>       <r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
 </pardef>
 
 <pardef n="sala/u__adj_adv">
@@ -11563,6 +11630,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>tismo</l>     <r>u<s n="adj"/><s n="sup"/><s n="m"/><s n="sg"/></r></p></e>
   <e>       <p><l>dam</l>       <r>dam</r></p><par n="malam/ent__adv"/></e>
   <e r="LR"><p><l>tam</l>       <r>dam</r></p><par n="malam/ent__adv"/></e>
+
+<e r="RL"><p><l>to</l>        <r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l>        <r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l>       <r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l>       <r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
 </pardef>
      
 <pardef n="chic/ot__adj">
@@ -11650,7 +11722,12 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <pardef n="comun_s__n"><e><p><l/><r><s n="n"/><s n="mf"/><s n="sg"/></r></p></e><e r="RL"><p><l/><r><s n="n"/><s n="m"/><s n="sg"/></r></p></e><e r="RL"><p><l/><r><s n="n"/><s n="f"/><s n="sg"/></r></p></e><e><p><l>s</l><r><s n="n"/><s n="mf"/><s n="pl"/></r></p></e><e r="RL"><p><l>s</l><r><s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="RL"><p><l>s</l><r><s n="n"/><s n="f"/><s n="pl"/></r></p></e></pardef>
 <pardef n="in_ina__n"><e><p><l>ín</l><r><s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>ins</l><r><s n="n"/><s n="m"/><s n="pl"/></r></p></e><e><p><l>ina</l><r><s n="n"/><s n="f"/><s n="sg"/></r></p></e><e><p><l>inas</l><r><s n="n"/><s n="f"/><s n="pl"/></r></p></e></pardef>
 
-<pardef n="u_da__adj"><e><p><l>u</l><r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>da</l><r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p></e><e><p><l>us</l><r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p></e><e><p><l>das</l><r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p></e></pardef>
+<pardef n="u_da__adj"><e><p><l>u</l><r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>da</l><r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p></e><e><p><l>us</l><r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p></e><e><p><l>das</l><r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p></e>
+<e r="RL"><p><l>to</l><r>u<s n="adj"/><s n="m"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>ta</l><r>u<s n="adj"/><s n="f"/><s n="sg"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tos</l><r>u<s n="adj"/><s n="m"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+<e r="RL"><p><l>tas</l><r>u<s n="adj"/><s n="f"/><s n="pl"/></r></p><par n="v:pp_to"/></e>
+</pardef>
 <pardef n="et_ez__n_m"><e><p><l>et</l><r>et<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>ez</l><r>et<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
 
 <!-- Flexión adchectival alternativa sin derivación adverbial. -->
@@ -11847,6 +11924,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
 <pardef n="t/ermen__n"><e><p><l>ermen</l><r>ermen<s n="n"/><s n="m"/><s n="sg"/></r></p></e><e><p><l>érmens</l><r>ermen<s n="n"/><s n="m"/><s n="pl"/></r></p></e><e r="LR"><p><l>ermens</l><r>ermen<s n="n"/><s n="m"/><s n="pl"/></r></p></e></pardef>
 
+<pardef n="solda/u__n">
+  <e><i>u</i><par n="albeitar__n"/></e>
+  <e r="LR"><p><l>to</l><r>u</r></p><par n="albeitar__n"/></e>
+  <e r="RL"><p><l>to</l><r>u</r></p><par n="albeitar__n"/><par n="v:pp_to"/></e>
+</pardef>
 </pardefs>
 
   <section id="main" type="standard">
@@ -20378,7 +20460,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="amanamiento">     <i>amana</i><par n="achunta/miento__n"/></e>
 <e lm="amansimiento">    <i>amansi</i><par n="achunta/miento__n"/></e>
 <e lm="amargor">         <i>amargor</i><par n="luenga__n"/></e>
-<e lm="embaixada"><i>embaixada</i><par n="luenga__n"/></e>
+<e lm="embaixada"><i>embaixa</i><par n="vega/da__n"/></e>
 <e lm="embaixador">      <i>embaixador</i><par n="treballador__n" /></e>
 <e lm="ambient">         <i>ambi</i><par n="ambi/ent__n"/></e>
 <e lm="ambición">        <i>ambi</i><par n="actua/ción__n"/></e>
@@ -25901,7 +25983,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="redirección">     <i>redirec</i><par n="actua/ción__n"/></e>
 <e lm="redistribución">  <i>redistribu</i><par n="actua/ción__n"/></e>
 <e lm="redolín">         <i>redol</i><par n="mol/ín__n"/></e>
-<e lm="redolada">        <i>redolada</i><par n="luenga__n"/></e>
+<e lm="redolada">        <i>redola</i><par n="vega/da__n"/></e>
 <e r="LR" lm="redolada"> <p><l>redoldanza</l><r>redolada</r></p><par n="luenga__n"/></e>
 <e lm="redoma">          <i>redoma</i><par n="luenga__n"/></e>
 <e r="LR" lm="redolada"> <p><l>redondanza</l><r>redolada</r></p><par n="luenga__n"/></e>
@@ -26441,7 +26523,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="solar">           <i>solar</i><par n="libro__n"/></e>
 <e lm="soldadura">       <i>soldadura</i><par n="luenga__n"/></e>
 <e r="LR" lm="soldau">   <p><l>soldato</l>   <r>soldau</r></p><par n="albeitar__n"/></e>
-<e lm="soldau">          <i>soldau</i><par n="albeitar__n"/></e>
+<e lm="soldau">          <i>solda</i><par n="solda/u__n"/></e>
 <e lm="soledat">         <i>soled</i><par n="privacid/at__n"/></e>
 <e lm="solemnidat">      <i>solemnid</i><par n="privacid/at__n"/></e>
 <e lm="soleta">          <i>soleta</i><par n="luenga__n"/></e>
@@ -26734,7 +26816,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="temor">    <p><l>temor</l>     <r>temor</r></p><par n="libro__n"/></e>
 <e lm="temperatura">     <i>temperatura</i><par n="luenga__n"/></e>
 <e lm="tempestat">       <i>tempest</i><par n="privacid/at__n"/></e>
-<e lm="temporada">       <i>temporada</i><par n="luenga__n"/></e>
+<e lm="temporada">       <i>tempora</i><par n="vega/da__n"/></e>
 <e lm="temporalización"> <i>temporaliza</i><par n="actua/ción__n"/></e>
 <e lm="temporización">   <i>temporiza</i><par n="actua/ción__n"/></e>
 <e lm="temporizador">    <i>temporizador</i><par n="treballador__n"/></e>
@@ -26926,7 +27008,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="trobada">         <i>troba</i><par n="vega/da__n"/></e>
 <e lm="trompeta">        <i>trompeta</i><par n="luenga__n"/></e>
 <e lm="trompetista">     <i>trompetista</i><par n="accionista__n"/></e>
-<e lm="tronada">         <i>tronada</i><par n="luenga__n"/></e>
+<e lm="tronada">         <i>trona</i><par n="vega/da__n"/></e>
 <e lm="tropa">           <i>tropa</i><par n="luenga__n"/></e>
 <e lm="trozo">           <i>troz</i><par n="troz__n"/></e>
 <e lm="trucador">        <i>trucador</i><par n="libro__n"/></e>
@@ -58420,7 +58502,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="levadero">        <par n="/l_ll__var"/><i>evad</i><par n="verdad/ero__adj"/></e>
 <e lm="levantino">       <par n="/l_ll__var"/><i>evantin</i><par n="academic/o__adj"/></e>
 <e lm="plevia">          <par n="/pl_pll__var"/><i>evia</i><par n="luenga__n"/></e>
-<e lm="plevida">         <par n="/pl_pll__var"/><i>evida</i><par n="luenga__n"/></e>
+<e lm="plevida">         <par n="/pl_pll__var"/><i>evi</i><par n="vega/da__n"/></e>
 <e lm="explicar">        <i>ex</i><par n="/pl_pll__var"/><i>i</i><par n="trafu/car__vblex"/></e>
 <e lm="flexibilidat">    <par n="/fl_fll__var"/><i>exibilid</i><par n="privacid/at__n"/></e>
 <e lm="flexible">        <par n="/fl_fll__var"/><i>exible</i><par n="social__adj"/></e>
@@ -64688,7 +64770,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="lladre"><i>lladre</i><par n="comun_s__n"/></e>
 <e lm="forno de pan"><i>forno</i><par n="libro__n"/><p><l><b/>de<b/>pan</l><r><g><b/>de<b/>pan</g></r></p></e>
 <e lm="escaques"><i>escaques</i><par n="pantalons__n"/></e>
-<e lm="perdida"><i>perdida</i><par n="luenga__n"/></e>
+<e lm="perdida"><i>perdi</i><par n="vega/da__n"/></e>
 <e r="LR" lm="perdida"><p><l>perdua</l><r>perdida</r></p><par n="luenga__n"/></e>
 <e r="LR" lm="perdida"><p><l>perdula</l><r>perdida</r></p><par n="luenga__n"/></e>
 
@@ -64848,7 +64930,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="chudieu"><i>chudie</i><par n="escla/u__adj"/></e>
 <e lm="chudieu"><i>chudie</i><par n="escla/u__n"/></e>
 <e lm="claro"><i>claro</i><par n="libro__n"/></e>
-<e lm="colorau"><i>colorau</i><par n="libro__n"/></e>
+<e lm="colorau"><i>colora</i><par n="cudia/u__n"/></e>
 <e lm="complexo"><i>complexo</i><par n="libro__n"/></e>
 <e lm="compostar"><i>compost</i><par n="cant/ar__vblex"/></e>
 <e lm="contrario"><i>contrari</i><par n="amig/o__n"/></e>
@@ -64858,7 +64940,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="diario"><i>diario</i><par n="libro__n"/></e>
 <e lm="donant"><i>don</i><par n="ant_ants__adj"/></e>
 <e lm="donant"><i>donant</i><par n="comun_s__n"/></e>
-<e lm="ducau"><i>ducau</i><par n="libro__n"/></e>
+<e lm="ducau"><i>duca</i><par n="cudia/u__n"/></e>
 <e lm="escrito"><i>escrito</i><par n="libro__n"/></e>
 <e lm="gotico"><i>gotico</i><par n="libro__n"/></e>
 <e lm="ixera"><i>ixera</i><par n="luenga__n"/></e>
@@ -64968,7 +65050,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="contrau"><i>contra</i><par n="sala/u__adj"/></e>
 <e lm="crenchón"><i>crench</i><par n="peir/ón__n_m"/></e>
 <e lm="crestonaz"><i>crestonaz</i><par n="multimedia__adj"/></e>
-<e lm="dau"><i>dau</i><par n="libro__n"/></e>
+<e lm="dau"><i>da</i><par n="cudia/u__n"/></e>
 <e lm="dau"><i>da</i><par n="adecua/u__adj"/></e>
 <e lm="danyino"><i>danyin</i><par n="academic/o__adj"/></e>
 <e lm="decagono"><i>decagono</i><par n="libro__n"/></e>
@@ -70645,7 +70727,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="prelau"><i>prelau</i><par n="libro__n"/></e>
 <e lm="preludio"><i>preludio</i><par n="libro__n"/></e>
 <e lm="premisa"><i>premisa</i><par n="luenga__n"/></e>
-<e lm="prencipau"><i>prencipau</i><par n="libro__n"/></e>
+<e lm="prencipau"><i>prencipa</i><par n="cudia/u__n"/></e>
 <e lm="prenso"><i>prenso</i><par n="libro__n"/></e>
 <e lm="prerrogativa"><i>prerrogativa</i><par n="luenga__n"/></e>
 <e lm="presachio"><i>presachio</i><par n="libro__n"/></e>
@@ -70707,7 +70789,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="puericultura"><i>puericultura</i><par n="luenga__n"/></e>
 <e lm="pueyo"><i>pueyo</i><par n="libro__n"/></e>
 <e lm="puga"><i>puga</i><par n="luenga__n"/></e>
-<e lm="pulgada"><i>pulgada</i><par n="luenga__n"/></e>
+<e lm="pulgada"><i>pulga</i><par n="vega/da__n"/></e>
 <e lm="pulgar"><i>pulgar</i><par n="libro__n"/></e>
 <e lm="pulgareta"><i>pulgareta</i><par n="luenga__n"/></e>
 <e lm="pullizo"><i>pullizo</i><par n="libro__n"/></e>
@@ -71134,7 +71216,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="semula"><i>semula</i><par n="luenga__n"/></e>
 <e lm="senabe"><i>senabe</i><par n="libro__n"/></e>
 <e lm="senalla"><i>senalla</i><par n="luenga__n"/></e>
-<e lm="senau"><i>senau</i><par n="libro__n"/></e>
+<e lm="senau"><i>sena</i><par n="cudia/u__n"/></e>
 <e lm="sencillez"><i>sencille</i><par n="actri/z__n"/></e>
 <e lm="senderita"><i>senderita</i><par n="luenga__n"/></e>
 <e lm="senera"><i>senera</i><par n="luenga__n"/></e>
@@ -71333,7 +71415,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="teletipo"><i>teletipo</i><par n="libro__n"/></e>
 <e lm="televident"><i>televident</i><par n="treballador__n"/></e>
 <e lm="telladet"><i>tellad</i><par n="almir/et__n"/></e>
-<e lm="tellau"><i>tellau</i><par n="libro__n"/></e>
+<e lm="tellau"><i>tella</i><par n="cudia/u__n"/></e>
 <e lm="tellera"><i>tellera</i><par n="luenga__n"/></e>
 <e lm="tellería"><i>tellería</i><par n="luenga__n"/></e>
 <e lm="tellizo"><i>tellizo</i><par n="libro__n"/></e>
@@ -72142,7 +72224,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="codonyo"><p><l>codonyo</l><r>codonyo</r></p><par n="libro__n"/></e>
 <e lm="cofadría"><p><l>cofadría</l><r>cofadría</r></p><par n="luenga__n"/></e>
 <e lm="cuminera"><p><l>cuminera</l><r>cuminera</r></p><par n="luenga__n"/></e>
-<e lm="contau"><p><l>contau</l><r>contau</r></p><par n="libro__n"/></e>
+<e lm="contau"><p><l>conta</l><r>conta</r></p><par n="cudia/u__n"/></e>
 <e lm="corcillada"><p><l>corcillada</l><r>corcillada</r></p><par n="luenga__n"/></e>
 <e lm="curdionista"><p><l>curdionista</l><r>curdionista</r></p><par n="comun_s__n"/></e>
 <e lm="corrotiella"><p><l>corrotiella</l><r>corrotiella</r></p><par n="luenga__n"/></e>
@@ -73206,7 +73288,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="arma"><p><l>arma</l><r>arma</r></p><par n="luenga__n"/></e>
 <e lm="armada"><p><l>armada</l><r>armada</r></p><par n="luenga__n"/></e>
 <e lm="arresto"><p><l>arresto</l><r>arresto</r></p><par n="libro__n"/></e>
-<e lm="arribada"><p><l>arribada</l><r>arribada</r></p><par n="luenga__n"/></e>
+<e lm="arribada"><p><l>arriba</l><r>arriba</r></p><par n="vega/da__n"/></e>
 <e lm="arribo"><p><l>arribo</l><r>arribo</r></p><par n="libro__n"/></e>
 <e lm="ascla"><p><l>ascla</l><r>ascla</r></p><par n="luenga__n"/></e>
 <e lm="asentón"><p><l>asent</l><r>asent</r></p><par n="peir/ón__n_m"/></e>
@@ -73294,7 +73376,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="castigo"><p><l>castigo</l><r>castigo</r></p><par n="libro__n"/></e>
 <e lm="catén"><p><l>catén</l><r>catén</r></p><par n="libro__n"/></e>
 <e lm="causa"><p><l>causa</l><r>causa</r></p><par n="luenga__n"/></e>
-<e lm="cayida"><p><l>cayida</l><r>cayida</r></p><par n="luenga__n"/></e>
+<e lm="cayida"><p><l>cayi</l><r>cayi</r></p><par n="vega/da__n"/></e>
 <e lm="cazata"><p><l>cazata</l><r>cazata</r></p><par n="luenga__n"/></e>
 <e lm="cazo"><p><l>cazo</l><r>cazo</r></p><par n="libro__n"/></e>
 <e lm="cazón"><p><l>caz</l><r>caz</r></p><par n="peir/ón__n_m"/></e>
@@ -73536,7 +73618,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="fartiza"><p><l>fartiza</l><r>fartiza</r></p><par n="luenga__n"/></e>
 <e lm="feito"><p><l>feito</l><r>feito</r></p><par n="libro__n"/></e>
 <e lm="fendida"><p><l>fendida</l><r>fendida</r></p><par n="luenga__n"/></e>
-<e lm="ferida"><p><l>ferida</l><r>ferida</r></p><par n="luenga__n"/></e>
+<e lm="ferida"><p><l>feri</l><r>feri</r></p><par n="vega/da__n"/></e>
 <e lm="ferrada"><p><l>ferrada</l><r>ferrada</r></p><par n="luenga__n"/></e>
 <e lm="fertilizant"><p><l>fertilizant</l><r>fertilizant</r></p><par n="libro__n"/></e>
 <e lm="fiel"><p><l>fiel</l><r>fiel</r></p><par n="luenga__n"/></e>
@@ -73758,7 +73840,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="pillo"><p><l>pill</l><r>pill</r></p><par n="amig/o__n"/></e>
 <e lm="pilotón"><p><l>pilot</l><r>pilot</r></p><par n="peir/ón__n_m"/></e>
 <e lm="pinta"><p><l>pinta</l><r>pinta</r></p><par n="luenga__n"/></e>
-<e lm="pintada"><p><l>pintada</l><r>pintada</r></p><par n="luenga__n"/></e>
+<e lm="pintada"><p><l>pinta</l><r>pinta</r></p><par n="vega/da__n"/></e>
 <e lm="pinte"><p><l>pinte</l><r>pinte</r></p><par n="libro__n"/></e>
 <e lm="pintón"><p><l>pint</l><r>pint</r></p><par n="peir/ón__n_m"/></e>
 <e lm="pinyora"><p><l>pinyora</l><r>pinyora</r></p><par n="luenga__n"/></e>
@@ -73786,7 +73868,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="plegue"><p><l>plegue</l><r>plegue</r></p><par n="libro__n"/></e>
 <e lm="ploro"><p><l>ploro</l><r>ploro</r></p><par n="libro__n"/></e>
 <e lm="plorón"><p><l>plor</l><r>plor</r></p><par n="on_ona__n"/></e>
-<e lm="poblau"><p><l>poblau</l><r>poblau</r></p><par n="libro__n"/></e>
+<e lm="poblau"><p><l>pobla</l><r>pobla</r></p><par n="cudia/u__n"/></e>
 <e lm="popa"><p><l>popa</l><r>popa</r></p><par n="luenga__n"/></e>
 <e lm="porgatorio"><p><l>porgatorio</l><r>porgatorio</r></p><par n="libro__n"/></e>
 <e lm="porte"><p><l>porte</l><r>porte</r></p><par n="libro__n"/></e>
@@ -73870,7 +73952,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="resaque"><p><l>resaque</l><r>resaque</r></p><par n="libro__n"/></e>
 <e lm="resoluta"><p><l>resoluta</l><r>resoluta</r></p><par n="luenga__n"/></e>
 <e lm="restregón"><p><l>restreg</l><r>restreg</r></p><par n="peir/ón__n_m"/></e>
-<e lm="resultau"><p><l>resultau</l><r>resultau</r></p><par n="libro__n"/></e>
+<e lm="resultau"><p><l>resulta</l><r>resulta</r></p><par n="cudia/u__n"/></e>
 <e lm="resumen"><p><l>res</l><r>res</r></p><par n="vol/umen__n"/></e>
 <e lm="retada"><p><l>retada</l><r>retada</r></p><par n="libro__n"/></e>
 <e lm="retada"><p><l>retada</l><r>retada</r></p><par n="luenga__n"/></e>
@@ -73981,7 +74063,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="torcida"><p><l>torcida</l><r>torcida</r></p><par n="luenga__n"/></e>
 <e lm="tordillo"><p><l>tordill</l><r>tordill</r></p><par n="amig/o__n"/></e>
 <e lm="torna"><p><l>torna</l><r>torna</r></p><par n="luenga__n"/></e>
-<e lm="tornada"><p><l>tornada</l><r>tornada</r></p><par n="luenga__n"/></e>
+<e lm="tornada"><p><l>torna</l><r>torna</r></p><par n="vega/da__n"/></e>
 <e lm="tosca"><p><l>tosca</l><r>tosca</r></p><par n="luenga__n"/></e>
 <e lm="toza"><p><l>toza</l><r>toza</r></p><par n="luenga__n"/></e>
 <e lm="tozada"><p><l>tozada</l><r>tozada</r></p><par n="luenga__n"/></e>
@@ -74032,7 +74114,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e lm="vendería"><p><l>vendería</l><r>vendería</r></p><par n="luenga__n"/></e>
 <e lm="venida"><p><l>venida</l><r>venida</r></p><par n="luenga__n"/></e>
 <e lm="venidero"><p><l>venid</l><r>venid</r></p><par n="vaqu/ero__n"/></e>
-<e lm="vestiu"><p><l>vestiu</l><r>vestiu</r></p><par n="libro__n"/></e>
+<e lm="vestiu"><p><l>vesti</l><r>vesti</r></p><par n="cudia/u__n"/></e>
 <e lm="volada"><p><l>volada</l><r>volada</r></p><par n="luenga__n"/></e>
 <e lm="volau"><p><l>volau</l><r>volau</r></p><par n="libro__n"/></e>
 <e lm="vuelta"><p><l>vuelta</l><r>vuelta</r></p><par n="luenga__n"/></e>
@@ -77110,6 +77192,31 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="batir"><i>bat</i><par n="viv/ir__vblex"/></e>
 
 
+
+<e r="RL" lm="amás">     <p><l>amés</l>      <r>amás</r></p><par n="agora__adv"/><par n="v:mas_mes"/></e>
+<e r="RL" lm="nomás">    <p><l>només</l>     <r>nomás</r></p><par n="agora__adv"/><par n="v:mas_mes"/></e>
+<e r="RL" lm="nomás con que"><p><l>només<b/>con<b/>que</l><r>nomás<b/>con<b/>que</r></p><par n="porque__cnjadv"/><par n="v:mas_mes"/></e>
+<e r="RL" lm="demás">    <p><l>demés</l>     <r>demás</r></p><par n="demás__det"/><par n="v:mas_mes"/></e>
+<e r="RL" lm="amás de">  <p><l>amés<b/></l>  <r>amás<b/></r></p><par n="contde__pr"/><par n="v:mas_mes"/></e>
+<e r="RL" lm="o de demás"><p><l>o<b/>de<b/>demés</l><r>o<b/>de<b/>demás</r></p><par n="cualcosa__prn"/><par n="v:mas_mes"/></e>
+
+<e lm="masiau" r="RL">          <p><l>masiato</l><r>masiau</r></p><par n="agora__adv"/><par n="v:pp_to"/></e>
+<e lm="dau o caso que" r="RL">  <p><l>dato<b/>o<b/>caso<b/>que</l><r>dau<b/>o<b/>caso<b/>que</r></p><par n="porque__cnjadv"/><par n="v:pp_to"/></e>
+<e lm="dau que" r="RL">         <p><l>dato<b/>que</l><r>dau<b/>que</r></p><par n="porque__cnjadv"/><par n="v:pp_to"/></e>
+<e lm="los Estaus Unius" r="RL"><par n="detarticle_m_pl_np"/><p><l><b/>Estatos<b/>Unitos</l><r><b/>Estaus<b/>Unius</r></p><par n="Estaus_Unius__np"/><par n="v:pp_to"/></e>
+<e lm="Reino Uniu" r="RL">      <p><l>Reino<b/>Unito</l><r>Reino<b/>Uniu</r></p><par n="Irán__np"/><par n="v:pp_to"/></e>
+<e lm="Reino Uniu" r="RL">      <p><l>Reino<b/>Unito</l><r>Reino<b/>Uniu</r></p><par n="Afganistán__np"/><par n="v:pp_to"/></e>
+<e lm="Reino Uniu d'a Gran Bretanya y Irlanda" r="RL"><p><l>Reino<b/>Unito<b/>d'a<b/>Gran<b/>Bretanya<b/>y<b/>Irlanda</l><r>Reino<b/>Uniu<b/>d'a<b/>Gran<b/>Bretanya<b/>y<b/>Irlanda</r></p><par n="Irán__np"/><par n="v:pp_to"/></e>
+<e lm="Reino Uniu d'a Gran Bretanya y Irlanda d'o Norte" r="RL"><p><l>Reino<b/>Unito<b/>d'a<b/>Gran<b/>Bretanya<b/>y<b/>Irlanda<b/>d'o<b/>Norte</l><r>Reino<b/>Uniu<b/>d'a<b/>Gran<b/>Bretanya<b/>y<b/>Irlanda<b/>d'o<b/>Norte</r></p><par n="Irán__np"/><par n="v:pp_to"/></e>
+<e lm="de meyaus de" r="RL">    <p><l>de<b/>meyatos<b/></l><r>de<b/>meyaus<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+<e lm="dende meyaus de" r="RL"> <p><l>dende<b/>meyatos<b/></l><r>dende<b/>meyaus<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+<e lm="dica meyaus de" r="RL">  <p><l>dica<b/>meyatos<b/></l><r>dica<b/>meyaus<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+<e lm="ta meyaus de" r="RL">    <p><l>ta<b/>meyatos<b/></l><r>ta<b/>meyaus<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+<e lm="a lo costau de" r="RL">  <par n="/a_á__var"/><p><l><b/>lo<b/>costato<b/></l><r><b/>lo<b/>costau<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+<e lm="a meyaus de" r="RL">     <par n="/a_á__var"/><p><l><b/>meyatos<b/></l><r><b/>meyaus<b/></r></p><par n="contde__pr"/><par n="v:pp_to"/></e>
+
+<e lm="Estaus Unius" r="RL">    <p><l>Estatos<b/>Unitos</l><r>Estaus<b/>Unius</r></p><par n="Estaus_Unius__np"/><par n="v:pp_to"/></e>
+<e lm="Estaus Unius d'America" r="RL"><p><l>Estatos<b/>Unitos<b/>d'America</l><r>Estaus<b/>Unius<b/>d'America</r></p><par n="Estaus_Unius__np"/><par n="v:pp_to"/></e>
 </section>
   <section id="apostrophes" type="postblank">
     <!-- ******************************

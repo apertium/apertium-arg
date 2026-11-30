@@ -8,3 +8,10 @@
 DELIMITERS = ".";
 
 IFF (v:y_e) (0 (VAR:y_e)) ;
+
+# Independent optional generation preferences;unset variables preserve defaults.
+IFF (v:pp_to) (0 (VAR:pp_to)) ;
+IFF (v:per_por) (0 (VAR:per_por)) ;
+IFF (v:mas_mes) (0 (VAR:mas_mes)) ;
+IFF (v:nos_mos) (0 (VAR:nos_mos)) ;
+IFF (v:tos_vos) (0 (VAR:tos_vos)) ;

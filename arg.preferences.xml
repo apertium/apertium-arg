@@ -3,4 +3,24 @@
 		<description lang="arg">conchunción copulativa e</description>
 		<description lang="spa">conjunción copulativa e</description>
 	</preference>
+<preference id="pp_to">
+		<description lang="arg">Formas en -ato/-ata, -ito/-ita: participios y derivaus</description>
+		<description lang="spa">Formas en -ato/-ata, -ito/-ita: participios y derivados</description>
+	</preference>
+<preference id="per_por">
+		<description lang="arg">Emplegar por en cuenta de per</description>
+		<description lang="spa">Usar por en lugar de per</description>
+	</preference>
+<preference id="mas_mes">
+		<description lang="arg">Emplegar mes, amés, demés y només</description>
+		<description lang="spa">Usar mes, amés, demés y només</description>
+	</preference>
+<preference id="nos_mos">
+		<description lang="arg">Emplegar mos en cuenta de nos</description>
+		<description lang="spa">Usar mos en lugar de nos</description>
+	</preference>
+<preference id="tos_vos">
+		<description lang="arg">Emplegar vos en cuenta de tos</description>
+		<description lang="spa">Usar vos en lugar de tos</description>
+	</preference>
 </preferences>
