@@ -27,4 +27,6 @@
     <description lang="arg">Pasau perifrástico (va trobar)</description>
     <description lang="spa">Pasado perifrástico (va trobar)</description>
   </preference>
+<preference id="gerund_short"><description lang="arg">Cherundios en -and, -end y -ind</description><description lang="spa">Gerundios en -and, -end e -ind</description></preference>
+<preference id="first_plural_short"><description lang="arg">Formas curtas d'a 1a persona d'o plural: mincham, mincharem, minchasen</description><description lang="spa">Formas cortas de la 1ª persona del plural: mincham, mincharem, minchasen</description></preference>
 </preferences>

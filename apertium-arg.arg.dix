@@ -93,8 +93,13 @@
 <sdef n="v:mas_mes" c="Optional generation preference: mas_mes"/>
 <sdef n="v:nos_mos" c="Optional pronoun generation preference"/>
 <sdef n="v:tos_vos" c="Optional pronoun generation preference"/>
+<sdef n="v:gerund_short" c="Optional short gerunds"/>
+<sdef n="v:first_plural_short" c="Optional short first-person plural forms"/>
 </sdefs>
   <pardefs>
+<pardef n="v:gerund_short"><e r="RL"><p><l><s n="v:gerund_short"/></l><r/></p></e></pardef>
+<pardef n="v:first_plural_short"><e r="RL"><p><l><s n="v:first_plural_short"/></l><r/></p></e></pardef>
+
 <pardef n="v:pp_to">
   <e r="RL"><p><l><s n="v:pp_to"/></l><r/></p></e>
 </pardef>
@@ -1614,6 +1619,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>retz</l>       <r><s n="fti"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>rets</l>      <r><s n="fti"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>rán</l>       <r><s n="fti"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>rem</l>     <r><s n="fti"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="cond_ria__cnjgt">
@@ -1666,6 +1673,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>rían</l>      <r><s n="cni"/><s n="p3"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>rian</l>      <r><s n="cni"/><s n="p3"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>reban</l>     <r><s n="cni"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>rían</l>    <r><s n="cni"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="cond_rba__cnjgt">
@@ -1702,6 +1711,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>batz</l>       <r><s n="pii"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>bats</l>      <r><s n="pii"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>ban</l>       <r><s n="pii"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1"><p><l>ban</l>       <r><s n="pii"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pimpi_ba_acc__cnjgt">
@@ -1728,6 +1739,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>ez</l>       <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>etz</l>        <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>eron</l>      <r><s n="ifi"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="indefi_o__cnjgt">
@@ -1757,6 +1770,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>otz</l>       <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>oz</l>        <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>on</l>        <r><s n="ifi"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="indefi_fi/ce__cnjgt">
@@ -1772,6 +1787,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>zotz</l>      <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>zoz</l>       <r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>zon</l>       <r><s n="ifi"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>cem</l>     <r><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 <pardef n="indefi_vid/e_sin_enos_ez__cnjgt">
   <!-- Sin -enos/-ez en cheneración: las grafías sin acento se conservan nomás como LR. -->
@@ -1807,6 +1824,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <!-- Nomás primera y segunda plural d'o pasau fuerte, con radical acentuau. -->
   <e><p><l>enos</l><r><s n="ifi"/><s n="p1"/><s n="pl"/></r></p></e>
   <e><p><l>ez</l><r><s n="ifi"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1"><p><l>em</l><r><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pis_ase__cnjgt">
@@ -1838,6 +1857,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ásets</l>     <r><s n="pis"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>asen</l>      <r><s n="pis"/><s n="p3"/><s n="pl"/></r></p></e>
   <e r="RL"><p><l>asen</l>      <r><s n="fts"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>asen</l>    <r><s n="pis"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pis_ese__cnjgt">
@@ -1869,6 +1890,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ésets</l>     <r><s n="pis"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>esen</l>      <r><s n="pis"/><s n="p3"/><s n="pl"/></r></p></e>
   <e r="RL"><p><l>esen</l>      <r><s n="fts"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>esen</l>    <r><s n="pis"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pis_ise__cnjgt">
@@ -1900,6 +1923,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ísets</l>     <r><s n="pis"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>isen</l>      <r><s n="pis"/><s n="p3"/><s n="pl"/></r></p></e>
   <e r="RL"><p><l>isen</l>      <r><s n="fts"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>isen</l>    <r><s n="pis"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
   
 <pardef n="pis_íse__cnjgt">
@@ -1918,6 +1943,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ísetz</l>      <r><s n="pis"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ísets</l>     <r><s n="pis"/><s n="p2"/><s n="pl"/></r></p></e>
   <e>       <p><l>ísen</l>      <r><s n="pis"/><s n="p3"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>ísen</l>    <r><s n="pis"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pis_arai__cnjgt">
@@ -1961,6 +1988,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>az</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>atz</l>        <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ats</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pri12pl_emos__cnjgt">
@@ -1970,6 +1999,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>ez</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>etz</l>        <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ets</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pri12pl_imos__cnjgt">
@@ -1979,6 +2010,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>iz</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>itz</l>        <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>its</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>im</l>      <r><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="pri12pl_ímos__cnjgt"> <!-- with accent, when it goes after an open vowl - esleir - esleímos -->
@@ -1988,6 +2021,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>íz</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ítz</l>        <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>íts</l>       <r><s n="pri"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>ím</l>      <r><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="prs12pl_emos__cnjgt">
@@ -1997,6 +2032,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>ez</l>       <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>etz</l>        <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ets</l>       <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="prs"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="prs12pl_amos__cnjgt">
@@ -2006,6 +2043,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>az</l>       <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>atz</l>        <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>ats</l>       <r><s n="prs"/><s n="p2"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="prs"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 
@@ -2080,6 +2119,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>ando</l>      <r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>and</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>án</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
+
+<e r="RL" w="1">       <p><l>and</l>      <r><s n="ger"/></r></p><par n="v:gerund_short"/></e>
+<e r="RL" w="1">       <p><l>and</l>      <r><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 <pardef n="ger_endo__cnjgt">
@@ -2091,6 +2133,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR" c="v='rib'"><p><l>iendo</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>end</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>én</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
+
+<e r="RL" w="1">       <p><l>end</l>      <r><s n="ger"/></r></p><par n="v:gerund_short"/></e>
+<e r="RL" w="1">       <p><l>end</l>      <r><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 <pardef n="ger_indo__cnjgt">
@@ -2102,6 +2147,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR" c="v='rib'"><p><l>iendo</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>ind</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>ín</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
+
+<e r="RL" w="1">       <p><l>ind</l>      <r><s n="ger"/></r></p><par n="v:gerund_short"/></e>
+<e r="RL" w="1">       <p><l>ind</l>      <r><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 <pardef n="ger_índo__cnjgt">
@@ -2113,6 +2161,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR" c="v='rib'"><p><l>yendo</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>índ</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
   <e r="LR" c="v='rib'"><p><l>ín</l><r><s n="ger"/></r></p><par n="S__cantando"/></e>
+
+<e r="RL" w="1">       <p><l>índ</l>      <r><s n="ger"/></r></p><par n="v:gerund_short"/></e>
+<e r="RL" w="1">       <p><l>índ</l>      <r><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 <pardef n="pp_quiest/o__cnjgt">
@@ -2175,6 +2226,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>én</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>én</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/></e>
   <e r="LR"><p><l>én</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/></e>
+
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>em</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>em</l>       <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/><par n="v:first_plural_short"/></e>
 </pardef>
     
 <pardef n="imp_cant/az__cnjgt">
@@ -2217,6 +2272,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/></e>
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/></e>
+
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="imp_vend/ez__cnjgt">
@@ -2258,6 +2317,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/></e>
   <e r="LR"><p><l>án</l>        <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/></e>
+
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>am</l>      <r><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemo"/><par n="v:first_plural_short"/></e>
 </pardef>
 
 
@@ -2454,6 +2517,9 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>sey</l>       <r>estar<s n="vbser"/></r></p><par n="ger_endo__cnjgt"/></e>
 
   <e r="LR"><p><l>si</l>        <r>estar<s n="vbser"/></r></p><par n="pp_u__cnjgt"/></e>
+
+<e r="RL" w="1">       <p><l>som</l>     <r>estar<s n="vbser"/><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>yeran</l>   <r>estar<s n="vbser"/><s n="pii"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
     
 
@@ -2607,6 +2673,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="RL"><p><l>est</l><r>ser<s n="vbser"/></r></p><par n="inf_estar_ar__cnjgt"/></e>
   <e r="RL"><p><l>est</l><r>ser<s n="vbser"/></r></p><par n="ger_ando__cnjgt"/></e>
   <e r="RL"><p><l>esta</l><r>ser<s n="vbser"/></r></p><par n="pp_u__cnjgt"/></e>
+
+<e r="RL" w="1">       <p><l>som</l>     <r>ser<s n="vbser"/><s n="pri"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>yeran</l>   <r>ser<s n="vbser"/><s n="pii"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>fuem</l>    <r>ser<s n="vbser"/><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
             
     
@@ -2821,6 +2891,11 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>hab</l>       <r>haber<s n="vbhaver"/></r></p><par n="ger_endo__cnjgt"/></e>
   <e r="LR"><p><l>hubi</l>      <r>haber<s n="vbhaver"/></r></p><par n="ger_endo__cnjgt"/></e>
   <e>       <p><l>habi</l>      <r>haber<s n="vbhaver"/></r></p><par n="pp_u__cnjgt"/></e>
+
+<e r="RL" w="1">       <p><l>heban</l>   <r>haber<s n="vbhaver"/><s n="pii"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>habrem</l>  <r>haber<s n="vbhaver"/><s n="fti"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>habrían</l> <r>haber<s n="vbhaver"/><s n="cni"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>hesen</l>   <r>haber<s n="vbhaver"/><s n="pis"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="h/aber__vbhaver">  <!-- I keep this paradigm for analyzing old orthography forms (it will be used only in the LR direction) -->
@@ -3304,6 +3379,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e>       <p><l>i</l>         <r>ir<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
   <e r="LR"><!-- benasques -->
 <p><l>ana</l><r>ir<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
+
+<e r="RL" w="1">       <p><l>fuem</l>    <r>ir<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>im</l>      <r>ir<s n="vblex"/><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
+<e r="RL" w="1">       <p><l>im</l>      <r>ir<s n="vblex"/><s n="imp"/><s n="p1"/><s n="pl"/></r></p><par n="S__cantemos"/><par n="v:first_plural_short"/></e>
 </pardef>
 
 <pardef n="qu/erer__vblex">
@@ -4273,6 +4352,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
   <e>       <p><l>a</l>         <r>ar<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
 
+
+<e r="RL" w="1">       <p><l>iem</l>     <r>ar<s n="vblex"/><s n="ifi"/><s n="p1"/><s n="pl"/></r></p><par n="v:first_plural_short"/></e>
 </pardef>
     
 
@@ -7282,6 +7363,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
   <e r="LR"><p><l>i</l>         <r>yir<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
   <e>       <p><l>yi</l>        <r>yir<s n="vblex"/></r></p><par n="pp_u__cnjgt"/></e>
+
+<e r="RL" w="1">       <p><l>yend</l>     <r>yir<s n="vblex"/><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 <pardef n="arg/uyir_dieresi__vblex">
 
@@ -7347,6 +7430,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 
   <e r="LR"><p><l>üi</l>         <r>uyir<s n="vblex" /></r></p><par n="pp_u__cnjgt" /></e>
   <e>       <p><l>uyi</l>        <r>uyir<s n="vblex" /></r></p><par n="pp_u__cnjgt" /></e>
+
+<e r="RL" w="1">       <p><l>uyend</l>     <r>uyir<s n="vblex"/><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 <pardef n="mu/yir__vblex">
@@ -7418,6 +7503,8 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   <e r="LR"><p><l>ida</l>       <r>yir<s n="vblex"/><s n="pp"/><s n="f"/><s n="sg"/></r></p></e>
   <e r="LR"><p><l>ius</l>       <r>yir<s n="vblex"/><s n="pp"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>idas</l>      <r>yir<s n="vblex"/><s n="pp"/><s n="f"/><s n="pl"/></r></p></e>
+
+<e r="RL" w="1">       <p><l>yend</l>     <r>yir<s n="vblex"/><s n="ger"/></r></p><par n="S__cantando"/><par n="v:gerund_short"/></e>
 </pardef>
 
 

@@ -15,3 +15,7 @@ IFF (v:per_por) (0 (VAR:per_por)) ;
 IFF (v:mas_mes) (0 (VAR:mas_mes)) ;
 IFF (v:nos_mos) (0 (VAR:nos_mos)) ;
 IFF (v:tos_vos) (0 (VAR:tos_vos)) ;
+
+# Optional gerund and first-person plural endings.
+IFF (v:gerund_short) (0 (VAR:gerund_short)) ;
+IFF (v:first_plural_short) (0 (VAR:first_plural_short)) ;
