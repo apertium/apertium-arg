@@ -1,0 +1,38 @@
+# Aragonese: apertium-arg
+
+Apertium morphological analysis, generation and disambiguation data for Aragonese.
+
+## 1.0.0 release preparation — 1 December 2026
+
+Reviewed and expanded nouns, adjectives, adverbs, verbs and proper names,
+with reusable inflectional paradigms, normative variants and analysis-only
+historical spellings. Improved morphological disambiguation, apostrophation
+and generation compatibility with both bilingual pairs.
+
+Dictionary snapshot: 64,468 active XML section entries, 683 paradigm definitions; 53 disabled section entries excluded. These are XML counts, not
+counts of distinct words, generated forms or translations.
+
+Aragonese generation supports nine optional preferences: y/e,
+-ato/-ata/-ito/-ita participial and related nominal endings, per/por, mas/mes,
+nos/mos, tos/vos, periphrastic past, short gerunds (-and/-end/-ind), and short
+first-person plural forms. Defaults are preserved unless an option is enabled.
+
+### Corpus coverage (%)
+
+| Corpus | Pair direction | Full analysis | Trimmed analysis |
+| --- | --- | ---: | ---: |
+| Common Voice | ARG→CAT | 95.29 | 91.15 |
+| Common Voice | ARG→SPA | 95.29 | 92.59 |
+| Wikipedia | ARG→CAT | 91.31 | 86.56 |
+| Wikipedia | ARG→SPA | 91.31 | 88.65 |
+| Literature/press | ARG→CAT | 96.15 | 90.70 |
+| Literature/press | ARG→SPA | 96.15 | 92.75 |
+| FLORES dev | ARG→CAT | 95.73 | 91.83 |
+| FLORES dev | ARG→SPA | 95.73 | 93.82 |
+| FLORES devtest | ARG→CAT | 96.15 | 92.43 |
+| FLORES devtest | ARG→SPA | 96.15 | 94.26 |
+
+Coverage was measured on 1 December 2026 with default preferences. Full and
+trimmed analysis count native lexical units containing letters with at least one
+analysis. Trimming depends on the named bilingual pair; this is not an intrinsic
+property of the monolingual package. Coverage is not translation accuracy.

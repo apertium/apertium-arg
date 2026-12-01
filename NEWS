@@ -1,3 +1,13 @@
+1st December 2026
+* Release 1.0.0
+  * Reviewed and expanded nouns, adjectives, adverbs, verbs and proper names,
+    with reusable inflectional paradigms, normative variants and analysis-only
+    historical spellings. Improved morphological disambiguation, apostrophation
+    and generation compatibility with both bilingual pairs.
+  * Dictionary: 64468 active XML section entries, 683 paradigms; 53 disabled entries excluded.
+  * Nine optional Aragonese generation preferences; defaults preserved.
+  * README documents current corpus coverage, methodology and limitations.
+
 May 5, 2023
 * Release 0.2
   * Change in generated Orthography - Adapted to the official orthograpy of the Academia Aragonesa de la Lengua (https://www.academiaaragonesadelalengua.org/sites/default/files/ficheros-pdf/Ortograf%C3%ADa%20de%20l%27aragon%C3%A9s_web_an.pdf)
