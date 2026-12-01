@@ -12019,6 +12019,49 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 </pardefs>
 
   <section id="main" type="standard">
+<!-- Generation compatibility for proper-name readings from the bilingual dictionaries. -->
+<e r="RL" lm="Campello"><i>Campello</i><par n="Abad__np"/></e>
+<e r="RL" lm="Consell"><i>Consell</i><par n="ABC__np"/></e>
+<e r="RL" lm="Pont"><i>Pont</i><par n="Afganistán__np"/></e>
+<e r="RL" lm="Tauro"><i>Tauro</i><par n="Afganistán__np"/></e>
+<e r="RL" lm="Abdul"><i>Abdul</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Abruzos"><i>Abruzos</i><par n="Afganistán__np"/></e>
+<e r="RL" lm="Aiora"><i>Aiora</i><par n="María__np"/></e>
+<e r="RL" lm="Algímia d&#x27;Alfara"><i>Algímia<b/>d&#x27;Alfara</i><par n="Afganistán__np"/></e>
+<e r="RL" lm="Angelis"><i>Angelis</i><par n="Marc__np"/></e>
+<e r="RL" lm="Anjou"><i>Anjou</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Ardenes"><i>Ardenes</i><par n="Balears__np"/></e>
+<e r="RL" lm="Ariel"><i>Ariel</i><par n="ABC__np"/></e>
+<e r="RL" lm="Aviñó"><i>Aviñó</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Bages"><i>Bages</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Bearn"><i>Bearn</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Braganza"><i>Braganza</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Brian"><i>Brian</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Calvin"><i>Calvin</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Claude"><i>Claude</i><par n="María__np"/></e>
+<e r="RL" lm="Dalai Lama"><i>Dalai<b/>Lama</i><par n="ABC__np"/></e>
+<e r="RL" lm="Emmanuelle"><i>Emmanuelle</i><par n="María__np"/></e>
+<e r="RL" lm="Empurias"><i>Empurias</i><par n="ABC__np"/></e>
+<e r="RL" lm="Frunze"><i>Frunze</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Gabor"><i>Gabor</i><par n="Marc__np"/></e>
+<e r="RL" lm="Garcia"><i>Garcia</i><par n="Marc__np"/></e>
+<e r="RL" lm="Gers"><i>Gers</i><par n="Marc__np"/></e>
+<e r="RL" lm="Guadalupe"><i>Guadalupe</i><par n="María__np"/></e>
+<e r="RL" lm="Guadalupe"><i>Guadalupe</i><par n="Africa__np"/></e>
+<e r="RL" lm="Güell"><i>Güell</i><par n="Afganistán__np"/></e>
+<e r="RL" lm="Jacques"><i>Jacques</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Laurent"><i>Laurent</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Loyola"><i>Loyola</i><par n="María__np"/></e>
+<e r="RL" lm="Marzà"><i>Marzà</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Memphis"><i>Memphis</i><par n="Marc__np"/></e>
+<e r="RL" lm="Megara"><i>Megara</i><par n="María__np"/></e>
+<e r="RL" lm="Navàs"><i>Navàs</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Riad"><i>Riad</i><par n="Marc__np"/></e>
+<e r="RL" lm="Ricard"><i>Ricard</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Ripollès"><i>Ripollès</i><par n="Saussure__np"/></e>
+<e r="RL" lm="Sony"><i>Sony</i><par n="Honda__np"/></e>
+<e r="RL" lm="Súria"><i>Súria</i><par n="Saussure__np"/></e>
+
     <!-- ******************************
           group adj
       ****************************** -->
@@ -23789,7 +23832,7 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
 <e r="LR" lm="uego">     <p><l>güevo</l>     <r>uego</r></p><par n="libro__n"/></e>
 <e lm="h">               <i>h</i><par n="cuaresma__n"/></e>
 <e lm="hab">             <i>hab</i><par n="campus__n"/></e>
-<e lm="hab/km²"><i>hab/km²</i><par n="campus__n"/></e>
+<e i="yes" lm="hab/km²"><i>hab/km²</i><par n="campus__n"/></e>
 <e r="LR" lm="habilidat"><p><l>habelid</l>   <r>actualid</r></p><par n="privacid/at__n"/></e>
 <e lm="haber">           <i>haber</i><par n="libro__n"/></e>
 <e lm="habilidat">       <i>habilid</i><par n="privacid/at__n"/></e>
