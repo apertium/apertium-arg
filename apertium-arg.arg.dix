@@ -8556,10 +8556,10 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
   
 
 <pardef n="/o_cual__rel">
-  <e>       <par n="detarticle_f_pl_var"/><p><l><b/>cualas</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
-  <e r="LR"><par n="detarticle_f_pl_var"/><p><l><b/>cuals</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
-  <e>       <par n="detarticle_f_sg_var"/><p><l><b/>cuala</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
-  <e r="LR"><par n="detarticle_f_sg_var"/><p><l><b/>cual</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
+  <e r="LR"><par n="detarticle_f_pl_var"/><p><l><b/>cualas</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
+  <e>       <par n="detarticle_f_pl_var"/><p><l><b/>cuals</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
+  <e r="LR"><par n="detarticle_f_sg_var"/><p><l><b/>cuala</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
+  <e>       <par n="detarticle_f_sg_var"/><p><l><b/>cual</l><r><b/>cual<s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
   <e>       <par n="detarticle_m_pl_var"/><p><l><b/>cuals</l><r><b/>cual<s n="rel"/><s n="an"/><s n="m"/><s n="pl"/></r></p></e>
   <e>       <par n="detarticle_m_sg_var"/><p><l><b/>cual</l><r><b/>cual<s n="rel"/><s n="an"/><s n="m"/><s n="sg"/></r></p></e>
 </pardef>
@@ -8580,11 +8580,13 @@ En nombres propios, fer servir los paradigmas "detarticle_m_sg_np"  -->
     
 <pardef n="cual__rel">
   <e>       <p><l></l>          <r><s n="rel"/><s n="an"/><s n="m"/><s n="sg"/></r></p></e>
-  <e>       <p><l>a</l>         <r><s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
+  <e r="LR"><p><l>a</l>         <r><s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
   <e r="LR"><p><l>o</l>         <r><s n="rel"/><s n="an"/><s n="m"/><s n="sg"/></r></p></e>
   <e>       <p><l>s</l>         <r><s n="rel"/><s n="an"/><s n="m"/><s n="pl"/></r></p></e>
   <e r="LR"><p><l>os</l>        <r><s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
-  <e>       <p><l>as</l>        <r><s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
+  <e r="LR"><p><l>as</l>        <r><s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
+  <e><p><l></l><r><s n="rel"/><s n="an"/><s n="f"/><s n="sg"/></r></p></e>
+  <e><p><l>s</l><r><s n="rel"/><s n="an"/><s n="f"/><s n="pl"/></r></p></e>
 </pardef>
     
       

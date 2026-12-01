@@ -2,31 +2,51 @@
 	<preference id="y_e">
 		<description lang="arg">conchunción copulativa e</description>
 		<description lang="spa">conjunción copulativa e</description>
+		<description lang="cat">Conjunció copulativa e</description>
+		<description lang="eng">Use the conjunction e</description>
 	</preference>
 <preference id="pp_to">
 		<description lang="arg">Formas en -ato/-ata, -ito/-ita: participios y derivaus</description>
 		<description lang="spa">Formas en -ato/-ata, -ito/-ita: participios y derivados</description>
+		<description lang="cat">Formes en -ato/-ata, -ito/-ita: participis i derivats</description>
+		<description lang="eng">Forms in -ato/-ata, -ito/-ita: participles and derivatives</description>
 	</preference>
 <preference id="per_por">
 		<description lang="arg">Emplegar por en cuenta de per</description>
 		<description lang="spa">Usar por en lugar de per</description>
+		<description lang="cat">Fer servir por en lloc de per</description>
+		<description lang="eng">Use por instead of per</description>
 	</preference>
 <preference id="mas_mes">
 		<description lang="arg">Emplegar mes, amés, demés y només</description>
 		<description lang="spa">Usar mes, amés, demés y només</description>
+		<description lang="cat">Fer servir mes, amés, demés i només</description>
+		<description lang="eng">Use mes, amés, demés and només</description>
 	</preference>
 <preference id="nos_mos">
 		<description lang="arg">Emplegar mos en cuenta de nos</description>
 		<description lang="spa">Usar mos en lugar de nos</description>
+		<description lang="cat">Fer servir mos en lloc de nos</description>
+		<description lang="eng">Use mos instead of nos</description>
 	</preference>
 <preference id="tos_vos">
 		<description lang="arg">Emplegar vos en cuenta de tos</description>
 		<description lang="spa">Usar vos en lugar de tos</description>
+		<description lang="cat">Fer servir vos en lloc de tos</description>
+		<description lang="eng">Use vos instead of tos</description>
 	</preference>
 <preference id="past_periphrastic">
-    <description lang="arg">Pasau perifrástico (va trobar)</description>
+    <description lang="arg">Pasau perifrastico (va trobar)</description>
     <description lang="spa">Pasado perifrástico (va trobar)</description>
-  </preference>
-<preference id="gerund_short"><description lang="arg">Cherundios en -and, -end y -ind</description><description lang="spa">Gerundios en -and, -end e -ind</description></preference>
-<preference id="first_plural_short"><description lang="arg">Formas curtas d'a 1a persona d'o plural: mincham, mincharem, minchasen</description><description lang="spa">Formas cortas de la 1ª persona del plural: mincham, mincharem, minchasen</description></preference>
+		<description lang="cat">Passat perifràstic (va trobar)</description>
+		<description lang="eng">Periphrastic past (va trobar)</description>
+	</preference>
+<preference id="gerund_short"><description lang="arg">Cherundios en -and, -end y -ind</description><description lang="spa">Gerundios en -and, -end e -ind</description>
+		<description lang="cat">Gerundis en -and, -end i -ind</description>
+		<description lang="eng">Gerunds in -and, -end and -ind</description>
+	</preference>
+<preference id="first_plural_short"><description lang="arg">Formas curtas d'a 1a persona d'o plural: mincham, mincharem, minchasen</description><description lang="spa">Formas cortas de la 1ª persona del plural: mincham, mincharem, minchasen</description>
+		<description lang="cat">Formes curtes de la primera persona del plural: mincham, mincharem, minchasen</description>
+		<description lang="eng">Short first-person plural forms: mincham, mincharem, minchasen</description>
+	</preference>
 </preferences>
